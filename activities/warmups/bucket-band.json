@@ -28,6 +28,11 @@
         "The leader plays a short rhythm; everyone plays it back.",
         "Add a step to the side on every fourth beat."
       ],
+      "show": [
+        "bucketStand|Bucket on the chair",
+        "leader|Leader plays, you copy",
+        "sideStep|Side step on beat 4"
+      ],
       "dose": "About ten rhythms, ten minutes."
     },
     "steady": {
@@ -38,6 +43,11 @@
         "Play back each rhythm, using both arms.",
         "Sit and drum whenever you like."
       ],
+      "show": [
+        "bucketStand|Feet still",
+        "bucketStand|Both arms play back",
+        "drumSeat|Sit any time"
+      ],
       "dose": "About ten rhythms, ten minutes."
     },
     "gentle": {
@@ -47,6 +57,11 @@
         "Sit with the bucket between your feet or on a stool in front of you.",
         "Play back each rhythm.",
         "Add a foot tap on the last beat."
+      ],
+      "show": [
+        "drumSeat|Bucket between your feet",
+        "leader|Play back each rhythm",
+        "toeTapSeat|Foot tap on the last beat"
       ],
       "dose": "About ten rhythms, ten minutes."
     }

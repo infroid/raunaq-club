@@ -34,6 +34,12 @@
         "Ten small knee bends holding the chair.",
         "Rest for a minute. That is one rung."
       ],
+      "show": [
+        "sitToStand|5 sit to stands",
+        "heelRaise|10 heel raises",
+        "miniSquat|10 small knee bends",
+        "rest|Rest: one rung done!"
+      ],
       "dose": "Three rungs."
     },
     "steady": {
@@ -45,6 +51,12 @@
         "Six very small knee bends, both hands on the chair.",
         "Rest seated for a minute. That is one rung."
       ],
+      "show": [
+        "sitToStandHands|5 sit to stands",
+        "heelRaise|10 heel raises",
+        "miniSquat|6 small knee bends",
+        "rest|Rest: one rung done!"
+      ],
       "dose": "Two or three rungs."
     },
     "gentle": {
@@ -55,6 +67,12 @@
         "Fifteen seated heel lifts.",
         "Eight knee straightens on each leg.",
         "Rest for a minute. That is one rung."
+      ],
+      "show": [
+        "sitToStandHands|5 stands or half-rises",
+        "seatedHeel|15 heel lifts",
+        "kneeExt|8 knee straightens",
+        "rest|Rest: one rung done!"
       ],
       "dose": "Two rungs."
     }

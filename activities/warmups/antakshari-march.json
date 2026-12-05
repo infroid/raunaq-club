@@ -28,6 +28,11 @@
         "When the leader claps, the song stops. The next team must start a song with its last letter.",
         "Keep marching while you think."
       ],
+      "show": [
+        "sing|March and sing",
+        "leaderCall|Clap! Next team’s turn",
+        "marchStand|Keep marching"
+      ],
       "dose": "Eight to ten songs, about ten minutes."
     },
     "steady": {
@@ -38,6 +43,11 @@
         "March to a comfortable height while singing.",
         "Sit and keep marching whenever you like."
       ],
+      "show": [
+        "chairSide|One hand on the chair",
+        "marchStand|March and sing",
+        "seatedMarch|Sit any time"
+      ],
       "dose": "Eight to ten songs, about ten minutes."
     },
     "gentle": {
@@ -47,6 +57,11 @@
         "Sit tall, away from the chair back.",
         "Lift knees in turn and swing your arms while you sing.",
         "Clap on every line ending."
+      ],
+      "show": [
+        "sitTall",
+        "seatedMarch|Knees up, arms swing",
+        "clapKnees|Clap on each line end"
       ],
       "dose": "Eight to ten songs, about ten minutes."
     }

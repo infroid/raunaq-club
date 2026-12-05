@@ -38,6 +38,12 @@
         "Station three: wall push-ups at arm’s length.",
         "Station four: side steps along the chair row. One minute at each."
       ],
+      "show": [
+        "sitToStand|Station 1: sit to stand",
+        "tandemHold|Station 2: heel to toe",
+        "wallPush|Station 3: wall push-ups",
+        "sideStepChair|Station 4: side steps"
+      ],
       "dose": "Two rounds of all four."
     },
     "steady": {
@@ -49,6 +55,12 @@
         "Station three: close-in wall push-ups.",
         "Station four: side steps holding the chairs. One minute at each."
       ],
+      "show": [
+        "sitToStandHands|Station 1: sit to stand",
+        "tandemHold|Station 2: heel to toe",
+        "wallPush|Station 3: close in",
+        "sideStepChair|Station 4: side steps"
+      ],
       "dose": "Two rounds of all four."
     },
     "gentle": {
@@ -59,6 +71,12 @@
         "Station two: seated heel and toe lifts.",
         "Station three: seated band row.",
         "Station four: stand holding the chair, feet together, for as long as is comfortable."
+      ],
+      "show": [
+        "seatedMarch|Station 1: march",
+        "seatedHeel|Station 2: heels, toes",
+        "bandRowSeat|Station 3: band row",
+        "twoHandHold|Station 4: stand, hold"
       ],
       "dose": "Two rounds of all four."
     }

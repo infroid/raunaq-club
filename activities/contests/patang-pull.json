@@ -33,6 +33,12 @@
         "Curl: stand on the band and curl both hands to your shoulders. Ten times.",
         "Swap with your partner."
       ],
+      "show": [
+        "bandPullStand|Pull apart × 10",
+        "bandPartner|Row: partner holds",
+        "bandCurl|Curl: stand on band",
+        "swap|Swap with your partner"
+      ],
       "dose": "Two rounds of all three."
     },
     "steady": {
@@ -44,6 +50,12 @@
         "Curl, seated: sit on the band and curl both hands. Ten times.",
         "Rest between each."
       ],
+      "show": [
+        "bandPullStand|Pull apart × 10",
+        "bandRowSeat|Seated row × 10",
+        "bandCurl|Seated curl × 10",
+        "rest|Rest between each"
+      ],
       "dose": "Two rounds of all three."
     },
     "gentle": {
@@ -54,6 +66,12 @@
         "Row: loop the band round your feet and pull back to your ribs. Eight times.",
         "Curl: sit on the band and curl one hand at a time. Eight times.",
         "Rest between each."
+      ],
+      "show": [
+        "bandPullSeat|Pull apart × 8",
+        "bandRowSeat|Row × 8",
+        "bottleSeat|Curl one hand × 8",
+        "rest|Rest between each"
       ],
       "dose": "Two rounds of all three."
     }

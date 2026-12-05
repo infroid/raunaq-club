@@ -24,6 +24,11 @@
         "Count round the circle, one number each.",
         "Clap instead of saying any multiple of three. Miss it, and you lead the next round."
       ],
+      "show": [
+        "marchStand|March in a circle",
+        "circle|Count round: 1, 2…",
+        "clapStand|Clap on 3, 6, 9"
+      ],
       "dose": "Ten minutes; switch to fours when it gets easy."
     },
     "steady": {
@@ -34,6 +39,11 @@
         "Count round the circle.",
         "Clap on multiples of three, one hand on the chair."
       ],
+      "show": [
+        "chairSide|March holding the chair",
+        "circle|Count round the circle",
+        "clapStand|Clap on 3, 6, 9"
+      ],
       "dose": "Ten minutes."
     },
     "gentle": {
@@ -43,6 +53,11 @@
         "Tap your feet seated.",
         "Count round the circle.",
         "Clap on multiples of three."
+      ],
+      "show": [
+        "toeTapSeat|Tap your feet",
+        "circle|Count round the circle",
+        "clapKnees|Clap on 3, 6, 9"
       ],
       "dose": "Ten minutes."
     }

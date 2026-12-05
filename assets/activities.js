@@ -346,6 +346,12 @@ const LIBRARY = {
       "Take one step to reach, then come back to centre.",
       "Leave anything in front of the seated row to the seated players."
      ],
+     "show": [
+      "feetWide|Back row, feet wide",
+      "balloonStand|Open hand, up and over",
+      "sideStep|One step, then back",
+      "balloonSeat|Front balls: seated row"
+     ],
      "dose": "Three games of four minutes."
     },
     "steady": {
@@ -357,6 +363,12 @@ const LIBRARY = {
       "Sit down any time and keep playing from the chair.",
       "Call ‘mine’ before you reach, so neighbours don’t collide."
      ],
+     "show": [
+      "chairFront|Back row, at a chair",
+      "balloonStand|Reach, don’t step",
+      "balloonSeat|Sit any time",
+      "balloonStand|Call ‘Mine!’"
+     ],
      "dose": "Three games of four minutes."
     },
     "gentle": {
@@ -367,6 +379,12 @@ const LIBRARY = {
       "Tap the balloon over with either hand.",
       "Feet may be used too: a foot tap earns a bonus point.",
       "Assistants return any balloon that drifts away."
+     ],
+     "show": [
+      "sitTall|Front row, by the net",
+      "balloonSeat|Tap it over",
+      "balloonSeat|Foot tap: bonus point",
+      "assistGive|Assistants fetch balloons"
      ],
      "dose": "Three games of four minutes."
     }
@@ -419,6 +437,12 @@ const LIBRARY = {
       "After ten curls, press both bottles overhead ten times, arms finishing beside your ears.",
       "Breathe out as you lift, in as you lower."
      ],
+     "show": [
+      "feetWide|1-litre bottle each hand",
+      "bottleStand|Curl up, lower slowly",
+      "pressStand|Then press overhead × 10",
+      "breatheSeat|Out as you lift"
+     ],
      "dose": "Two sets of ten curls and ten presses, one song each.",
      "harder": "Lower over four beats instead of two."
     },
@@ -431,6 +455,12 @@ const LIBRARY = {
       "Sit down for the presses: lift both bottles from your shoulders to overhead, or as high as your shoulders allow.",
       "Breathe out as you lift, in as you lower."
      ],
+     "show": [
+      "chairFront|500 ml bottle each hand",
+      "bottleStand|Curl × 10, slowly",
+      "pressSeat|Sit for the presses",
+      "breatheSeat|Out as you lift"
+     ],
      "dose": "Two sets of ten curls and eight presses.",
      "harder": "Do the presses standing, back near a wall."
     },
@@ -442,6 +472,12 @@ const LIBRARY = {
       "Curl one arm at a time to your shoulder and lower slowly.",
       "Then raise both arms forward to shoulder height, thumbs up, and lower.",
       "Rest your hands on your lap between sets."
+     ],
+     "show": [
+      "sitTall|500 ml bottles, or none",
+      "bottleSeat|One arm at a time",
+      "raiseFwd|Arms forward, thumbs up",
+      "rest|Hands on your lap"
      ],
      "dose": "Two sets of eight curls on each arm and eight raises.",
      "harder": "Curl both arms together."
@@ -495,6 +531,12 @@ const LIBRARY = {
       "Sit back down with control. Your bottom touches the seat; don’t drop.",
       "Repeat for 30 seconds. Your partner counts each full stand."
      ],
+     "show": [
+      "sitTall|Arms crossed, feet flat",
+      "sitToStand|Nose over toes, stand",
+      "slowSit|Sit back with control",
+      "partnerCount|30 s: partner counts"
+     ],
      "dose": "Two rounds of 30 seconds, with two minutes’ rest between. Your best round is your number.",
      "score": "Target: 12 full stands in 30 seconds.",
      "harder": "Hold a 1-litre bottle against your chest, or take three counts to sit down."
@@ -508,6 +550,12 @@ const LIBRARY = {
       "Push through your heels and stand up fully, sliding your hands up your thighs.",
       "Sit down slowly, reaching back with your hands for the seat if you need to."
      ],
+     "show": [
+      "sitTall|Shuffle forward",
+      "sitToStandHands|Hands on thighs, lean",
+      "sitToStandHands|Push through heels",
+      "slowSit|Sit down slowly"
+     ],
      "dose": "Two rounds of 30 seconds, with two minutes’ rest between.",
      "score": "Target: 8 full stands in 30 seconds.",
      "harder": "Try the last five stands with arms crossed."
@@ -520,6 +568,12 @@ const LIBRARY = {
       "Hands on the armrests or the seat. Lean forward, nose over toes.",
       "Push up to standing, or lift your bottom two inches and hold for two counts.",
       "Sit back slowly. Rest whenever you like."
+     ],
+     "show": [
+      "assistSeat|Armrests, helper by you",
+      "sitToStandHands|Lean, nose over toes",
+      "sitToStandHands|Stand, or lift 2 inches",
+      "rest|Sit back slowly"
      ],
      "dose": "Two sets of five, with a minute’s rest between.",
      "score": "Target: five assisted stands or half-rises in a set.",
@@ -574,6 +628,12 @@ const LIBRARY = {
       "Tap at 3 o’clock, then at 6 o’clock.",
       "Change legs and tap at 12, 9 and 6."
      ],
+     "show": [
+      "clockStand|Middle of the clock",
+      "clockStand|Tap 12 o’clock",
+      "clockStand|Tap 3, then 6",
+      "swap|Change legs: 12, 9, 6"
+     ],
      "dose": "Five rounds on each leg.",
      "harder": "Fingertips only on the chair."
     },
@@ -586,6 +646,12 @@ const LIBRARY = {
       "Tap at 3 o’clock and back. Skip 6 o’clock; that is a backward reach.",
       "Change feet and tap 12 and 9."
      ],
+     "show": [
+      "chairBehind|Both hands on the chair",
+      "clockStand|Tap 12 o’clock",
+      "clockStand|Tap 3; skip 6",
+      "swap|Change feet: 12 and 9"
+     ],
      "dose": "Five rounds with each foot.",
      "harder": "Add 6 o’clock with an assistant behind you."
     },
@@ -597,6 +663,12 @@ const LIBRARY = {
       "Reach your right foot to tap 12 o’clock, then back.",
       "Tap 3 o’clock, then as far round as is comfortable.",
       "Change feet and tap 12 and 9."
+     ],
+     "show": [
+      "clockSeat|Clock under your feet",
+      "clockSeat|Tap 12 o’clock",
+      "clockSeat|Tap 3, then further",
+      "swap|Change feet: 12 and 9"
      ],
      "dose": "Five rounds with each foot."
     }
@@ -648,6 +720,12 @@ const LIBRARY = {
       "For yellow, step back carefully with a look over your shoulder first.",
       "Later rounds: the leader calls the colour and shows a different one. Follow the voice."
      ],
+     "show": [
+      "colourStep|Stand in the middle",
+      "colourStep|Step on the colour",
+      "lookBack|Yellow: look, step back",
+      "leaderCall|Follow the voice!"
+     ],
      "dose": "Four rounds of ten calls.",
      "score": "One point a correct step, up to ten a round.",
      "harder": "Two colours in a row, such as ‘red, then blue’."
@@ -661,6 +739,12 @@ const LIBRARY = {
       "Step onto the colour and come back to the middle.",
       "Sit for a round whenever you like."
      ],
+     "show": [
+      "chairSide|Hand on the chair",
+      "clapStand|Yellow means clap twice",
+      "colourStep|Step on, step back",
+      "rest|Sit a round any time"
+     ],
      "dose": "Four rounds of ten calls.",
      "score": "One point a correct step or clap, up to ten a round.",
      "harder": "Let go of the chair for the side steps."
@@ -673,6 +757,12 @@ const LIBRARY = {
       "Tap the called colour with your nearest foot, then bring the foot back.",
       "Yellow means ‘tap both heels’.",
       "Keep your hands on your thighs or the chair."
+     ],
+     "show": [
+      "sitTall|Plates near your feet",
+      "clockSeat|Tap the colour",
+      "seatedHeel|Yellow: tap both heels",
+      "sitBack|Hands on your thighs"
      ],
      "dose": "Four rounds of ten calls.",
      "score": "One point a correct tap, up to ten a round."
@@ -726,6 +816,12 @@ const LIBRARY = {
       "Then walk backwards ten small steps beside the chair row, fingertips trailing on the chair backs.",
       "Keep your toes pointing forward throughout."
      ],
+     "show": [
+      "chairBehind|Face chairs, ball in hand",
+      "sideStepChair|10 steps right, 10 left",
+      "backStep|10 small steps back",
+      "sideStep|Toes point forward"
+     ],
      "dose": "Three rounds.",
      "score": "A point for each ball carried the length of the chair row.",
      "harder": "Bend your knees a little lower as you step."
@@ -739,6 +835,12 @@ const LIBRARY = {
       "At the end, an assistant takes the ball to the bucket for you.",
       "Walk backwards four small steps holding the chairs."
      ],
+     "show": [
+      "chairBehind|Hands on the chair backs",
+      "sideStepChair|Slide along the row",
+      "assistGive|Assistant takes the ball",
+      "backStep|4 small steps back"
+     ],
      "dose": "Three rounds.",
      "score": "A point for each length of the chair row.",
      "harder": "Use one hand on the chairs."
@@ -751,6 +853,12 @@ const LIBRARY = {
       "Step one foot out to the side, then bring it back.",
       "Ten times each side.",
       "If standing is tiring, do the same side taps seated."
+     ],
+     "show": [
+      "chairBehind|Hold the chair back",
+      "sideLeg|Step out, step back",
+      "count|10 each side",
+      "toeTapSeat|Tired? Do it seated"
      ],
      "dose": "Two sets of ten each side.",
      "score": "A point for each set of ten clean side taps; your rival counts."
@@ -803,6 +911,12 @@ const LIBRARY = {
       "Take it down into one stack.",
       "Step aside for the next player."
      ],
+     "show": [
+      "feetWide|At the table",
+      "cupStack|Build 3, 2, 1",
+      "cupStack|Take it down",
+      "tag|Step aside: next player"
+     ],
      "dose": "Three rounds.",
      "harder": "Ten cups: four, three, two, one.",
      "score": "Your turn counts when the pyramid stands. Each level’s task takes about the same time."
@@ -816,6 +930,12 @@ const LIBRARY = {
       "Take it down into one stack.",
       "Do it twice, to match the time of a six-cup build."
      ],
+     "show": [
+      "cupStack|Hip touching the table",
+      "cupStack|Build 2 and 1",
+      "cupStack|Take it down",
+      "cupStack|Do it twice"
+     ],
      "dose": "Three rounds.",
      "score": "Two three-cup pyramids match one six-cup pyramid."
     },
@@ -827,6 +947,12 @@ const LIBRARY = {
       "Build a pyramid of two and one.",
       "Take it down into one stack.",
       "Do it twice."
+     ],
+     "show": [
+      "write|Sit close to the table",
+      "cupStack|Build 2 and 1",
+      "cupStack|Take it down",
+      "cupStack|Do it twice"
      ],
      "dose": "Three rounds.",
      "score": "Two three-cup pyramids match one six-cup pyramid."
@@ -879,6 +1005,12 @@ const LIBRARY = {
       "Reach each arm up in turn for eight counts.",
       "Quarter turn and repeat, facing a new wall."
      ],
+     "show": [
+      "danceStand|Step-touch: 8 counts",
+      "sideStep|Side-together-side, clap",
+      "danceStand|Arms up in turn",
+      "turn|Quarter turn, repeat"
+     ],
      "dose": "Three songs, with water between each."
     },
     "steady": {
@@ -890,6 +1022,12 @@ const LIBRARY = {
       "Reach each arm up in turn for eight counts.",
       "Instead of the quarter turn, march on the spot for four counts."
      ],
+     "show": [
+      "danceStand|Step-touch at your chair",
+      "clapStand|Small side steps, clap",
+      "danceStand|Arms up in turn",
+      "marchStand|March 4 counts"
+     ],
      "dose": "Three songs, sitting out any verse you like."
     },
     "gentle": {
@@ -900,6 +1038,12 @@ const LIBRARY = {
       "Knee lifts in turn for eight counts.",
       "Reach each arm up in turn for eight counts.",
       "Clap, shoulder shimmy, and start again."
+     ],
+     "show": [
+      "toeTapSeat|Toe taps: 8 counts",
+      "seatedMarch|Knee lifts: 8 counts",
+      "danceSeat|Arms up in turn",
+      "shimmy|Clap and shimmy"
      ],
      "dose": "Three songs, with water between each."
     }
@@ -953,6 +1097,12 @@ const LIBRARY = {
       "Add a step to the side and back on counts three and four.",
       "Change partners at the end of each verse by stepping one place along the line."
      ],
+     "show": [
+      "pairs|Face your partner",
+      "dandiya|Tap own, theirs, own",
+      "sideStep|Step side on 3 and 4",
+      "walkBack|Move one place along"
+     ],
      "dose": "Three songs of three to four minutes.",
      "score": "One point for each verse you keep time. The same at every level."
     },
@@ -965,6 +1115,12 @@ const LIBRARY = {
       "Hold one stick and touch the chair back with that hand if you like.",
       "Sit for a verse whenever you want."
      ],
+     "show": [
+      "pairs|In front of your chair",
+      "kneeBend|Bend knees to the beat",
+      "chairSide|One hand may touch chair",
+      "rest|Sit a verse any time"
+     ],
      "dose": "Three songs of three to four minutes.",
      "score": "One point for each verse you keep time. The same at every level."
     },
@@ -976,6 +1132,12 @@ const LIBRARY = {
       "Tap your own sticks, then your partner’s, at chest height.",
       "Add a foot tap on counts three and four.",
       "Seated players change partners by the standing players moving, not you."
+     ],
+     "show": [
+      "pairsSeat|Sit facing a partner",
+      "dandiya|Tap sticks at chest",
+      "toeTapSeat|Foot tap on 3 and 4",
+      "pairsSeat|Standing players move"
      ],
      "dose": "Three songs of three to four minutes.",
      "score": "One point for each verse you keep time. The same at every level."
@@ -1031,6 +1193,12 @@ const LIBRARY = {
       "Station three: wall push-ups at arm’s length.",
       "Station four: side steps along the chair row. One minute at each."
      ],
+     "show": [
+      "sitToStand|Station 1: sit to stand",
+      "tandemHold|Station 2: heel to toe",
+      "wallPush|Station 3: wall push-ups",
+      "sideStepChair|Station 4: side steps"
+     ],
      "dose": "Two rounds of all four."
     },
     "steady": {
@@ -1042,6 +1210,12 @@ const LIBRARY = {
       "Station three: close-in wall push-ups.",
       "Station four: side steps holding the chairs. One minute at each."
      ],
+     "show": [
+      "sitToStandHands|Station 1: sit to stand",
+      "tandemHold|Station 2: heel to toe",
+      "wallPush|Station 3: close in",
+      "sideStepChair|Station 4: side steps"
+     ],
      "dose": "Two rounds of all four."
     },
     "gentle": {
@@ -1052,6 +1226,12 @@ const LIBRARY = {
       "Station two: seated heel and toe lifts.",
       "Station three: seated band row.",
       "Station four: stand holding the chair, feet together, for as long as is comfortable."
+     ],
+     "show": [
+      "seatedMarch|Station 1: march",
+      "seatedHeel|Station 2: heels, toes",
+      "bandRowSeat|Station 3: band row",
+      "twoHandHold|Station 4: stand, hold"
      ],
      "dose": "Two rounds of all four."
     }
@@ -1103,6 +1283,12 @@ const LIBRARY = {
       "Event three: pass-it-on relay, standing with overhead passes.",
       "Each team must field every member at least once."
      ],
+     "show": [
+      "balloonStand|Event 1: volleyball",
+      "tossStand|Event 2: target toss",
+      "relayStand|Event 3: relay",
+      "line|Everyone plays once"
+     ],
      "dose": "Ten minutes for each event."
     },
     "steady": {
@@ -1114,6 +1300,12 @@ const LIBRARY = {
       "Event three: pass-it-on relay, side passes only.",
       "Sit whenever you like; your points still count."
      ],
+     "show": [
+      "balloonStand|Event 1: at a chair",
+      "tossStand|Event 2: closer line",
+      "relayStand|Event 3: side passes",
+      "rest|Sit; points still count"
+     ],
      "dose": "Ten minutes for each event."
     },
     "gentle": {
@@ -1124,6 +1316,12 @@ const LIBRARY = {
       "Event two: target toss from a chair, a metre closer.",
       "Event three: pass-it-on relay, seated.",
       "Seated points count exactly the same as standing points."
+     ],
+     "show": [
+      "balloonSeat|Event 1: front row",
+      "tossSeat|Event 2: from a chair",
+      "relaySeat|Event 3: seated relay",
+      "board|Same points as standing"
      ],
      "dose": "Ten minutes for each event."
     }
@@ -1173,6 +1371,12 @@ const LIBRARY = {
       "Station three: pull a medium band apart at chest height.",
       "One minute at each, moving on the whistle."
      ],
+     "show": [
+      "miniSquat|Station 1: knee bends",
+      "sideLeg|Station 2: side leg lift",
+      "bandPullStand|Station 3: band apart",
+      "station|1 minute each"
+     ],
      "dose": "Two rounds."
     },
     "steady": {
@@ -1184,6 +1388,12 @@ const LIBRARY = {
       "Station three: seated band pull-apart with a light band.",
       "One minute at each, sitting to rest as you need."
      ],
+     "show": [
+      "miniSquat|Station 1: very small",
+      "sideLeg|Station 2: small lift",
+      "bandPullSeat|Station 3: seated band",
+      "rest|Sit to rest"
+     ],
      "dose": "Two rounds."
     },
     "gentle": {
@@ -1194,6 +1404,12 @@ const LIBRARY = {
       "Station two: band round your knees, press them apart and hold for three counts.",
       "Station three: pull a light band apart at chest height.",
       "One minute at each, staying in your chair."
+     ],
+     "show": [
+      "kneeExt|Station 1: hold 5",
+      "kneePress|Station 2: knees apart",
+      "bandPullSeat|Station 3: band apart",
+      "sitTall|Stay in your chair"
      ],
      "dose": "Two rounds."
     }
@@ -1245,6 +1461,12 @@ const LIBRARY = {
       "Leg moves: marching, heel raises or side steps.",
       "Clap moves: clap a rhythm while marching."
      ],
+     "show": [
+      "chairFront|Chair behind you",
+      "armCircles|Arm moves",
+      "marchStand|Leg moves",
+      "clapStand|Clap and march"
+     ],
      "dose": "Ten counts a number, about 30 numbers.",
      "score": "A number counts for the team when every player has done its move at their own level."
     },
@@ -1257,6 +1479,12 @@ const LIBRARY = {
       "Leg moves: march, heel raises or a small side step.",
       "Sit for any number you like and do it seated."
      ],
+     "show": [
+      "chairSide|Hand on the chair",
+      "armCircles|Free arm, then swap",
+      "heelRaise|March, heels, side step",
+      "sitTall|Sit for any number"
+     ],
      "dose": "Ten counts a number, about 30 numbers.",
      "score": "Same as Active: your seated or standing version counts the same."
     },
@@ -1268,6 +1496,12 @@ const LIBRARY = {
       "Arm moves: reach, punch or circle.",
       "Leg moves: seated march, heel and toe taps, or knee lifts.",
       "Clap moves: clap and tap your knees."
+     ],
+     "show": [
+      "sitTall",
+      "punch|Reach, punch or circle",
+      "seatedMarch|March, taps, knee lifts",
+      "clapKnees|Clap, tap your knees"
      ],
      "dose": "Ten counts a number, about 30 numbers.",
      "score": "Same as Active: your seated version counts the same."
@@ -1326,6 +1560,12 @@ const LIBRARY = {
       "Get up and go: from sitting, stand, walk at your normal safe pace round the cone 3 metres away, and sit back down. Best of two.",
       "Grip: stand, arm by your side, squeeze the meter as hard as you can for three seconds. Twice with each hand; your best counts."
      ],
+     "show": [
+      "sitToStand|Chair stand: 30 s",
+      "statue|Balance: 4 positions",
+      "getUpGo|Get up and go",
+      "gripMeter|Grip: 3 s squeeze"
+     ],
      "dose": "One timed attempt at each check, after a practice. Rest as long as you like between stations."
     },
     "steady": {
@@ -1337,6 +1577,12 @@ const LIBRARY = {
       "Get up and go: as for Active, with your stick if you normally use one. The card notes it.",
       "Grip: seated or standing, whichever you prefer. The card notes it."
      ],
+     "show": [
+      "card|Card notes arms or hands",
+      "assist|Balance, helper beside",
+      "walkStick|Get up and go",
+      "gripMeter|Grip: sit or stand"
+     ],
      "dose": "One timed attempt at each check, after a practice."
     },
     "gentle": {
@@ -1347,6 +1593,12 @@ const LIBRARY = {
       "Balance: feet together, holding the chair, then let go if you feel ready. The assistant keeps a hand close.",
       "Get up and go: only if you normally walk indoors on your own, with your stick or walker and an assistant walking beside you. Otherwise skip it.",
       "Grip: seated, elbow bent at a right angle, squeeze the meter for three seconds."
+     ],
+     "show": [
+      "assistSeat|Armrests, helper beside",
+      "twoHandHold|Feet together at chair",
+      "assistWalk|Only if you walk alone",
+      "gripMeter|Grip: seated, 3 s"
      ],
      "dose": "One attempt at each check you are comfortable with. Skipping a check is always fine."
     }
@@ -1400,6 +1652,12 @@ const LIBRARY = {
       "Ten small knee bends holding the chair.",
       "Rest for a minute. That is one rung."
      ],
+     "show": [
+      "sitToStand|5 sit to stands",
+      "heelRaise|10 heel raises",
+      "miniSquat|10 small knee bends",
+      "rest|Rest: one rung done!"
+     ],
      "dose": "Three rungs."
     },
     "steady": {
@@ -1411,6 +1669,12 @@ const LIBRARY = {
       "Six very small knee bends, both hands on the chair.",
       "Rest seated for a minute. That is one rung."
      ],
+     "show": [
+      "sitToStandHands|5 sit to stands",
+      "heelRaise|10 heel raises",
+      "miniSquat|6 small knee bends",
+      "rest|Rest: one rung done!"
+     ],
      "dose": "Two or three rungs."
     },
     "gentle": {
@@ -1421,6 +1685,12 @@ const LIBRARY = {
       "Fifteen seated heel lifts.",
       "Eight knee straightens on each leg.",
       "Rest for a minute. That is one rung."
+     ],
+     "show": [
+      "sitToStandHands|5 stands or half-rises",
+      "seatedHeel|15 heel lifts",
+      "kneeExt|8 knee straightens",
+      "rest|Rest: one rung done!"
      ],
      "dose": "Two rungs."
     }
@@ -1470,6 +1740,12 @@ const LIBRARY = {
       "Eight wall push-ups at arm’s length.",
       "Rest for a minute and repeat."
      ],
+     "show": [
+      "pressStand|10 curl and press",
+      "putDown|Bottles on a chair",
+      "wallPush|8 wall push-ups",
+      "rest|Rest 1 min, repeat"
+     ],
      "dose": "Three rounds."
     },
     "steady": {
@@ -1481,6 +1757,12 @@ const LIBRARY = {
       "Six close-in wall push-ups.",
       "Rest for a minute and repeat."
      ],
+     "show": [
+      "bottleStand|8 standing curls",
+      "pressSeat|Sit: 8 presses",
+      "wallPush|6 close-in push-ups",
+      "rest|Rest 1 min, repeat"
+     ],
      "dose": "Two rounds."
     },
     "gentle": {
@@ -1491,6 +1773,12 @@ const LIBRARY = {
       "Eight lifts to forehead height, or overhead if your shoulders allow.",
       "Press your palms together in front of your chest for five counts, five times.",
       "Rest for a minute and repeat."
+     ],
+     "show": [
+      "bottleSeat|8 seated curls",
+      "pressSeat|8 lifts up",
+      "palms|Palms press: 5 counts",
+      "rest|Rest 1 min, repeat"
      ],
      "dose": "Two rounds."
     }
@@ -1537,6 +1825,12 @@ const LIBRARY = {
       "On the next race, turn at the waist and pass it to the side.",
       "Keep your feet still; turn from your middle."
      ],
+     "show": [
+      "chairFront|Feet wide",
+      "relayStand|Overhead to the back",
+      "twist|Next race: to the side",
+      "feetWide|Feet still, turn waist"
+     ],
      "dose": "Three races."
     },
     "steady": {
@@ -1548,6 +1842,12 @@ const LIBRARY = {
       "Skip the overhead pass: hand it to the side instead.",
       "Sit down whenever you like and keep passing."
      ],
+     "show": [
+      "chairFront|Feet wide",
+      "relayStand|Pass at chest height",
+      "twist|Side pass, no overhead",
+      "relaySeat|Sit any time"
+     ],
      "dose": "Three races."
     },
     "gentle": {
@@ -1558,6 +1858,12 @@ const LIBRARY = {
       "Take the ball at chest height and lift it overhead if your shoulders allow, or pass it to the side.",
       "Turn at the waist slowly, both feet flat.",
       "An assistant carries the ball back to the front."
+     ],
+     "show": [
+      "sitTall",
+      "relaySeat|Overhead, or to the side",
+      "twist|Turn slowly at the waist",
+      "assistGive|Assistant brings it back"
      ],
      "dose": "Three races."
     }
@@ -1607,6 +1913,12 @@ const LIBRARY = {
       "Curl: stand on the band and curl both hands to your shoulders. Ten times.",
       "Swap with your partner."
      ],
+     "show": [
+      "bandPullStand|Pull apart × 10",
+      "bandPartner|Row: partner holds",
+      "bandCurl|Curl: stand on band",
+      "swap|Swap with your partner"
+     ],
      "dose": "Two rounds of all three."
     },
     "steady": {
@@ -1618,6 +1930,12 @@ const LIBRARY = {
       "Curl, seated: sit on the band and curl both hands. Ten times.",
       "Rest between each."
      ],
+     "show": [
+      "bandPullStand|Pull apart × 10",
+      "bandRowSeat|Seated row × 10",
+      "bandCurl|Seated curl × 10",
+      "rest|Rest between each"
+     ],
      "dose": "Two rounds of all three."
     },
     "gentle": {
@@ -1628,6 +1946,12 @@ const LIBRARY = {
       "Row: loop the band round your feet and pull back to your ribs. Eight times.",
       "Curl: sit on the band and curl one hand at a time. Eight times.",
       "Rest between each."
+     ],
+     "show": [
+      "bandPullSeat|Pull apart × 8",
+      "bandRowSeat|Row × 8",
+      "bottleSeat|Curl one hand × 8",
+      "rest|Rest between each"
      ],
      "dose": "Two rounds of all three."
     }
@@ -1679,6 +2003,12 @@ const LIBRARY = {
       "Stand at the table, feet apart, to stack.",
       "Walk back to the line along the side, not across."
      ],
+     "show": [
+      "pithu|Throw from the far line",
+      "cupStack|Walk up, rebuild",
+      "feetWide|Feet apart to stack",
+      "walkBack|Back along the side"
+     ],
      "dose": "Turns for ten minutes.",
      "harder": "Use your other hand to throw.",
      "score": "Each player knocks and rebuilds the same share of cups, so every level adds equally to the tower count."
@@ -1692,6 +2022,12 @@ const LIBRARY = {
       "Pass cups to Gentle players at the table.",
       "Sit whenever you need to."
      ],
+     "show": [
+      "tossStand|Middle line, chair beside",
+      "cupStack|Rebuild, hand on table",
+      "assistGive|Pass cups to Gentle",
+      "rest|Sit when you need to"
+     ],
      "dose": "Turns for ten minutes.",
      "score": "Your nearer line keeps your share of the count equal to Active."
     },
@@ -1703,6 +2039,12 @@ const LIBRARY = {
       "Then sit at the table and build the bottom row of the tower.",
       "Team-mates pass you the cups.",
       "Count the cups aloud as you build."
+     ],
+     "show": [
+      "tossSeat|Near line, seated",
+      "cupStack|Build the bottom row",
+      "assistGive|Team-mates pass cups",
+      "count|Count the cups aloud"
      ],
      "dose": "Turns for ten minutes.",
      "score": "Your nearer line and seated building keep your share of the count equal to Active."
@@ -1756,6 +2098,12 @@ const LIBRARY = {
       "On ‘halt’, stop in two steps. On ‘about turn’, turn on the spot in four small steps.",
       "March back, salute the flag and stand at ease."
      ],
+     "show": [
+      "line|Line up, arm’s length",
+      "parade|March 8 steps",
+      "turn|Halt; about turn",
+      "salute|March back, salute"
+     ],
      "dose": "Three rehearsals, then one judged march-past for each team."
     },
     "steady": {
@@ -1767,6 +2115,12 @@ const LIBRARY = {
       "On ‘halt’, stop in three steps. On ‘about turn’, turn in six small steps.",
       "March back and salute the flag."
      ],
+     "show": [
+      "parade|March beside the chairs",
+      "parade|March 4 steps",
+      "turn|Halt; turn in 6 steps",
+      "salute|March back, salute"
+     ],
      "dose": "Three rehearsals, then one judged march-past."
     },
     "gentle": {
@@ -1777,6 +2131,12 @@ const LIBRARY = {
       "March your feet on the leader’s count, arms swinging.",
       "On ‘halt’, bring both feet together. On ‘eyes right’, turn your head and chest slowly to the right.",
       "Salute the flag."
+     ],
+     "show": [
+      "sitTall|Sit in your team’s row",
+      "seatedMarch|March your feet",
+      "twist|Halt; eyes right",
+      "salute|Salute the flag"
      ],
      "dose": "Three rehearsals, then one judged march-past."
     }
@@ -1827,6 +2187,12 @@ const LIBRARY = {
       "Turn slowly in small steps, walk back, and place the bags on the stool.",
       "Shake out your hands."
      ],
+     "show": [
+      "pickBags|A bag in each hand",
+      "carryStand|Walk 10 m tall",
+      "turn|Turn, walk back, put down",
+      "shake|Shake out your hands"
+     ],
      "dose": "Four trips.",
      "score": "Each trip walked tall scores a point."
     },
@@ -1839,6 +2205,12 @@ const LIBRARY = {
       "Turn slowly in small steps and walk back.",
       "Place the bags on the stool and sit for a moment."
      ],
+     "show": [
+      "pickBags|One bottle in each bag",
+      "carryStand|Walk 5 m by chairs",
+      "turn|Turn slowly, walk back",
+      "rest|Put down, sit a moment"
+     ],
      "dose": "Four trips.",
      "score": "Each trip walked tall scores a point."
     },
@@ -1850,6 +2222,12 @@ const LIBRARY = {
       "Lift the bag with both hands onto your lap.",
       "Lift it to chest height, then return it to the stool.",
       "Keep your back tall."
+     ],
+     "show": [
+      "liftSeat|Bag on a stool",
+      "liftSeat|Lift it onto your lap",
+      "liftSeat|To chest, then back",
+      "sitTall|Keep your back tall"
      ],
      "dose": "Two sets of eight.",
      "score": "Each clean lift from stool to lap to chest scores a point."
@@ -1900,6 +2278,12 @@ const LIBRARY = {
       "Sit down slowly over four counts, touching the seat lightly.",
       "Stand again without resting."
      ],
+     "show": [
+      "slowSit|Bottle held to chest",
+      "sitToStand|Stand at normal speed",
+      "slowSit|Sit down over 4 counts",
+      "sitToStand|Stand again, no rest"
+     ],
      "dose": "Two sets of eight.",
      "score": "Last to touch the seat wins the point.",
      "harder": "Six counts down."
@@ -1913,6 +2297,12 @@ const LIBRARY = {
       "Sit down over four counts.",
       "Stand up using your hands on your thighs."
      ],
+     "show": [
+      "chairFront|Backs of legs on chair",
+      "sitToStandHands|Reach back if needed",
+      "slowSit|Sit down over 4 counts",
+      "sitToStandHands|Stand, hands on thighs"
+     ],
      "dose": "Two sets of six.",
      "score": "Last to touch the seat wins the point.",
      "harder": "Keep your hands off the chair on the way down."
@@ -1925,6 +2315,12 @@ const LIBRARY = {
       "Straighten one knee until the leg is level, or as far as it goes.",
       "Hold for five counts with your toes pulled towards you.",
       "Lower slowly over three counts."
+     ],
+     "show": [
+      "sitTall|Hold the seat sides",
+      "kneeExt|Straighten one knee",
+      "hold|Hold 5, toes up",
+      "kneeExt|Lower over 3 counts"
      ],
      "dose": "Two sets of eight on each leg.",
      "score": "Longest steady knee hold wins the point, up to ten seconds."
@@ -1977,6 +2373,12 @@ const LIBRARY = {
       "Bend at the knees, not the back.",
       "Stay behind the line until the ball stops."
      ],
+     "show": [
+      "stance|Behind the line",
+      "boccia|Swing low, let it roll",
+      "boccia|Bend knees, not back",
+      "stance|Stay till it stops"
+     ],
      "dose": "Six ends, one or two balls each an end.",
      "harder": "Throw from the back line, two metres further.",
      "score": "Each ball counts the same, whatever the level. Lines are set so every level has the same chance."
@@ -1990,6 +2392,12 @@ const LIBRARY = {
       "Use either hand.",
       "Sit between turns."
      ],
+     "show": [
+      "chairSide|Chair at your side",
+      "boccia|Roll, don’t lean",
+      "swap|Either hand",
+      "rest|Sit between turns"
+     ],
      "dose": "Six ends, one or two balls each an end.",
      "harder": "Roll without touching the chair.",
      "score": "Your line is one metre closer than Active, so each ball counts the same."
@@ -2002,6 +2410,12 @@ const LIBRARY = {
       "Swing the ball beside the chair and let it go forward.",
       "Sit back tall after each ball.",
       "An assistant hands you each ball."
+     ],
+     "show": [
+      "sitTall|At the line, feet apart",
+      "tossSeat|Swing beside the chair",
+      "sitTall|Sit back tall",
+      "assistGive|Assistant hands balls"
      ],
      "dose": "Six ends, one or two balls each an end.",
      "score": "Your line is one and a half metres closer than Active, so each ball counts the same."
@@ -2055,6 +2469,12 @@ const LIBRARY = {
       "Step down with the right, then the left.",
       "After ten, lead with the left foot."
      ],
+     "show": [
+      "stepUp|Hand on the rail",
+      "stepUp|Up right, then left",
+      "stepUp|Down right, then left",
+      "swap|After 10, lead left"
+     ],
      "dose": "Two sets of ten on each leg.",
      "score": "Ten step-ups add ten metres.",
      "harder": "Hold a 500 ml bottle in your free hand."
@@ -2068,6 +2488,12 @@ const LIBRARY = {
       "Step down with the weaker leg first: ‘down with the bad’.",
       "Rest seated after each set."
      ],
+     "show": [
+      "assist|Rail, or a helper",
+      "stairs|Up with the strong leg",
+      "stairs|Down with the weak leg",
+      "rest|Rest seated each set"
+     ],
      "dose": "Two sets of six on each leg.",
      "score": "Six step-ups add ten metres.",
      "harder": "Lead with the weaker leg on the way up."
@@ -2080,6 +2506,12 @@ const LIBRARY = {
       "Lift one knee as high as is comfortable, lower, then the other.",
       "March for thirty seconds, rest for thirty.",
       "If you are steady standing, hold the rail and tap one foot onto the step instead."
+     ],
+     "show": [
+      "sitTall|Hold the seat sides",
+      "seatedMarch|One knee, then other",
+      "seatedMarch|30 s on, 30 s rest",
+      "stepUp|Steady? Tap the step"
      ],
      "dose": "Three rounds of thirty seconds.",
      "score": "Thirty seconds of unbroken marching adds ten metres."
@@ -2135,6 +2567,12 @@ const LIBRARY = {
       "Keep your eyes ahead, not on your feet.",
       "Walk back beside the grid to your team."
      ],
+     "show": [
+      "grid|Read the pattern card",
+      "stapu|Forward, side, diagonal",
+      "eyesAhead|Eyes ahead",
+      "walkBack|Back beside the grid"
+     ],
      "dose": "Six patterns, two lengths each.",
      "score": "A pattern with no mistakes scores three. One mistake scores two. Finishing scores one.",
      "harder": "Patterns with backward steps, or the leader calls the pattern aloud instead of showing it."
@@ -2148,6 +2586,12 @@ const LIBRARY = {
       "Only forward and sideways steps.",
       "Pause on any square for as long as you like."
      ],
+     "show": [
+      "stapu|First 5 rows only",
+      "stapu|Hand free for chairs",
+      "stapu|Forward and side only",
+      "hold|Pause any time"
+     ],
      "dose": "Six patterns, one length each.",
      "score": "Same as Active: three for no mistakes, two for one mistake, one for finishing.",
      "harder": "Step without touching the chairs."
@@ -2160,6 +2604,12 @@ const LIBRARY = {
       "Move one foot to each square in the pattern, then back to the start.",
       "Say the square aloud as you touch it: front, side, back.",
       "Change feet each pattern."
+     ],
+     "show": [
+      "grid|4 squares by your chair",
+      "clockSeat|Tap the pattern",
+      "count|Say: front, side, back",
+      "swap|Change feet"
      ],
      "dose": "Six patterns, each foot in turn.",
      "score": "Same as Active: three for no mistakes, two for one mistake, one for finishing."
@@ -2214,6 +2664,12 @@ const LIBRARY = {
       "Station three: wall push-ups at arm’s length, for one minute.",
       "Walk to the next station on the whistle. One minute’s rest between."
      ],
+     "show": [
+      "sitToStand|Station 1: 1 minute",
+      "heelRaise|Station 2: 1 minute",
+      "wallPush|Station 3: 1 minute",
+      "station|Whistle: next station"
+     ],
      "dose": "Two rounds of all three stations."
     },
     "steady": {
@@ -2225,6 +2681,12 @@ const LIBRARY = {
       "Station three: wall push-ups standing a little closer to the wall, for one minute.",
       "Sit for the minute’s rest between stations."
      ],
+     "show": [
+      "sitToStandHands|Station 1: 1 minute",
+      "heelRaise|Station 2: 1 minute",
+      "wallPush|Station 3: closer",
+      "rest|Sit for the rest"
+     ],
      "dose": "Two rounds of all three stations."
     },
     "gentle": {
@@ -2235,6 +2697,12 @@ const LIBRARY = {
       "Station two: straighten one knee, hold for three counts, lower. Alternate legs for one minute.",
       "Station three: seated punches forward, slow and long, for one minute.",
       "Stay in your chair. The assistants change the music for each station."
+     ],
+     "show": [
+      "seatedMarch|Station 1: march",
+      "kneeExt|Station 2: knee hold",
+      "punch|Station 3: punches",
+      "sing|Stay seated; music"
      ],
      "dose": "Two rounds, with a minute’s rest after each station."
     }
@@ -2284,6 +2752,12 @@ const LIBRARY = {
       "When steady, lift your fingertips so they hover just above the chair.",
       "Aim for 30 seconds. Change legs."
      ],
+     "show": [
+      "chairSide|Fingertips on the chair",
+      "oneLeg|Lift a foot, freeze",
+      "statue|Hands hover above",
+      "swap|30 s, change legs"
+     ],
      "dose": "Three holds on each leg. We record your best time.",
      "score": "A point for every three seconds, up to ten points (30 seconds).",
      "harder": "Turn your head slowly left and right while you hold."
@@ -2297,6 +2771,12 @@ const LIBRARY = {
       "Stand tall, eyes on a spot on the wall, and hold.",
       "Change the front foot."
      ],
+     "show": [
+      "chairBehind|One hand on the chair",
+      "tandemHold|Heel touching toe",
+      "eyesAhead|Eyes on a spot, hold",
+      "swap|Change the front foot"
+     ],
      "dose": "Three holds with each foot in front.",
      "score": "A point for every two seconds, up to ten points (20 seconds).",
      "harder": "Lift the fingertips to hover above the chair."
@@ -2309,6 +2789,12 @@ const LIBRARY = {
       "Bring your feet together and stand tall.",
       "Next, slide one foot half a step forward, so its heel is beside the other foot’s big toe, and hold.",
       "Change the front foot."
+     ],
+     "show": [
+      "assist|Both hands, helper by you",
+      "feetTogether|Feet together, tall",
+      "tandemHold|Half a step forward",
+      "swap|Change the front foot"
      ],
      "dose": "Three holds in each position.",
      "score": "A point for every second, up to ten points (10 seconds).",
@@ -2364,6 +2850,12 @@ const LIBRARY = {
       "Shift left as your hands float back, changing which hand is on top.",
       "Breathe out with every shift."
      ],
+     "show": [
+      "feetWide|Feet wide, knees soft",
+      "taiChiStand|Shift right, hands float",
+      "taiChiStand|Shift left, swap hands",
+      "breatheSeat|Breathe out each shift"
+     ],
      "dose": "Two rounds of five minutes.",
      "harder": "Add a slow side step with each shift."
     },
@@ -2376,6 +2868,12 @@ const LIBRARY = {
       "Shift back to the left.",
       "Sit down whenever you like and carry on seated."
      ],
+     "show": [
+      "chairFront|In front of your chair",
+      "taiChiStand|A little to the right",
+      "taiChiStand|Back to the left",
+      "taiChiSeat|Sit any time"
+     ],
      "dose": "Two rounds of five minutes, sitting for a minute between.",
      "harder": "Widen your stance."
     },
@@ -2387,6 +2885,12 @@ const LIBRARY = {
       "Let your hands float to the right as you turn your chest to the right.",
       "Float back to the left.",
       "Add a gentle foot tap on each side when you feel ready."
+     ],
+     "show": [
+      "sitTall|Feet flat and apart",
+      "taiChiSeat|Hands float right",
+      "taiChiSeat|Float back left",
+      "toeTapSeat|Add a foot tap"
      ],
      "dose": "Two rounds of five minutes."
     }
@@ -2436,6 +2940,12 @@ const LIBRARY = {
       "Return your weight to the back foot before the next throw.",
       "Swap your front foot after every three throws."
      ],
+     "show": [
+      "stance|One foot a step ahead",
+      "tossStand|Throw, weight forward",
+      "stance|Weight back",
+      "swap|Swap feet every 3"
+     ],
      "dose": "Three turns of six throws each."
     },
     "steady": {
@@ -2447,6 +2957,12 @@ const LIBRARY = {
       "Throw underarm without leaning past your front foot.",
       "Use each hand in turn."
      ],
+     "show": [
+      "chairSide|Closer line, chair by you",
+      "stance|Small step forward",
+      "tossStand|Throw, don’t lean",
+      "swap|Each hand in turn"
+     ],
      "dose": "Three turns of six throws each."
     },
     "gentle": {
@@ -2457,6 +2973,12 @@ const LIBRARY = {
       "Lean forward a little and throw underarm.",
       "Use each hand in turn.",
       "Sit back tall between throws."
+     ],
+     "show": [
+      "sitTall|Front of the chair",
+      "tossSeat|Lean a little, throw",
+      "swap|Each hand in turn",
+      "sitTall|Sit back tall"
      ],
      "dose": "Three turns of six throws each."
     }
@@ -2508,6 +3030,12 @@ const LIBRARY = {
       "Walk ten steps looking ahead, free hand hovering over the chairs.",
       "Turn slowly in small steps and walk back."
      ],
+     "show": [
+      "chairSide|Bean bag on your palm",
+      "tandemHold|Heel touching toe",
+      "tandemWalk|10 steps, look ahead",
+      "turn|Turn, walk back"
+     ],
      "dose": "Three lengths, with a rest between.",
      "score": "A clean length scores three, one touch of the chairs scores two, a dropped bag scores one.",
      "harder": "Pause for two counts on every third step."
@@ -2521,6 +3049,12 @@ const LIBRARY = {
       "Walk ten steps, sliding your hand along the chairs. Look ahead.",
       "Turn slowly in small steps and walk back."
      ],
+     "show": [
+      "chairSide|Hand on the chairs",
+      "tandemHold|Close to heel to toe",
+      "tandemWalk|10 steps, slide hand",
+      "turn|Turn, walk back"
+     ],
      "dose": "Three lengths, with a seated rest between.",
      "score": "A length without a grab scores three, one grab scores two, two or more score one.",
      "harder": "Carry the bean bag on your free hand."
@@ -2533,6 +3067,12 @@ const LIBRARY = {
       "Place one foot in front of the other, heel near toe, and hold.",
       "Change the front foot.",
       "Then stand feet apart and rock your weight slowly from side to side, ten times."
+     ],
+     "show": [
+      "assist|Both hands, helper by you",
+      "tandemHold|Heel near toe, hold",
+      "swap|Change the front foot",
+      "rock|Rock side to side × 10"
      ],
      "dose": "Three holds each side, and two sets of rocking.",
      "score": "Each 10-second hold scores three; a hold that needs a re-grip scores two.",
@@ -2585,6 +3125,12 @@ const LIBRARY = {
       "Then rock back onto your heels and lift your toes, keeping your hips still.",
       "Stand tall throughout; don’t lean on the chair."
      ],
+     "show": [
+      "chairBehind|Fingertips on the chair",
+      "heelRaise|Up 2, down 2",
+      "toeLift|Heels: toes up",
+      "eyesAhead|Tall; don’t lean"
+     ],
      "dose": "Two sets of ten heel raises and ten toe raises.",
      "harder": "Single-leg heel raises, holding the chair with one hand."
     },
@@ -2597,6 +3143,12 @@ const LIBRARY = {
       "Lift your toes, keeping your heels down, for two counts.",
       "Rest seated between sets."
      ],
+     "show": [
+      "chairBehind|Both hands on the chair",
+      "heelRaise|Up 2, down 2",
+      "toeLift|Toes up for 2",
+      "rest|Rest between sets"
+     ],
      "dose": "Two sets of ten heel raises and ten toe raises.",
      "harder": "Lighten your grip to fingertips."
     },
@@ -2608,6 +3160,12 @@ const LIBRARY = {
       "Lift both heels as high as you can, hold for two counts, lower.",
       "Then lift your toes, keeping your heels down.",
       "For more work, press your hands down on your knees as you lift."
+     ],
+     "show": [
+      "sitTall|Feet flat, hip-width",
+      "seatedHeel|Heels up, hold 2",
+      "toeTapSeat|Then lift your toes",
+      "seatedHeel|Press hands on knees"
      ],
      "dose": "Two sets of fifteen heel lifts and fifteen toe lifts.",
      "harder": "Stand holding the chair with both hands for the last five."
@@ -2657,6 +3215,12 @@ const LIBRARY = {
       "On the second lap, name a fruit with every step.",
       "Hand the tray to the next player."
      ],
+     "show": [
+      "trayWalk|Tray and ball",
+      "trayWalk|Figure of eight",
+      "trayWalk|Name a fruit each step",
+      "tag|Hand over the tray"
+     ],
      "dose": "Four laps each.",
      "score": "A clean lap scores two. A lap where the ball rolls off scores one.",
      "harder": "Count backwards in threes from 100 instead of naming."
@@ -2670,6 +3234,12 @@ const LIBRARY = {
       "Turn slowly at the cone in small steps.",
       "Walk back and tag the next player."
      ],
+     "show": [
+      "trayWalk|Walk 5 m by chairs",
+      "trayWalk|Name one every 2 steps",
+      "turn|Turn at the cone",
+      "tag|Walk back and tag"
+     ],
      "dose": "Four lengths each.",
      "score": "A length without stopping or repeating scores two; one stop scores one.",
      "harder": "Carry the tray with no ball."
@@ -2682,6 +3252,12 @@ const LIBRARY = {
       "Write the letters A to J in the air with your foot.",
       "Say a name from the list beginning with each letter as you draw it.",
       "Change legs."
+     ],
+     "show": [
+      "kneeExt|Straighten one knee",
+      "letters|Write A to J",
+      "letters|Say a name for each",
+      "swap|Change legs"
      ],
      "dose": "Two rounds on each leg.",
      "score": "Every five letters drawn and named scores two."
@@ -2733,6 +3309,12 @@ const LIBRARY = {
       "Push back until your arms are straight.",
       "Ten push-ups, then tag the next player."
      ],
+     "show": [
+      "wallPush|Arm’s length from wall",
+      "wallPush|Nose to the wall",
+      "wallPush|Push back straight",
+      "tag|10, then tag"
+     ],
      "dose": "Two sets of ten.",
      "score": "A clean set is ten push-ups with a straight body.",
      "harder": "Step your feet back another half step."
@@ -2746,6 +3328,12 @@ const LIBRARY = {
       "Bend your elbows slowly and push back.",
       "Eight push-ups, then sit and tag the next player."
      ],
+     "show": [
+      "wallPush|Forearm’s length away",
+      "wallPush|Hands at shoulder height",
+      "wallPush|Bend, push back slowly",
+      "tag|8, sit, tag next"
+     ],
      "dose": "Two sets of eight.",
      "score": "A clean set is eight push-ups without sagging at the hips.",
      "harder": "Step back to arm’s length."
@@ -2758,6 +3346,12 @@ const LIBRARY = {
       "Hold an end in each hand, arms straight.",
       "Pull your elbows back and squeeze your shoulder blades together.",
       "Return slowly. With no band, do the same movement with fists closed."
+     ],
+     "show": [
+      "bandRowSeat|Band round your feet",
+      "bandRowSeat|An end in each hand",
+      "bandRowSeat|Elbows back, squeeze",
+      "bandRowSeat|Slowly back"
      ],
      "dose": "Two sets of ten.",
      "score": "A clean set is ten rows with elbows back and shoulder blades squeezed.",
@@ -2812,6 +3406,12 @@ const LIBRARY = {
       "Stall three: statue challenge, one-leg stand against your own best time.",
       "Visit every stall, then collect your level card for January."
      ],
+     "show": [
+      "balloonStand|Stall 1: balloon pairs",
+      "tossStand|Stall 2: target toss",
+      "statue|Stall 3: statue",
+      "card|Collect your level card"
+     ],
      "dose": "Six minutes at each stall."
     },
     "steady": {
@@ -2823,6 +3423,12 @@ const LIBRARY = {
       "Stall three: heel-to-toe stand at the chair, against your own best time.",
       "Visit every stall, then collect your level card."
      ],
+     "show": [
+      "balloonStand|Stall 1: at a chair",
+      "tossStand|Stall 2: closer line",
+      "tandemHold|Stall 3: heel to toe",
+      "card|Collect your level card"
+     ],
      "dose": "Six minutes at each stall."
     },
     "gentle": {
@@ -2833,6 +3439,12 @@ const LIBRARY = {
       "Stall two: seated target toss.",
       "Stall three: feet-together stand at the chair, against your own best time.",
       "Visit every stall, then collect your level card."
+     ],
+     "show": [
+      "balloonSeat|Stall 1: seated pairs",
+      "tossSeat|Stall 2: seated toss",
+      "twoHandHold|Stall 3: feet together",
+      "card|Collect your level card"
      ],
      "dose": "Six minutes at each stall."
     }
@@ -2875,6 +3487,11 @@ const LIBRARY = {
       "Your team has one minute to guess.",
       "Everyone copies the action ten times once it is guessed."
      ],
+     "show": [
+      "slip|Pick a slip, act it out",
+      "guess|One minute to guess",
+      "copy|Everyone copies × 10"
+     ],
      "dose": "One turn each, about ten minutes."
     },
     "steady": {
@@ -2885,6 +3502,11 @@ const LIBRARY = {
       "Sit to act whenever you like.",
       "Copy the action ten times once it is guessed."
      ],
+     "show": [
+      "charades|Act at your chair",
+      "sitTall|Sit any time",
+      "copy|Copy it × 10"
+     ],
      "dose": "One turn each, about ten minutes."
     },
     "gentle": {
@@ -2893,6 +3515,10 @@ const LIBRARY = {
      "steps": [
       "Act seated, using arms, shoulders, face and feet.",
       "Copy the action ten times once it is guessed."
+     ],
+     "show": [
+      "charades|Act it seated",
+      "copy|Copy it × 10"
      ],
      "dose": "One turn each, about ten minutes."
     }
@@ -2938,6 +3564,11 @@ const LIBRARY = {
       "When the leader claps, the song stops. The next team must start a song with its last letter.",
       "Keep marching while you think."
      ],
+     "show": [
+      "sing|March and sing",
+      "leaderCall|Clap! Next team’s turn",
+      "marchStand|Keep marching"
+     ],
      "dose": "Eight to ten songs, about ten minutes."
     },
     "steady": {
@@ -2948,6 +3579,11 @@ const LIBRARY = {
       "March to a comfortable height while singing.",
       "Sit and keep marching whenever you like."
      ],
+     "show": [
+      "chairSide|One hand on the chair",
+      "marchStand|March and sing",
+      "seatedMarch|Sit any time"
+     ],
      "dose": "Eight to ten songs, about ten minutes."
     },
     "gentle": {
@@ -2957,6 +3593,11 @@ const LIBRARY = {
       "Sit tall, away from the chair back.",
       "Lift knees in turn and swing your arms while you sing.",
       "Clap on every line ending."
+     ],
+     "show": [
+      "sitTall",
+      "seatedMarch|Knees up, arms swing",
+      "clapKnees|Clap on each line end"
      ],
      "dose": "Eight to ten songs, about ten minutes."
     }
@@ -3001,6 +3642,11 @@ const LIBRARY = {
       "The leader plays a short rhythm; everyone plays it back.",
       "Add a step to the side on every fourth beat."
      ],
+     "show": [
+      "bucketStand|Bucket on the chair",
+      "leader|Leader plays, you copy",
+      "sideStep|Side step on beat 4"
+     ],
      "dose": "About ten rhythms, ten minutes."
     },
     "steady": {
@@ -3011,6 +3657,11 @@ const LIBRARY = {
       "Play back each rhythm, using both arms.",
       "Sit and drum whenever you like."
      ],
+     "show": [
+      "bucketStand|Feet still",
+      "bucketStand|Both arms play back",
+      "drumSeat|Sit any time"
+     ],
      "dose": "About ten rhythms, ten minutes."
     },
     "gentle": {
@@ -3020,6 +3671,11 @@ const LIBRARY = {
       "Sit with the bucket between your feet or on a stool in front of you.",
       "Play back each rhythm.",
       "Add a foot tap on the last beat."
+     ],
+     "show": [
+      "drumSeat|Bucket between your feet",
+      "leader|Play back each rhythm",
+      "toeTapSeat|Foot tap on the last beat"
      ],
      "dose": "About ten rhythms, ten minutes."
     }
@@ -3061,6 +3717,11 @@ const LIBRARY = {
       "Count round the circle, one number each.",
       "Clap instead of saying any multiple of three. Miss it, and you lead the next round."
      ],
+     "show": [
+      "marchStand|March in a circle",
+      "circle|Count round: 1, 2…",
+      "clapStand|Clap on 3, 6, 9"
+     ],
      "dose": "Ten minutes; switch to fours when it gets easy."
     },
     "steady": {
@@ -3071,6 +3732,11 @@ const LIBRARY = {
       "Count round the circle.",
       "Clap on multiples of three, one hand on the chair."
      ],
+     "show": [
+      "chairSide|March holding the chair",
+      "circle|Count round the circle",
+      "clapStand|Clap on 3, 6, 9"
+     ],
      "dose": "Ten minutes."
     },
     "gentle": {
@@ -3080,6 +3746,11 @@ const LIBRARY = {
       "Tap your feet seated.",
       "Count round the circle.",
       "Clap on multiples of three."
+     ],
+     "show": [
+      "toeTapSeat|Tap your feet",
+      "circle|Count round the circle",
+      "clapKnees|Clap on 3, 6, 9"
      ],
      "dose": "Ten minutes."
     }
@@ -3124,6 +3795,11 @@ const LIBRARY = {
       "Then figures of eight, then overhead rainbows.",
       "Change hands every eight counts."
      ],
+     "show": [
+      "scarfWave|Big circles",
+      "scarfWave|Figure of eight, rainbow",
+      "swap|Change hands every 8"
+     ],
      "dose": "Ten minutes, to music."
     },
     "steady": {
@@ -3134,6 +3810,11 @@ const LIBRARY = {
       "Wave the scarf in circles and figures of eight with the free hand.",
       "Change hands and sides of the chair."
      ],
+     "show": [
+      "chairSide|One hand on the chair",
+      "scarfWave|Circles, figure of eight",
+      "swap|Change hands and sides"
+     ],
      "dose": "Ten minutes."
     },
     "gentle": {
@@ -3143,6 +3824,11 @@ const LIBRARY = {
       "Seated: wave the scarf in circles and figures of eight.",
       "Change hands every eight counts.",
       "Finish with both hands overhead, if your shoulders allow."
+     ],
+     "show": [
+      "danceSeat|Seated circles",
+      "swap|Change hands every 8",
+      "taiChiSeat|Both hands overhead"
      ],
      "dose": "Ten minutes."
     }
@@ -3186,6 +3872,11 @@ const LIBRARY = {
       "Shoulder rolls, wrist circles and hip circles.",
       "Knee bends and ankle circles, one foot at a time."
      ],
+     "show": [
+      "neck|Slow neck turns",
+      "shoulders|Shoulders, wrists, hips",
+      "ankles|Knee bends, ankle circles"
+     ],
      "dose": "Five of each, about ten minutes."
     },
     "steady": {
@@ -3196,6 +3887,11 @@ const LIBRARY = {
       "Standing, both hands on the chair: small hip circles and gentle knee bends.",
       "Seated: ankle circles."
      ],
+     "show": [
+      "neck|Neck, shoulders, wrists",
+      "chairBehind|Small hip circles",
+      "ankles|Seated ankle circles"
+     ],
      "dose": "Five of each."
     },
     "gentle": {
@@ -3205,6 +3901,11 @@ const LIBRARY = {
       "Neck turns, shoulder rolls, wrist circles.",
       "Knee lifts in turn.",
       "Ankle circles and toe scrunches."
+     ],
+     "show": [
+      "neck|Neck, shoulders, wrists",
+      "seatedMarch|Knee lifts in turn",
+      "ankles|Ankles, toe scrunch"
      ],
      "dose": "Five of each."
     }
@@ -3247,6 +3948,11 @@ const LIBRARY = {
       "Keep one balloon in the air together for a count of thirty.",
       "If it drops, an assistant hands you a new one."
      ],
+     "show": [
+      "pairs|In pairs, arm’s length",
+      "balloonStand|Keep it up: count 30!",
+      "assistGive|Dropped? Get a new one"
+     ],
      "dose": "Ten minutes, changing partners twice."
     },
     "steady": {
@@ -3257,6 +3963,11 @@ const LIBRARY = {
       "Tap the balloon to each other; reach only as far as you can without stepping.",
       "Sit and play whenever you like."
      ],
+     "show": [
+      "pairs|Stand in front of chairs",
+      "balloonStand|Reach, don’t step",
+      "balloonSeat|Sit any time"
+     ],
      "dose": "Ten minutes."
     },
     "gentle": {
@@ -3266,6 +3977,11 @@ const LIBRARY = {
       "Sit facing your partner, knees not quite touching.",
       "Keep one balloon in the air for a count of thirty.",
       "Use either hand, or a foot."
+     ],
+     "show": [
+      "pairsSeat|Sit facing your partner",
+      "balloonSeat|Count to thirty",
+      "balloonSeat|Either hand, or a foot"
      ],
      "dose": "Ten minutes."
     }
@@ -3310,6 +4026,11 @@ const LIBRARY = {
       "One leads slow reaches, side bends and knee bends; the other mirrors.",
       "Swap leader after two minutes."
      ],
+     "show": [
+      "pairs|Face to face",
+      "mirror|Slow reaches and bends",
+      "swap|Swap leader: 2 minutes"
+     ],
      "dose": "Ten minutes."
     },
     "steady": {
@@ -3320,6 +4041,11 @@ const LIBRARY = {
       "Lead slow one-arm reaches and gentle side bends.",
       "Swap after two minutes."
      ],
+     "show": [
+      "pairs|A hand on a chair each",
+      "mirror|Slow one-arm reaches",
+      "swap|Swap after 2 minutes"
+     ],
      "dose": "Ten minutes."
     },
     "gentle": {
@@ -3329,6 +4055,11 @@ const LIBRARY = {
       "Sit facing your partner.",
       "Lead slow arm and shoulder moves; your partner mirrors.",
       "Swap after two minutes."
+     ],
+     "show": [
+      "pairsSeat|Sit facing your partner",
+      "taiChiSeat|Slow arm moves, mirrored",
+      "swap|Swap after 2 minutes"
      ],
      "dose": "Ten minutes."
     }
@@ -3375,6 +4106,11 @@ const LIBRARY = {
       "When the music stops, freeze like a statue for three counts.",
       "Start again on the next beat."
      ],
+     "show": [
+      "marchStand|Knees high, arms swing",
+      "music|Music stops: freeze!",
+      "marchStand|Go on the next beat"
+     ],
      "dose": "Two songs, building from slow to brisk."
     },
     "steady": {
@@ -3385,6 +4121,11 @@ const LIBRARY = {
       "March on the spot, knees to a comfortable height.",
       "Freeze when the music stops, both hands on the chair."
      ],
+     "show": [
+      "chairSide|One hand on the chair",
+      "marchStand|Comfortable knee height",
+      "music|Freeze, hands on chair"
+     ],
      "dose": "Two songs, sitting for a verse if you need to."
     },
     "gentle": {
@@ -3394,6 +4135,11 @@ const LIBRARY = {
       "Sit tall, away from the chair back.",
       "Lift knees in turn and swing your arms.",
       "Freeze when the music stops."
+     ],
+     "show": [
+      "sitTall",
+      "seatedMarch|Knees up, arms swing",
+      "music|Music stops: freeze!"
      ],
      "dose": "Two songs."
     }
@@ -3438,6 +4184,11 @@ const LIBRARY = {
       "Say your name and add a move: a reach, a march, a side step.",
       "Everyone repeats every name and move so far, in order."
      ],
+     "show": [
+      "circle|Stand in a circle",
+      "wave|Your name and a move",
+      "copy|Everyone repeats them all"
+     ],
      "dose": "Ten minutes, about two rounds of the circle."
     },
     "steady": {
@@ -3448,6 +4199,11 @@ const LIBRARY = {
       "Say your name and add an arm or leg move that keeps both feet near the chair.",
       "Repeat the moves so far; sit for any you don’t fancy."
      ],
+     "show": [
+      "chairSide|Hand on the chair back",
+      "wave|Name and a small move",
+      "copy|Repeat; sit if you like"
+     ],
      "dose": "Ten minutes."
     },
     "gentle": {
@@ -3457,6 +4213,11 @@ const LIBRARY = {
       "Sit tall in the circle.",
       "Say your name and add an arm, shoulder or foot move.",
       "Everyone copies every move so far."
+     ],
+     "show": [
+      "sitTall|Sit tall in the circle",
+      "danceSeat|Name and a seated move",
+      "copy|Everyone copies"
      ],
      "dose": "Ten minutes."
     }
@@ -3501,6 +4262,11 @@ const LIBRARY = {
       "When the music stops, the holder stands and leads five big arm circles.",
       "Everyone copies standing."
      ],
+     "show": [
+      "parcel|Pass it to the music",
+      "armCircles|Music stops: lead 5",
+      "copy|Everyone copies, standing"
+     ],
      "dose": "Ten minutes."
     },
     "steady": {
@@ -3511,6 +4277,11 @@ const LIBRARY = {
       "When you hold it at the stop, lead five arm circles standing at your chair or seated.",
       "Copy the leader standing at your chair or seated."
      ],
+     "show": [
+      "parcel|Pass it to the music",
+      "armCircles|Lead 5 arm circles",
+      "copy|Copy, standing or seated"
+     ],
      "dose": "Ten minutes."
     },
     "gentle": {
@@ -3520,6 +4291,11 @@ const LIBRARY = {
       "Pass the parcel seated.",
       "When you hold it at the stop, lead five slow shoulder rolls or wrist circles.",
       "Everyone copies seated."
+     ],
+     "show": [
+      "parcel|Pass it seated",
+      "shoulders|Lead 5 shoulder rolls",
+      "copy|Everyone copies, seated"
      ],
      "dose": "Ten minutes."
     }
@@ -3565,6 +4341,11 @@ const LIBRARY = {
       "Then two scarves: throw the first, and as it peaks, throw the second.",
       "Try three when two feels easy."
      ],
+     "show": [
+      "scarfJuggle|One scarf, across",
+      "scarfJuggle|Two scarves",
+      "scarfJuggle|Three, if two is easy"
+     ],
      "dose": "Five minutes, building up."
     },
     "steady": {
@@ -3576,6 +4357,12 @@ const LIBRARY = {
       "Try two scarves when one feels easy.",
       "Let a dropped scarf lie; an assistant picks it up."
      ],
+     "show": [
+      "chairFront|In front of your chair",
+      "scarfJuggle|One scarf, across",
+      "scarfJuggle|Two when one is easy",
+      "assistGive|Dropped? Leave it"
+     ],
      "dose": "Five minutes, sitting whenever you like."
     },
     "gentle": {
@@ -3585,6 +4372,11 @@ const LIBRARY = {
       "Sit tall, away from the chair back.",
       "Throw a scarf up and catch it with the same hand, then the other hand.",
       "Try two scarves when one feels easy."
+     ],
+     "show": [
+      "sitTall",
+      "scarfJuggle|Throw and catch",
+      "scarfJuggle|Two when one is easy"
      ],
      "dose": "Five minutes."
     }
@@ -3626,6 +4418,11 @@ const LIBRARY = {
       "Breathe slowly, about four counts in and six out. Never hold the breath.",
       "Standing: calf stretch at the wall, then a hamstring stretch with the heel on a low step."
      ],
+     "show": [
+      "noseBreath|In left, out right",
+      "breatheSeat|In 4, out 6",
+      "stretchCalf|Calf and hamstring"
+     ],
      "dose": "Three minutes of breathing, then each stretch held for 20 seconds, twice."
     },
     "steady": {
@@ -3636,6 +4433,11 @@ const LIBRARY = {
       "Standing holding the chair: calf stretch, one foot back, heel down.",
       "Seated: neck and shoulder stretches."
      ],
+     "show": [
+      "noseBreath|In 4, out 6",
+      "stretchCalf|Calf stretch at chair",
+      "neck|Neck and shoulders"
+     ],
      "dose": "Three minutes of breathing, each stretch held for 20 seconds."
     },
     "gentle": {
@@ -3645,6 +4447,11 @@ const LIBRARY = {
       "Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.",
       "Seated: neck turns, shoulder stretch across the chest.",
       "Seated: point and flex each foot."
+     ],
+     "show": [
+      "noseBreath|Or slow nose breaths",
+      "neck|Neck, shoulder stretch",
+      "ankles|Point and flex"
      ],
      "dose": "Two to three minutes of breathing, each stretch held for 20 seconds."
     }
@@ -3689,6 +4496,11 @@ const LIBRARY = {
       "Follow the leader’s voice from toes to forehead, softening each part.",
       "Finish with three deep breaths and a stretch before standing."
      ],
+     "show": [
+      "sitBack|Feet flat, eyes closed",
+      "relax|Toes to forehead",
+      "breatheSeat|3 deep breaths"
+     ],
      "dose": "Five minutes."
     },
     "steady": {
@@ -3699,6 +4511,11 @@ const LIBRARY = {
       "Follow the leader from toes to forehead.",
       "Three deep breaths, then wiggle fingers and toes before standing slowly."
      ],
+     "show": [
+      "sitBack|Feet flat",
+      "relax|Toes to forehead",
+      "wrists|Breathe, wiggle fingers"
+     ],
      "dose": "Five minutes."
     },
     "gentle": {
@@ -3708,6 +4525,11 @@ const LIBRARY = {
       "Sit back with a cushion behind you if you like.",
       "Follow the leader from toes to forehead.",
       "Three deep breaths, then wait for an assistant before you stand."
+     ],
+     "show": [
+      "sitBack|Cushion if you like",
+      "relax|Toes to forehead",
+      "assistSeat|Wait for an assistant"
      ],
      "dose": "Five minutes."
     }
@@ -3750,6 +4572,11 @@ const LIBRARY = {
       "Hum softly like a bee as you breathe out, as long as is comfortable.",
       "Then standing: a gentle back extension with hands on hips, and a hamstring stretch at the chair."
      ],
+     "show": [
+      "hum|Eyes closed, breathe in",
+      "hum|Hum as you breathe out",
+      "backBend|Then back and hamstring"
+     ],
      "dose": "Five to seven rounds, then each stretch held for 20 seconds."
     },
     "steady": {
@@ -3760,6 +4587,11 @@ const LIBRARY = {
       "Seated: lean forward gently over your knees to stretch the back.",
       "Seated: straighten one leg, heel on the floor, and lean forward a little for the hamstring."
      ],
+     "show": [
+      "hum|Hum: 5 rounds",
+      "leanForward|Lean over your knees",
+      "hamstring|Heel down, lean a little"
+     ],
      "dose": "Five rounds, then each stretch held for 20 seconds."
     },
     "gentle": {
@@ -3769,6 +4601,11 @@ const LIBRARY = {
       "Sit back in the chair, eyes closed if comfortable.",
       "Hum softly on the out-breath, five rounds.",
       "Seated: slow shoulder rolls and a gentle twist, holding the chair back."
+     ],
+     "show": [
+      "sitBack|Sit back, eyes closed",
+      "hum|Hum: 5 rounds",
+      "twist|Shoulder rolls, twist"
      ],
      "dose": "Five rounds."
     }
@@ -3813,6 +4650,11 @@ const LIBRARY = {
       "Try the ‘milkshake’ and the ‘lion’ laughs.",
       "Finish standing with deep belly breaths and a chest stretch, hands clasped behind you."
      ],
+     "show": [
+      "laughWalk|Greet with a laugh",
+      "laugh|Milkshake, lion laughs",
+      "chest|Belly breaths, chest"
+     ],
      "dose": "Three minutes of laughter, two of breathing."
     },
     "steady": {
@@ -3823,6 +4665,11 @@ const LIBRARY = {
       "Gentle laughs only: ‘ho ho, ha ha ha’ with claps.",
       "Sit for deep belly breaths and a shoulder stretch."
      ],
+     "show": [
+      "laugh|Laugh with neighbours",
+      "clapStand|Ho ho, ha ha ha!",
+      "belly|Sit: belly breaths"
+     ],
      "dose": "Three minutes of laughter, two of breathing."
     },
     "gentle": {
@@ -3832,6 +4679,11 @@ const LIBRARY = {
       "Seated, clap and chant ‘ho ho, ha ha ha’.",
       "Smile and laugh with your neighbour.",
       "Rest your hands on your belly and breathe slowly."
+     ],
+     "show": [
+      "clapKnees|Ho ho, ha ha ha!",
+      "laugh|Laugh with your neighbour",
+      "belly|Hands on belly, breathe"
      ],
      "dose": "Two minutes of laughter, two of breathing."
     }
@@ -3880,6 +4732,11 @@ const LIBRARY = {
       "Seated: hamstrings, chest, upper back, neck, wrists.",
       "Breathe slowly; ease further on the out-breath."
      ],
+     "show": [
+      "hipStretch|Calf, hip, side bend",
+      "hamstring|Seated stretches",
+      "breatheSeat|Ease on the out-breath"
+     ],
      "dose": "Eight stretches, each held for 20 to 30 seconds."
     },
     "steady": {
@@ -3890,6 +4747,11 @@ const LIBRARY = {
       "Seated: hamstrings, chest, upper back, neck, wrists, ankles.",
       "Breathe slowly."
      ],
+     "show": [
+      "stretchCalf|Calf, side bend at chair",
+      "hamstring|Seated stretches",
+      "breatheSeat|Breathe slowly"
+     ],
      "dose": "Eight stretches, each held for 20 seconds."
     },
     "gentle": {
@@ -3899,6 +4761,11 @@ const LIBRARY = {
       "Seated: neck, shoulders, chest, upper back.",
       "Seated: a gentle twist holding the chair back.",
       "Seated: hamstrings with the heel on the floor, then ankles and wrists."
+     ],
+     "show": [
+      "stretchSide|Neck, shoulders, chest",
+      "twist|Twist, hold chair back",
+      "hamstring|Hamstrings, ankles"
      ],
      "dose": "Eight stretches, each held for 20 seconds."
     }
@@ -3942,6 +4809,11 @@ const LIBRARY = {
       "Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.",
       "Then standing at the chair: ankle circles and a calf stretch."
      ],
+     "show": [
+      "roseCandle|In: smell the rose",
+      "roseCandle|Out: blow the candle",
+      "stretchCalf|Ankles, calf at chair"
+     ],
      "dose": "Ten breaths, then each stretch held for 20 seconds."
     },
     "steady": {
@@ -3952,6 +4824,11 @@ const LIBRARY = {
       "Standing holding the chair: a calf stretch for each leg.",
       "Seated: wrist and finger stretches."
      ],
+     "show": [
+      "roseCandle|10 breaths, seated",
+      "stretchCalf|Calf, each leg",
+      "wrists|Wrists and fingers"
+     ],
      "dose": "Ten breaths, each stretch held for 20 seconds."
     },
     "gentle": {
@@ -3961,6 +4838,11 @@ const LIBRARY = {
       "Ten rose-and-candle breaths.",
       "Seated: ankle circles and point-and-flex.",
       "Seated: wrist circles and finger spreads."
+     ],
+     "show": [
+      "roseCandle|10 breaths",
+      "ankles|Ankle circles, point",
+      "wrists|Wrists, finger spreads"
      ],
      "dose": "Ten breaths, then stretches."
     }
@@ -4007,6 +4889,11 @@ const LIBRARY = {
       "Hold the stretch while one person answers the prompt in about 30 seconds.",
       "Standing stretches: calf and side bend holding the chair. Seated: hamstrings, chest, neck."
      ],
+     "show": [
+      "slip|Leader picks a slip",
+      "storyStretch|Hold while one talks",
+      "stretchSide|Standing, then seated"
+     ],
      "dose": "Six stretches, each held for 30 seconds."
     },
     "steady": {
@@ -4016,6 +4903,10 @@ const LIBRARY = {
       "Same stories, with all stretches seated except the calf stretch at the chair.",
       "Breathe slowly while you listen."
      ],
+     "show": [
+      "storyStretch|Seated, calf at chair",
+      "breatheSeat|Breathe and listen"
+     ],
      "dose": "Six stretches, each held for 30 seconds."
     },
     "gentle": {
@@ -4024,6 +4915,10 @@ const LIBRARY = {
      "steps": [
       "All stretches seated: shoulders, chest, gentle twist, hamstrings with the heel on the floor, ankles.",
       "Listen, breathe and ease into each stretch."
+     ],
+     "show": [
+      "stretchSide|All seated",
+      "storyStretch|Listen and ease in"
      ],
      "dose": "Six stretches, each held for 30 seconds."
     }
@@ -4055,6 +4950,11 @@ const LIBRARY = {
     "name": "Sit to stand",
     "why": "Getting up from a sofa, a low chair, a car seat or the toilet.",
     "art": "sitToStand",
+    "show": {
+     "active": "sitToStand|Arms crossed",
+     "steady": "sitToStandHands|Hands on thighs",
+     "gentle": "sitToStandHands|Armrests, or half-rise"
+    },
     "levels": {
      "active": "Arms crossed on your chest. Stand up fully, sit down slowly.",
      "steady": "Hands on your thighs. Stand up fully, sit down slowly.",
@@ -4066,6 +4966,11 @@ const LIBRARY = {
     "name": "Heel raises",
     "why": "Strong calves for stairs, kerbs and a steadier walk.",
     "art": "heelRaise",
+    "show": {
+     "active": "heelRaise|Fingertips on the chair",
+     "steady": "heelRaise|Both hands on the chair",
+     "gentle": "seatedHeel|Seated: heels, then toes"
+    },
     "levels": {
      "active": "Fingertips on the chair back. Rise onto your toes, hold for one count, lower slowly.",
      "steady": "Both hands on the chair back. Rise onto your toes, lower slowly.",
@@ -4077,6 +4982,11 @@ const LIBRARY = {
     "name": "Balance hold",
     "why": "Standing steady on a moving bus, in a queue or while dressing.",
     "art": "tandemHold",
+    "show": {
+     "active": "tandemHold|Heel to toe, then 1 leg",
+     "steady": "tandemHold|Half-step, fingertips",
+     "gentle": "assist|Feet together, helper"
+    },
     "levels": {
      "active": "Heel-to-toe stand, then try one leg. Hand hovering over the chair.",
      "steady": "Half-step stand (heel beside the other big toe), fingertips on the chair.",
@@ -4088,6 +4998,11 @@ const LIBRARY = {
     "name": "Wall press",
     "why": "Arm and chest strength for pushing up from bed and opening heavy doors.",
     "art": "wallPush",
+    "show": {
+     "active": "wallPush|A long step from wall",
+     "steady": "wallPush|A short step from wall",
+     "gentle": "palms|Palms press: 5 counts"
+    },
     "levels": {
      "active": "Feet a long step from the wall. Lower your chest towards the wall, push back.",
      "steady": "Feet a short step from the wall. Lower, push back.",
@@ -4099,6 +5014,11 @@ const LIBRARY = {
     "name": "Side steps",
     "why": "Stepping sideways round people and obstacles, where many stumbles happen.",
     "art": "sideStepChair",
+    "show": {
+     "active": "sideStep|10 steps, toes forward",
+     "steady": "sideStepChair|Hand on the chairs",
+     "gentle": "clockSeat|Slide a foot out, back"
+    },
     "levels": {
      "active": "Ten side steps along the row of chairs and back, hands free, toes pointing forward.",
      "steady": "Side steps along the row of chairs, one hand trailing on the chair backs.",
@@ -4657,6 +5577,11 @@ const LIBRARY = {
     "Each song must start with the last sound of the song before.",
     "A team that can’t start within ten seconds loses the turn."
    ],
+   "show": [
+    "sing|Teams take turns to sing",
+    "film|Start with the last sound",
+    "leaderCall|10 seconds or lose turn"
+   ],
    "win": "Most songs sung wins.",
    "examples": [
     "Start with ‘Ek do teen’, then pass the ‘n’ sound on."
@@ -4667,6 +5592,11 @@ const LIBRARY = {
     "Everyone gets a ticket and a pen.",
     "The leader calls numbers with a fun rhyme.",
     "Shout when you have early five, a line or a full house."
+   ],
+   "show": [
+    "ticket|A ticket and a pen",
+    "leaderCall|Numbers with a rhyme",
+    "handsUp|Early five! Full house!"
    ],
    "win": "Small prizes for early five, each line and full house.",
    "examples": [
@@ -4680,6 +5610,11 @@ const LIBRARY = {
     "Teams sit together and pick one answerer.",
     "The leader reads a question; teams have ten seconds to agree.",
     "Wrong answers pass to the next team for a bonus point."
+   ],
+   "show": [
+    "huddle|Pick one answerer",
+    "huddle|10 seconds to agree",
+    "handsUp|Wrong? Next team’s bonus"
    ],
    "win": "Most points after ten questions wins.",
    "examples": [
@@ -4695,6 +5630,11 @@ const LIBRARY = {
     "The first team to finish it scores a point.",
     "Bonus point for the English version."
    ],
+   "show": [
+    "leaderCall|First half of a proverb",
+    "handsUp|First team to finish",
+    "board|Bonus for English"
+   ],
    "win": "Most proverbs finished wins.",
    "examples": [
     "‘Ab pachhtaye hot kya…’ (jab chidiya chug gayi khet)",
@@ -4708,6 +5648,11 @@ const LIBRARY = {
     "Each team writes down every object it remembers.",
     "Uncover and count together."
    ],
+   "show": [
+    "tray|Look for 30 seconds",
+    "write|Write what you remember",
+    "count|Uncover and count"
+   ],
    "win": "Most objects remembered wins.",
    "examples": [
     "Spoon, key, comb, coin, pen, bangle, lemon, button, glasses, ribbon, bottle cap, matchbox, rubber band, stamp, toothbrush"
@@ -4718,6 +5663,11 @@ const LIBRARY = {
     "The leader plays or says a song line or a famous dialogue.",
     "Teams have ten seconds to name the film.",
     "Bonus point for the year or the hero."
+   ],
+   "show": [
+    "film|A song line or dialogue",
+    "huddle|10 seconds to name it",
+    "board|Bonus: year or hero"
    ],
    "win": "Most films named wins.",
    "examples": [
@@ -4732,6 +5682,11 @@ const LIBRARY = {
     "The group votes on which one is made up.",
     "Then the truth is revealed."
    ],
+   "show": [
+    "circle|Two true, one made up",
+    "handsUp|Vote: which is false?",
+    "leaderCall|The truth revealed"
+   ],
    "win": "Everyone wins: you learn something new about your neighbours.",
    "examples": [
     "‘I have flown in a helicopter, I can milk a cow, I have met Amitabh Bachchan.’"
@@ -4742,6 +5697,11 @@ const LIBRARY = {
     "Sit in a circle. The first person names one item in today’s category.",
     "The next person names one starting with the last letter.",
     "Ten seconds each. Stuck? Pass, and you’re still in."
+   ],
+   "show": [
+    "circle|Name one in the category",
+    "circle|Begin with last letter",
+    "count|10 seconds; pass if stuck"
    ],
    "win": "The longest chain wins a round of applause.",
    "examples": [
@@ -4755,6 +5715,11 @@ const LIBRARY = {
     "Teams work out the total without paper.",
     "First correct answer scores."
    ],
+   "show": [
+    "leaderCall|A shopping story",
+    "huddle|Add it up, no paper",
+    "handsUp|First right answer scores"
+   ],
    "win": "Most correct answers wins.",
    "examples": [
     "2 kg tomatoes at ₹40 and 1 kg onions at ₹35: total? (₹115)",
@@ -4767,6 +5732,11 @@ const LIBRARY = {
     "Teams take turns to ask yes-or-no questions.",
     "Twenty questions in all; a team may guess on its turn."
    ],
+   "show": [
+    "leaderCall|Leader thinks of one",
+    "handsUp|Yes-or-no questions",
+    "count|20 questions in all"
+   ],
    "win": "The team that guesses right wins.",
    "examples": [
     "Taj Mahal, Lata Mangeshkar, a pressure cooker, the Ambassador car"
@@ -4777,6 +5747,11 @@ const LIBRARY = {
     "Teams take turns to sing a line of a Lohri or Punjabi folk song.",
     "Everyone claps along.",
     "A team that can’t sing within ten seconds passes."
+   ],
+   "show": [
+    "sing|A line of a folk song",
+    "clapStand|Everyone claps along",
+    "leaderCall|10 seconds or pass"
    ],
    "win": "The team with the most songs wins, and everyone gets rewri.",
    "examples": [
@@ -4789,6 +5764,11 @@ const LIBRARY = {
     "Each person adds one sentence in turn.",
     "The last person must end the story."
    ],
+   "show": [
+    "leaderCall|Leader starts a story",
+    "circle|One sentence each",
+    "laugh|The last one ends it"
+   ],
    "win": "Everyone wins if the story makes the room laugh.",
    "examples": [
     "‘One morning, Sharma ji’s scooter would not start…’"
@@ -4800,6 +5780,11 @@ const LIBRARY = {
     "Circle every difference you find in two minutes.",
     "Count together."
    ],
+   "show": [
+    "write|Two nearly same pictures",
+    "write|Circle each difference",
+    "count|Count together"
+   ],
    "win": "Most differences found wins.",
    "examples": [
     "Print two pictures from any free spot-the-difference puzzle book."
@@ -4810,6 +5795,11 @@ const LIBRARY = {
     "The leader sings the first half of a famous line.",
     "The first team to sing the rest scores.",
     "Everyone sings the full line together."
+   ],
+   "show": [
+    "sing|Leader sings half",
+    "handsUp|First team sings the rest",
+    "sing|Everyone sings it all"
    ],
    "win": "Most lines finished wins.",
    "examples": [
@@ -4823,6 +5813,11 @@ const LIBRARY = {
     "The leader counts down: ‘Three, two, one: Raunak!’",
     "Photos shared only with everyone’s consent."
    ],
+   "show": [
+    "team|Gather by team colour",
+    "photo|3, 2, 1… Raunak!",
+    "photo|Shared only with consent"
+   ],
    "win": "A memory for the wall.",
    "examples": []
   },
@@ -4832,8 +5827,41 @@ const LIBRARY = {
     "The star of the month is named and cheered.",
     "A group photograph with families."
    ],
+   "show": [
+    "medal|Fourth to first",
+    "cheer|Star of the month",
+    "photo|Photo with families"
+   ],
    "win": "Everyone who came all month gets a star.",
    "examples": []
+  }
+ },
+ "morning": {
+  "start": {
+   "name": "Namaste and team draw",
+   "how": [
+    "Pick a ribbon from your level’s bag. Its colour is your team today: {teams} teams.",
+    "Find your team-mates and choose a captain and an umpire.",
+    "Shout your team cheer, loud!"
+   ],
+   "show": [
+    "ribbon|Pick a ribbon",
+    "team|Find your team",
+    "cheer|Shout your cheer!"
+   ]
+  },
+  "break": {
+   "name": "Gupshup and rest",
+   "how": [
+    "Scores go up on the board. Cheer the leaders!",
+    "Water and a sit-down.",
+    "Today’s question for your table:"
+   ],
+   "show": [
+    "board|Scores on the board",
+    "rest|Water and a sit-down",
+    "circle|Today’s table question"
+   ]
   }
  }
 };

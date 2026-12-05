@@ -33,14 +33,17 @@ Print one morning per page. Timings are minutes after the batch start (see asset
    1. Stand in a circle, a chair behind you.
    2. Say your name and add a move: a reach, a march, a side step.
    3. Everyone repeats every name and move so far, in order.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/name-and-move-active.gif)
 - **Steady: Standing at your chair.** Ten minutes.
    1. Stand in front of your chair, one hand on its back.
    2. Say your name and add an arm or leg move that keeps both feet near the chair.
    3. Repeat the moves so far; sit for any you don’t fancy.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/name-and-move-steady.gif)
 - **Gentle: Seated circle.** Ten minutes.
    1. Sit tall in the circle.
    2. Say your name and add an arm, shoulder or foot move.
    3. Everyone copies every move so far.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/name-and-move-gentle.gif)
 
 ### Daily Five: Learn the form
 
@@ -68,16 +71,19 @@ Shoulder reach and trunk rotation, with team spirit. 4 teams.
    2. Pass the ball backwards overhead to the person behind.
    3. On the next race, turn at the waist and pass it to the side.
    4. Keep your feet still; turn from your middle.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pass-it-on-active.gif)
 - **Steady: Standing, side pass only.** Three races.
    1. Stand in front of your chair, feet wide.
    2. Pass the ball at chest height, turning gently at the waist.
    3. Skip the overhead pass: hand it to the side instead.
    4. Sit down whenever you like and keep passing.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pass-it-on-steady.gif)
 - **Gentle: Seated line.** Three races.
    1. Sit tall at the front of your chair.
    2. Take the ball at chest height and lift it overhead if your shoulders allow, or pass it to the side.
    3. Turn at the waist slowly, both feet flat.
    4. An assistant carries the ball back to the front.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pass-it-on-gentle.gif)
 
 **Say aloud:** “Slow hands win this race.” “Turn your chest, not just your arms.”
 
@@ -91,14 +97,17 @@ Shoulder reach and trunk rotation, with team spirit. 4 teams.
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
    3. Then standing at the chair: ankle circles and a calf stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-active.gif)
 - **Steady: Breath, then supported stretches.** Ten breaths, each stretch held for 20 seconds.
    1. Ten rose-and-candle breaths, seated.
    2. Standing holding the chair: a calf stretch for each leg.
    3. Seated: wrist and finger stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-steady.gif)
 - **Gentle: Breath, then seated stretches.** Ten breaths, then stretches.
    1. Ten rose-and-candle breaths.
    2. Seated: ankle circles and point-and-flex.
    3. Seated: wrist circles and finger spreads.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-gentle.gif)
 
 **Safety:** Members with COPD or asthma: this is your breath; use it whenever you feel short of breath.
 
@@ -159,14 +168,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. In pairs, standing an arm’s length apart.
    2. Keep one balloon in the air together for a count of thirty.
    3. If it drops, an assistant hands you a new one.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-active.gif)
 - **Steady: Pairs at the chairs.** Ten minutes.
    1. Stand in front of your chair, facing your partner’s chair.
    2. Tap the balloon to each other; reach only as far as you can without stepping.
    3. Sit and play whenever you like.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-steady.gif)
 - **Gentle: Seated pairs.** Ten minutes.
    1. Sit facing your partner, knees not quite touching.
    2. Keep one balloon in the air for a count of thirty.
    3. Use either hand, or a foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-gentle.gif)
 
 ### Team contest: Know your numbers
 
@@ -184,16 +196,19 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
    2. Balance: hold each position for up to 10 seconds: feet together, half-step, heel-to-toe, then one leg (up to 30 seconds on one leg).
    3. Get up and go: from sitting, stand, walk at your normal safe pace round the cone 3 metres away, and sit back down. Best of two.
    4. Grip: stand, arm by your side, squeeze the meter as hard as you can for three seconds. Twice with each hand; your best counts.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/know-your-numbers-active.gif)
 - **Steady: All four checks, a hand on the chair between tries.** One timed attempt at each check, after a practice.
    1. Chair stand: arms crossed if you can, otherwise hands on thighs. The card notes which you used, so next time is a fair comparison.
    2. Balance: the assistant stands beside you and helps you into each position, then lets go. Stop at the first one you can’t hold for 10 seconds.
    3. Get up and go: as for Active, with your stick if you normally use one. The card notes it.
    4. Grip: seated or standing, whichever you prefer. The card notes it.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/know-your-numbers-steady.gif)
 - **Gentle: Seated grip, supported checks.** One attempt at each check you are comfortable with. Skipping a check is always fine.
    1. Chair stand: using the armrests, count stands or half-rises in 30 seconds, an assistant beside you.
    2. Balance: feet together, holding the chair, then let go if you feel ready. The assistant keeps a hand close.
    3. Get up and go: only if you normally walk indoors on your own, with your stick or walker and an assistant walking beside you. Otherwise skip it.
    4. Grip: seated, elbow bent at a right angle, squeeze the meter for three seconds.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/know-your-numbers-gentle.gif)
 
 **Say aloud:** “Same chair, same words, same order as last time, so the numbers can be compared.” “Your only rival today is your own last number.” “Breathe out as you squeeze. Never hold your breath.”
 
@@ -207,14 +222,17 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
    3. Finish standing with deep belly breaths and a chest stretch, hands clasped behind you.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-active.gif)
 - **Steady: Laughing at the chairs.** Three minutes of laughter, two of breathing.
    1. Stand at your chair and laugh with the people either side.
    2. Gentle laughs only: ‘ho ho, ha ha ha’ with claps.
    3. Sit for deep belly breaths and a shoulder stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-steady.gif)
 - **Gentle: Seated laughter.** Two minutes of laughter, two of breathing.
    1. Seated, clap and chant ‘ho ho, ha ha ha’.
    2. Smile and laugh with your neighbour.
    3. Rest your hands on your belly and breathe slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-gentle.gif)
 
 **Safety:** Keep it gentle if you have a hernia, recent abdominal surgery, a leaky bladder or uncontrolled BP.
 
@@ -276,14 +294,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. March on the spot, knees high, arms swinging.
    2. When the music stops, freeze like a statue for three counts.
    3. Start again on the next beat.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-active.gif)
 - **Steady: March at the chair.** Two songs, sitting for a verse if you need to.
    1. Stand behind your chair, one hand on it.
    2. March on the spot, knees to a comfortable height.
    3. Freeze when the music stops, both hands on the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-steady.gif)
 - **Gentle: Seated march.** Two songs.
    1. Sit tall, away from the chair back.
    2. Lift knees in turn and swing your arms.
    3. Freeze when the music stops.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-gentle.gif)
 
 ### Daily Five: Learn the form
 
@@ -311,16 +332,19 @@ Thigh strength for stairs, low sofas and getting out of a car. 4 teams.
    2. Lean forward until your nose is over your toes, then stand up fully, hips and knees straight.
    3. Sit back down with control. Your bottom touches the seat; don’t drop.
    4. Repeat for 30 seconds. Your partner counts each full stand.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/chair-rise-active.gif)
 - **Steady: Hands on thighs, 30 seconds.** Two rounds of 30 seconds, with two minutes’ rest between. *Score:* Target: 8 full stands in 30 seconds.
    1. Shuffle forward on the seat. Feet flat, slightly behind your knees.
    2. Place your hands on your thighs. Lean forward, nose over toes.
    3. Push through your heels and stand up fully, sliding your hands up your thighs.
    4. Sit down slowly, reaching back with your hands for the seat if you need to.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/chair-rise-steady.gif)
 - **Gentle: Assisted stands.** Two sets of five, with a minute’s rest between. *Score:* Target: five assisted stands or half-rises in a set.
    1. Sit on a chair with armrests, an assistant beside you. Shuffle forward and place your feet flat, slightly behind your knees.
    2. Hands on the armrests or the seat. Lean forward, nose over toes.
    3. Push up to standing, or lift your bottom two inches and hold for two counts.
    4. Sit back slowly. Rest whenever you like.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/chair-rise-gentle.gif)
 
 **Say aloud:** “Nose over toes before you rise.” “Stand tall at the top: hips forward, eyes ahead.” “Lower with control; the slow sit is half the exercise.”
 
@@ -334,14 +358,17 @@ Thigh strength for stairs, low sofas and getting out of a car. 4 teams.
    1. Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists.
    3. Breathe slowly; ease further on the out-breath.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-active.gif)
 - **Steady: Mostly seated, two standing.** Eight stretches, each held for 20 seconds.
    1. Standing holding the chair: calf stretch and side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists, ankles.
    3. Breathe slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-steady.gif)
 - **Gentle: All seated.** Eight stretches, each held for 20 seconds.
    1. Seated: neck, shoulders, chest, upper back.
    2. Seated: a gentle twist holding the chair back.
    3. Seated: hamstrings with the heel on the floor, then ankles and wrists.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-gentle.gif)
 
 **Safety:** Hip replacement: avoid crossing your legs or bending far forward from the hip.
 
@@ -400,14 +427,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. In pairs, standing face to face.
    2. One leads slow reaches, side bends and knee bends; the other mirrors.
    3. Swap leader after two minutes.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/mirror-me-active.gif)
 - **Steady: Standing at chairs.** Ten minutes.
    1. Stand facing your partner, each with a hand on a chair.
    2. Lead slow one-arm reaches and gentle side bends.
    3. Swap after two minutes.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/mirror-me-steady.gif)
 - **Gentle: Seated pairs.** Ten minutes.
    1. Sit facing your partner.
    2. Lead slow arm and shoulder moves; your partner mirrors.
    3. Swap after two minutes.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/mirror-me-gentle.gif)
 
 ### Daily Five: Learn the form
 
@@ -435,16 +465,19 @@ Standing balance, the skill that stops a stumble becoming a fall. 4 teams.
    2. Lift one foot a few inches off the floor, knee bent, and hold still like a statue.
    3. When steady, lift your fingertips so they hover just above the chair.
    4. Aim for 30 seconds. Change legs.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/statue-active.gif)
 - **Steady: Heel-to-toe stand.** Three holds with each foot in front. *Score:* A point for every two seconds, up to ten points (20 seconds).
    1. Stand facing the chair back with fingertips of one hand on it.
    2. Place one foot directly in front of the other, heel touching toe.
    3. Stand tall, eyes on a spot on the wall, and hold.
    4. Change the front foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/statue-steady.gif)
 - **Gentle: Feet together, then half a step.** Three holds in each position. *Score:* A point for every second, up to ten points (10 seconds).
    1. Stand facing the chair back with both hands on it. An assistant stands beside you.
    2. Bring your feet together and stand tall.
    3. Next, slide one foot half a step forward, so its heel is beside the other foot’s big toe, and hold.
    4. Change the front foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/statue-gentle.gif)
 
 **Say aloud:** “Eyes on one spot at eye level, not on your feet.” “Stand tall: imagine a string lifting the top of your head.” “Soft knee on the standing leg; never lock it.”
 
@@ -458,14 +491,17 @@ Standing balance, the skill that stops a stumble becoming a fall. 4 teams.
    1. Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.
    2. Breathe slowly, about four counts in and six out. Never hold the breath.
    3. Standing: calf stretch at the wall, then a hamstring stretch with the heel on a low step.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-active.gif)
 - **Steady: Breath, then chair stretches.** Three minutes of breathing, each stretch held for 20 seconds.
    1. Seated alternate-nostril breathing as for Active, four in and six out.
    2. Standing holding the chair: calf stretch, one foot back, heel down.
    3. Seated: neck and shoulder stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-steady.gif)
 - **Gentle: Breath, then seated stretches.** Two to three minutes of breathing, each stretch held for 20 seconds.
    1. Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.
    2. Seated: neck turns, shoulder stretch across the chest.
    3. Seated: point and flex each foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-gentle.gif)
 
 **Safety:** No breath holds. Stop if you feel light-headed and breathe normally.
 
@@ -524,14 +560,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Standing, feet wide: wave a scarf in big circles.
    2. Then figures of eight, then overhead rainbows.
    3. Change hands every eight counts.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-active.gif)
 - **Steady: Standing, one hand free.** Ten minutes.
    1. Stand at your chair, one hand on it.
    2. Wave the scarf in circles and figures of eight with the free hand.
    3. Change hands and sides of the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-steady.gif)
 - **Gentle: Seated waves.** Ten minutes.
    1. Seated: wave the scarf in circles and figures of eight.
    2. Change hands every eight counts.
    3. Finish with both hands overhead, if your shoulders allow.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-gentle.gif)
 
 ### Daily Five: Learn the form
 
@@ -559,16 +598,19 @@ Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a gra
    2. Curl both bottles to your shoulders, elbows tucked at your sides, then lower slowly.
    3. After ten curls, press both bottles overhead ten times, arms finishing beside your ears.
    4. Breathe out as you lift, in as you lower.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bottle-beat-active.gif)
 - **Steady: Standing curl, seated press.** Two sets of ten curls and eight presses.
    1. Stand in front of your chair with a 500 ml bottle in each hand.
    2. Curl both bottles to your shoulders and lower slowly, ten times.
    3. Sit down for the presses: lift both bottles from your shoulders to overhead, or as high as your shoulders allow.
    4. Breathe out as you lift, in as you lower.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bottle-beat-steady.gif)
 - **Gentle: Seated curl and raise.** Two sets of eight curls on each arm and eight raises.
    1. Sit tall, away from the chair back, one 500 ml bottle in each hand (or none).
    2. Curl one arm at a time to your shoulder and lower slowly.
    3. Then raise both arms forward to shoulder height, thumbs up, and lower.
    4. Rest your hands on your lap between sets.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bottle-beat-gentle.gif)
 
 **Say aloud:** “Elbows stay glued to your sides on the curl.” “Slow on the way down: count two.” “No swinging. If you have to swing, the bottle is too heavy.”
 
@@ -582,14 +624,17 @@ Arm and shoulder strength for lifting a pressure cooker, a shopping bag or a gra
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
    3. Then standing at the chair: ankle circles and a calf stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-active.gif)
 - **Steady: Breath, then supported stretches.** Ten breaths, each stretch held for 20 seconds.
    1. Ten rose-and-candle breaths, seated.
    2. Standing holding the chair: a calf stretch for each leg.
    3. Seated: wrist and finger stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-steady.gif)
 - **Gentle: Breath, then seated stretches.** Ten breaths, then stretches.
    1. Ten rose-and-candle breaths.
    2. Seated: ankle circles and point-and-flex.
    3. Seated: wrist circles and finger spreads.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-gentle.gif)
 
 **Safety:** Members with COPD or asthma: this is your breath; use it whenever you feel short of breath.
 
@@ -648,14 +693,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. March on the spot in a circle.
    2. Count round the circle, one number each.
    3. Clap instead of saying any multiple of three. Miss it, and you lead the next round.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-active.gif)
 - **Steady: Marching count at the chair.** Ten minutes.
    1. March on the spot holding your chair.
    2. Count round the circle.
    3. Clap on multiples of three, one hand on the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-steady.gif)
 - **Gentle: Seated count.** Ten minutes.
    1. Tap your feet seated.
    2. Count round the circle.
    3. Clap on multiples of three.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-gentle.gif)
 
 ### Daily Five: Learn the form
 
@@ -683,16 +731,19 @@ Step patterns on a floor grid, like a slow game of stapu: better balance, quicke
    2. Forward, sideways and diagonal steps, one square at a time.
    3. Keep your eyes ahead, not on your feet.
    4. Walk back beside the grid to your team.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/stapu-steps-active.gif)
 - **Steady: Short grid beside the chairs.** Six patterns, one length each. *Score:* Same as Active: three for no mistakes, two for one mistake, one for finishing.
    1. Use the first five rows only, with the row of chairs on your side.
    2. Step the pattern with one hand free to touch a chair back.
    3. Only forward and sideways steps.
    4. Pause on any square for as long as you like.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/stapu-steps-steady.gif)
 - **Gentle: Seated foot pattern.** Six patterns, each foot in turn. *Score:* Same as Active: three for no mistakes, two for one mistake, one for finishing.
    1. Sit with a small grid of four squares taped in front of your chair.
    2. Move one foot to each square in the pattern, then back to the start.
    3. Say the square aloud as you touch it: front, side, back.
    4. Change feet each pattern.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/stapu-steps-gentle.gif)
 
 **Say aloud:** “Look, remember, then step.” “Small, sure steps. Speed earns no points.”
 
@@ -706,14 +757,17 @@ Step patterns on a floor grid, like a slow game of stapu: better balance, quicke
    1. Sit tall, eyes closed. Breathe in through the nose.
    2. Hum softly like a bee as you breathe out, as long as is comfortable.
    3. Then standing: a gentle back extension with hands on hips, and a hamstring stretch at the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-active.gif)
 - **Steady: Bhramari, then chair stretches.** Five rounds, then each stretch held for 20 seconds.
    1. Sit tall and hum on the out-breath, five rounds.
    2. Seated: lean forward gently over your knees to stretch the back.
    3. Seated: straighten one leg, heel on the floor, and lean forward a little for the hamstring.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-steady.gif)
 - **Gentle: Bhramari, seated.** Five rounds.
    1. Sit back in the chair, eyes closed if comfortable.
    2. Hum softly on the out-breath, five rounds.
    3. Seated: slow shoulder rolls and a gentle twist, holding the chair back.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-gentle.gif)
 
 **Safety:** Fingers may rest lightly on the ears, never pressing. Skip it with an ear infection.
 
@@ -774,14 +828,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. March on the spot while the group sings a song together.
    2. When the leader claps, the song stops. The next team must start a song with its last letter.
    3. Keep marching while you think.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/antakshari-march-active.gif)
 - **Steady: Marching at the chair.** Eight to ten songs, about ten minutes.
    1. Stand behind your chair, one hand on it.
    2. March to a comfortable height while singing.
    3. Sit and keep marching whenever you like.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/antakshari-march-steady.gif)
 - **Gentle: Seated march and sing.** Eight to ten songs, about ten minutes.
    1. Sit tall, away from the chair back.
    2. Lift knees in turn and swing your arms while you sing.
    3. Clap on every line ending.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/antakshari-march-gentle.gif)
 
 ### Daily Five: Learn the form
 
@@ -809,16 +866,19 @@ Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of
    2. Tap your own sticks, then tap your partner’s right stick, then your own, then their left.
    3. Add a step to the side and back on counts three and four.
    4. Change partners at the end of each verse by stepping one place along the line.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dandiya-rounds-active.gif)
 - **Steady: Standing on the spot.** Three songs of three to four minutes. *Score:* One point for each verse you keep time. The same at every level.
    1. Stand in front of your chair, facing your partner.
    2. Same stick pattern, with no stepping: just bend your knees to the beat.
    3. Hold one stick and touch the chair back with that hand if you like.
    4. Sit for a verse whenever you want.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dandiya-rounds-steady.gif)
 - **Gentle: Seated dandiya.** Three songs of three to four minutes. *Score:* One point for each verse you keep time. The same at every level.
    1. Sit facing a seated partner, knees not touching.
    2. Tap your own sticks, then your partner’s, at chest height.
    3. Add a foot tap on counts three and four.
    4. Seated players change partners by the standing players moving, not you.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dandiya-rounds-gentle.gif)
 
 **Say aloud:** “Soft taps at chest height.” “Slow song, small steps.”
 
@@ -832,14 +892,17 @@ Partner dandiya to old garba songs: rhythm, memory, footwork and a great deal of
    1. Sit back, feet flat, hands on your thighs, eyes closed if comfortable.
    2. Follow the leader’s voice from toes to forehead, softening each part.
    3. Finish with three deep breaths and a stretch before standing.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-active.gif)
 - **Steady: Seated relaxation.** Five minutes.
    1. Sit back with your feet flat.
    2. Follow the leader from toes to forehead.
    3. Three deep breaths, then wiggle fingers and toes before standing slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-steady.gif)
 - **Gentle: Seated relaxation.** Five minutes.
    1. Sit back with a cushion behind you if you like.
    2. Follow the leader from toes to forehead.
    3. Three deep breaths, then wait for an assistant before you stand.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-gentle.gif)
 
 **Safety:** Stand up slowly afterwards; blood pressure can dip after relaxing.
 
@@ -899,14 +962,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. In pairs, standing an arm’s length apart.
    2. Keep one balloon in the air together for a count of thirty.
    3. If it drops, an assistant hands you a new one.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-active.gif)
 - **Steady: Pairs at the chairs.** Ten minutes.
    1. Stand in front of your chair, facing your partner’s chair.
    2. Tap the balloon to each other; reach only as far as you can without stepping.
    3. Sit and play whenever you like.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-steady.gif)
 - **Gentle: Seated pairs.** Ten minutes.
    1. Sit facing your partner, knees not quite touching.
    2. Keep one balloon in the air for a count of thirty.
    3. Use either hand, or a foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-gentle.gif)
 
 ### Daily Five: Learn the form
 
@@ -934,16 +1000,19 @@ The old street game of pithu, rebuilt for a clubhouse: knock the tower down, the
    2. After the tower falls, walk to the table and rebuild your share of cups.
    3. Stand at the table, feet apart, to stack.
    4. Walk back to the line along the side, not across.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pithu-tower-active.gif)
 - **Steady: Throw from two metres, rebuild standing.** Turns for ten minutes. *Score:* Your nearer line keeps your share of the count equal to Active.
    1. Throw underarm from the middle line, with a chair beside you.
    2. Rebuild at the table with one hand on the table edge if you like.
    3. Pass cups to Gentle players at the table.
    4. Sit whenever you need to.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pithu-tower-steady.gif)
 - **Gentle: Seated throw and seated rebuild.** Turns for ten minutes. *Score:* Your nearer line and seated building keep your share of the count equal to Active.
    1. Sit at the near line, one and a half metres from the table, and throw underarm.
    2. Then sit at the table and build the bottom row of the tower.
    3. Team-mates pass you the cups.
    4. Count the cups aloud as you build.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pithu-tower-gentle.gif)
 
 **Say aloud:** “Throw, then walk. Never run to the table.” “Bottom row wide and steady.”
 
@@ -957,14 +1026,17 @@ The old street game of pithu, rebuilt for a clubhouse: knock the tower down, the
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
    3. Finish standing with deep belly breaths and a chest stretch, hands clasped behind you.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-active.gif)
 - **Steady: Laughing at the chairs.** Three minutes of laughter, two of breathing.
    1. Stand at your chair and laugh with the people either side.
    2. Gentle laughs only: ‘ho ho, ha ha ha’ with claps.
    3. Sit for deep belly breaths and a shoulder stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-steady.gif)
 - **Gentle: Seated laughter.** Two minutes of laughter, two of breathing.
    1. Seated, clap and chant ‘ho ho, ha ha ha’.
    2. Smile and laugh with your neighbour.
    3. Rest your hands on your belly and breathe slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-gentle.gif)
 
 **Safety:** Keep it gentle if you have a hernia, recent abdominal surgery, a leaky bladder or uncontrolled BP.
 
@@ -1024,14 +1096,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Slow neck turns, left and right (no full head rolls).
    2. Shoulder rolls, wrist circles and hip circles.
    3. Knee bends and ankle circles, one foot at a time.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/joint-roll-active.gif)
 - **Steady: Standing for some, seated for some.** Five of each.
    1. Seated: neck turns, shoulder rolls, wrist circles.
    2. Standing, both hands on the chair: small hip circles and gentle knee bends.
    3. Seated: ankle circles.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/joint-roll-steady.gif)
 - **Gentle: Seated.** Five of each.
    1. Neck turns, shoulder rolls, wrist circles.
    2. Knee lifts in turn.
    3. Ankle circles and toe scrunches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/joint-roll-gentle.gif)
 
 ### Daily Five: Build
 
@@ -1059,16 +1134,19 @@ Lowering yourself with control, which protects knees and avoids dropping heavily
    2. Stand up at normal speed.
    3. Sit down slowly over four counts, touching the seat lightly.
    4. Stand again without resting.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/slow-motion-active.gif)
 - **Steady: Hands-assisted slow sit.** Two sets of six. *Score:* Last to touch the seat wins the point.
    1. Stand in front of your chair, the backs of your legs touching it.
    2. Reach back for the armrests or the seat if you need to.
    3. Sit down over four counts.
    4. Stand up using your hands on your thighs.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/slow-motion-steady.gif)
 - **Gentle: Five-count knee hold.** Two sets of eight on each leg. *Score:* Longest steady knee hold wins the point, up to ten seconds.
    1. Sit tall, holding the sides of the seat.
    2. Straighten one knee until the leg is level, or as far as it goes.
    3. Hold for five counts with your toes pulled towards you.
    4. Lower slowly over three counts.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/slow-motion-gentle.gif)
 
 **Say aloud:** “Count the four out loud.” “Hips back first, as if the chair were further away.”
 
@@ -1082,12 +1160,15 @@ Lowering yourself with control, which protects knees and avoids dropping heavily
    1. The leader names a stretch and picks a slip.
    2. Hold the stretch while one person answers the prompt in about 30 seconds.
    3. Standing stretches: calf and side bend holding the chair. Seated: hamstrings, chest, neck.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/story-stretch-active.gif)
 - **Steady: Mostly seated.** Six stretches, each held for 30 seconds.
    1. Same stories, with all stretches seated except the calf stretch at the chair.
    2. Breathe slowly while you listen.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/story-stretch-steady.gif)
 - **Gentle: All seated.** Six stretches, each held for 30 seconds.
    1. All stretches seated: shoulders, chest, gentle twist, hamstrings with the heel on the floor, ankles.
    2. Listen, breathe and ease into each stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/story-stretch-gentle.gif)
 
 **Safety:** Stretch to mild tension, never pain.
 
@@ -1146,13 +1227,16 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Pick a slip and act it out for your team, standing, with big arm and leg movements.
    2. Your team has one minute to guess.
    3. Everyone copies the action ten times once it is guessed.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/action-charades-active.gif)
 - **Steady: Standing at the chair.** One turn each, about ten minutes.
    1. Act standing by your chair, using one or both arms.
    2. Sit to act whenever you like.
    3. Copy the action ten times once it is guessed.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/action-charades-steady.gif)
 - **Gentle: Seated acting.** One turn each, about ten minutes.
    1. Act seated, using arms, shoulders, face and feet.
    2. Copy the action ten times once it is guessed.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/action-charades-gentle.gif)
 
 ### Daily Five: Build
 
@@ -1180,16 +1264,19 @@ Walking balance for narrow spaces, crowds and uneven paths. 4 teams.
    2. Place one foot directly in front of the other, heel touching toe.
    3. Walk ten steps looking ahead, free hand hovering over the chairs.
    4. Turn slowly in small steps and walk back.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/tightrope-walk-active.gif)
 - **Steady: Heel-to-toe walk at the rail.** Three lengths, with a seated rest between. *Score:* A length without a grab scores three, one grab scores two, two or more score one.
    1. Stand beside the row of chairs or a rail, one hand resting on it.
    2. Place one foot in front of the other, as close to heel-to-toe as you can.
    3. Walk ten steps, sliding your hand along the chairs. Look ahead.
    4. Turn slowly in small steps and walk back.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/tightrope-walk-steady.gif)
 - **Gentle: Heel-to-toe stand and sway.** Three holds each side, and two sets of rocking. *Score:* Each 10-second hold scores three; a hold that needs a re-grip scores two.
    1. Stand facing the chair back with both hands on it. An assistant stands beside you.
    2. Place one foot in front of the other, heel near toe, and hold.
    3. Change the front foot.
    4. Then stand feet apart and rock your weight slowly from side to side, ten times.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/tightrope-walk-gentle.gif)
 
 **Say aloud:** “Look ahead at the far wall, not at your feet.” “Slow is smooth. Place each foot before you move the next.”
 
@@ -1203,14 +1290,17 @@ Walking balance for narrow spaces, crowds and uneven paths. 4 teams.
    1. Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.
    2. Breathe slowly, about four counts in and six out. Never hold the breath.
    3. Standing: calf stretch at the wall, then a hamstring stretch with the heel on a low step.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-active.gif)
 - **Steady: Breath, then chair stretches.** Three minutes of breathing, each stretch held for 20 seconds.
    1. Seated alternate-nostril breathing as for Active, four in and six out.
    2. Standing holding the chair: calf stretch, one foot back, heel down.
    3. Seated: neck and shoulder stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-steady.gif)
 - **Gentle: Breath, then seated stretches.** Two to three minutes of breathing, each stretch held for 20 seconds.
    1. Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.
    2. Seated: neck turns, shoulder stretch across the chest.
    3. Seated: point and flex each foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-gentle.gif)
 
 **Safety:** No breath holds. Stop if you feel light-headed and breathe normally.
 
@@ -1271,14 +1361,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Stand with the bucket on a chair in front of you.
    2. The leader plays a short rhythm; everyone plays it back.
    3. Add a step to the side on every fourth beat.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bucket-band-active.gif)
 - **Steady: Standing at the bucket.** About ten rhythms, ten minutes.
    1. Stand with the bucket on a chair in front of you, feet still.
    2. Play back each rhythm, using both arms.
    3. Sit and drum whenever you like.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bucket-band-steady.gif)
 - **Gentle: Seated drummer.** About ten rhythms, ten minutes.
    1. Sit with the bucket between your feet or on a stool in front of you.
    2. Play back each rhythm.
    3. Add a foot tap on the last beat.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bucket-band-gentle.gif)
 
 ### Daily Five: Build
 
@@ -1306,16 +1399,19 @@ Twenty minutes of dancing: good exercise that feels like fun. 2 teams.
    2. Side-together-side to the right, clap, then to the left.
    3. Reach each arm up in turn for eight counts.
    4. Quarter turn and repeat, facing a new wall.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dance-off-active.gif)
 - **Steady: Routine without turns.** Three songs, sitting out any verse you like.
    1. Step-touch in front of your chair for eight counts.
    2. Small side-together-side, clap, and back.
    3. Reach each arm up in turn for eight counts.
    4. Instead of the quarter turn, march on the spot for four counts.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dance-off-steady.gif)
 - **Gentle: Chair dance.** Three songs, with water between each.
    1. Toe taps to the beat for eight counts.
    2. Knee lifts in turn for eight counts.
    3. Reach each arm up in turn for eight counts.
    4. Clap, shoulder shimmy, and start again.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dance-off-gentle.gif)
 
 **Say aloud:** “Smaller steps when the song gets faster.”
 
@@ -1329,14 +1425,17 @@ Twenty minutes of dancing: good exercise that feels like fun. 2 teams.
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
    3. Finish standing with deep belly breaths and a chest stretch, hands clasped behind you.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-active.gif)
 - **Steady: Laughing at the chairs.** Three minutes of laughter, two of breathing.
    1. Stand at your chair and laugh with the people either side.
    2. Gentle laughs only: ‘ho ho, ha ha ha’ with claps.
    3. Sit for deep belly breaths and a shoulder stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-steady.gif)
 - **Gentle: Seated laughter.** Two minutes of laughter, two of breathing.
    1. Seated, clap and chant ‘ho ho, ha ha ha’.
    2. Smile and laugh with your neighbour.
    3. Rest your hands on your belly and breathe slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-gentle.gif)
 
 **Safety:** Keep it gentle if you have a hernia, recent abdominal surgery, a leaky bladder or uncontrolled BP.
 
@@ -1393,14 +1492,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Standing, feet wide: wave a scarf in big circles.
    2. Then figures of eight, then overhead rainbows.
    3. Change hands every eight counts.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-active.gif)
 - **Steady: Standing, one hand free.** Ten minutes.
    1. Stand at your chair, one hand on it.
    2. Wave the scarf in circles and figures of eight with the free hand.
    3. Change hands and sides of the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-steady.gif)
 - **Gentle: Seated waves.** Ten minutes.
    1. Seated: wave the scarf in circles and figures of eight.
    2. Change hands every eight counts.
    3. Finish with both hands overhead, if your shoulders allow.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-gentle.gif)
 
 ### Daily Five: Build
 
@@ -1428,16 +1530,19 @@ Pull the band as if hauling in a kite string: upper-back and arm strength for po
    2. Row: a partner holds the middle, you pull both ends to your ribs. Ten times.
    3. Curl: stand on the band and curl both hands to your shoulders. Ten times.
    4. Swap with your partner.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/patang-pull-active.gif)
 - **Steady: Stand and sit band set.** Two rounds of all three.
    1. Pull-apart, standing in front of your chair with a light band. Ten times.
    2. Row, seated: loop the band round your feet and pull back to your ribs. Ten times.
    3. Curl, seated: sit on the band and curl both hands. Ten times.
    4. Rest between each.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/patang-pull-steady.gif)
 - **Gentle: Seated band set.** Two rounds of all three.
    1. Pull-apart: hold a light band at chest height and pull your hands wide. Eight times.
    2. Row: loop the band round your feet and pull back to your ribs. Eight times.
    3. Curl: sit on the band and curl one hand at a time. Eight times.
    4. Rest between each.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/patang-pull-gentle.gif)
 
 **Say aloud:** “Pull for two, return for two. Don’t let the band snap back.” “Shoulders down away from your ears.”
 
@@ -1451,14 +1556,17 @@ Pull the band as if hauling in a kite string: upper-back and arm strength for po
    1. Sit tall, eyes closed. Breathe in through the nose.
    2. Hum softly like a bee as you breathe out, as long as is comfortable.
    3. Then standing: a gentle back extension with hands on hips, and a hamstring stretch at the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-active.gif)
 - **Steady: Bhramari, then chair stretches.** Five rounds, then each stretch held for 20 seconds.
    1. Sit tall and hum on the out-breath, five rounds.
    2. Seated: lean forward gently over your knees to stretch the back.
    3. Seated: straighten one leg, heel on the floor, and lean forward a little for the hamstring.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-steady.gif)
 - **Gentle: Bhramari, seated.** Five rounds.
    1. Sit back in the chair, eyes closed if comfortable.
    2. Hum softly on the out-breath, five rounds.
    3. Seated: slow shoulder rolls and a gentle twist, holding the chair back.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-gentle.gif)
 
 **Safety:** Fingers may rest lightly on the ears, never pressing. Skip it with an ear infection.
 
@@ -1516,14 +1624,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. March on the spot in a circle.
    2. Count round the circle, one number each.
    3. Clap instead of saying any multiple of three. Miss it, and you lead the next round.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-active.gif)
 - **Steady: Marching count at the chair.** Ten minutes.
    1. March on the spot holding your chair.
    2. Count round the circle.
    3. Clap on multiples of three, one hand on the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-steady.gif)
 - **Gentle: Seated count.** Ten minutes.
    1. Tap your feet seated.
    2. Count round the circle.
    3. Clap on multiples of three.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-gentle.gif)
 
 ### Daily Five: Build
 
@@ -1551,16 +1662,19 @@ Walking while thinking or carrying something, as we do in daily life. 4 teams.
    2. Walk a figure of eight round the two cones, at your normal pace.
    3. On the second lap, name a fruit with every step.
    4. Hand the tray to the next player.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/waiters-walk-active.gif)
 - **Steady: Straight walk, naming.** Four lengths each. *Score:* A length without stopping or repeating scores two; one stop scores one.
    1. Walk five metres alongside a row of chairs, one hand free to touch them.
    2. Name something from the list with every second step.
    3. Turn slowly at the cone in small steps.
    4. Walk back and tag the next player.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/waiters-walk-steady.gif)
 - **Gentle: Foot alphabet.** Two rounds on each leg. *Score:* Every five letters drawn and named scores two.
    1. Sit tall and straighten one knee a little.
    2. Write the letters A to J in the air with your foot.
    3. Say a name from the list beginning with each letter as you draw it.
    4. Change legs.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/waiters-walk-gentle.gif)
 
 **Say aloud:** “Keep your eyes up, not on the tray.” “If your thinking stops your feet, slow your feet down, not your thinking.”
 
@@ -1574,14 +1688,17 @@ Walking while thinking or carrying something, as we do in daily life. 4 teams.
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
    3. Then standing at the chair: ankle circles and a calf stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-active.gif)
 - **Steady: Breath, then supported stretches.** Ten breaths, each stretch held for 20 seconds.
    1. Ten rose-and-candle breaths, seated.
    2. Standing holding the chair: a calf stretch for each leg.
    3. Seated: wrist and finger stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-steady.gif)
 - **Gentle: Breath, then seated stretches.** Ten breaths, then stretches.
    1. Ten rose-and-candle breaths.
    2. Seated: ankle circles and point-and-flex.
    3. Seated: wrist circles and finger spreads.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-gentle.gif)
 
 **Safety:** Members with COPD or asthma: this is your breath; use it whenever you feel short of breath.
 
@@ -1643,15 +1760,18 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Throw one scarf up across your body and catch it with the other hand.
    2. Then two scarves: throw the first, and as it peaks, throw the second.
    3. Try three when two feels easy.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/scarf-juggling-active.gif)
 - **Steady: One, then two scarves at the chair.** Five minutes, sitting whenever you like.
    1. Stand in front of your chair.
    2. Throw one scarf across and catch it with the other hand.
    3. Try two scarves when one feels easy.
    4. Let a dropped scarf lie; an assistant picks it up.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/scarf-juggling-steady.gif)
 - **Gentle: Seated, one or two scarves.** Five minutes.
    1. Sit tall, away from the chair back.
    2. Throw a scarf up and catch it with the same hand, then the other hand.
    3. Try two scarves when one feels easy.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/scarf-juggling-gentle.gif)
 
 ### Daily Five: Build
 
@@ -1679,16 +1799,19 @@ Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and s
    2. Build a pyramid of three, two, one using both hands.
    3. Take it down into one stack.
    4. Step aside for the next player.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/cup-stack-relay-active.gif)
 - **Steady: Standing, three cups.** Three rounds. *Score:* Two three-cup pyramids match one six-cup pyramid.
    1. Stand at the table with your hip touching its edge.
    2. Build a pyramid of two and one.
    3. Take it down into one stack.
    4. Do it twice, to match the time of a six-cup build.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/cup-stack-relay-steady.gif)
 - **Gentle: Seated, three cups.** Three rounds. *Score:* Two three-cup pyramids match one six-cup pyramid.
    1. Sit at the table, close in.
    2. Build a pyramid of two and one.
    3. Take it down into one stack.
    4. Do it twice.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/cup-stack-relay-gentle.gif)
 
 **Say aloud:** “Smooth is fast.” “Eyes on the cups, feet still.”
 
@@ -1702,14 +1825,17 @@ Build and unbuild a cup pyramid against the clock: quick hands, sharp eyes and s
    1. Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists.
    3. Breathe slowly; ease further on the out-breath.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-active.gif)
 - **Steady: Mostly seated, two standing.** Eight stretches, each held for 20 seconds.
    1. Standing holding the chair: calf stretch and side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists, ankles.
    3. Breathe slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-steady.gif)
 - **Gentle: All seated.** Eight stretches, each held for 20 seconds.
    1. Seated: neck, shoulders, chest, upper back.
    2. Seated: a gentle twist holding the chair back.
    3. Seated: hamstrings with the heel on the floor, then ankles and wrists.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-gentle.gif)
 
 **Safety:** Hip replacement: avoid crossing your legs or bending far forward from the hip.
 
@@ -1770,14 +1896,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. March on the spot, knees high, arms swinging.
    2. When the music stops, freeze like a statue for three counts.
    3. Start again on the next beat.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-active.gif)
 - **Steady: March at the chair.** Two songs, sitting for a verse if you need to.
    1. Stand behind your chair, one hand on it.
    2. March on the spot, knees to a comfortable height.
    3. Freeze when the music stops, both hands on the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-steady.gif)
 - **Gentle: Seated march.** Two songs.
    1. Sit tall, away from the chair back.
    2. Lift knees in turn and swing your arms.
    3. Freeze when the music stops.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-gentle.gif)
 
 ### Daily Five: A little harder
 
@@ -1806,17 +1935,20 @@ Climbing stairs with confidence. 4 teams.
    3. Step down with the right, then the left.
    4. After ten, lead with the left foot.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Hold a 500 ml bottle in your free hand.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/stair-master-active.gif)
 - **Steady: Step-ups, both hands.** Two sets of six on each leg. *Score:* Six step-ups add ten metres.
    1. Hold the rail with both hands if you can, or one hand and an assistant beside you.
    2. Step up with the stronger leg first: ‘up with the good’.
    3. Step down with the weaker leg first: ‘down with the bad’.
    4. Rest seated after each set.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Lead with the weaker leg on the way up.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/stair-master-steady.gif)
 - **Gentle: High-knee march.** Three rounds of thirty seconds. *Score:* Thirty seconds of unbroken marching adds ten metres.
    1. Sit tall, holding the sides of the seat.
    2. Lift one knee as high as is comfortable, lower, then the other.
    3. March for thirty seconds, rest for thirty.
    4. If you are steady standing, hold the rail and tap one foot onto the step instead.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/stair-master-gentle.gif)
 
 **Say aloud:** “Whole foot on the step, not just the toes.” “Up with the good, down with the bad.”
 
@@ -1830,14 +1962,17 @@ Climbing stairs with confidence. 4 teams.
    1. Sit back, feet flat, hands on your thighs, eyes closed if comfortable.
    2. Follow the leader’s voice from toes to forehead, softening each part.
    3. Finish with three deep breaths and a stretch before standing.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-active.gif)
 - **Steady: Seated relaxation.** Five minutes.
    1. Sit back with your feet flat.
    2. Follow the leader from toes to forehead.
    3. Three deep breaths, then wiggle fingers and toes before standing slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-steady.gif)
 - **Gentle: Seated relaxation.** Five minutes.
    1. Sit back with a cushion behind you if you like.
    2. Follow the leader from toes to forehead.
    3. Three deep breaths, then wait for an assistant before you stand.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-gentle.gif)
 
 **Safety:** Stand up slowly afterwards; blood pressure can dip after relaxing.
 
@@ -1896,14 +2031,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. In pairs, standing face to face.
    2. One leads slow reaches, side bends and knee bends; the other mirrors.
    3. Swap leader after two minutes.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/mirror-me-active.gif)
 - **Steady: Standing at chairs.** Ten minutes.
    1. Stand facing your partner, each with a hand on a chair.
    2. Lead slow one-arm reaches and gentle side bends.
    3. Swap after two minutes.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/mirror-me-steady.gif)
 - **Gentle: Seated pairs.** Ten minutes.
    1. Sit facing your partner.
    2. Lead slow arm and shoulder moves; your partner mirrors.
    3. Swap after two minutes.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/mirror-me-gentle.gif)
 
 ### Daily Five: A little harder
 
@@ -1932,17 +2070,20 @@ Sideways and backward steps, the directions in which most falls happen. 4 teams.
    3. Then walk backwards ten small steps beside the chair row, fingertips trailing on the chair backs.
    4. Keep your toes pointing forward throughout.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Bend your knees a little lower as you step.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/crab-walk-active.gif)
 - **Steady: Side steps along the chairs.** Three rounds. *Score:* A point for each length of the chair row.
    1. Stand facing the row of chairs with both hands resting on their backs.
    2. Step sideways along the row, without crossing your feet, sliding your hands as you go.
    3. At the end, an assistant takes the ball to the bucket for you.
    4. Walk backwards four small steps holding the chairs.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Use one hand on the chairs.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/crab-walk-steady.gif)
 - **Gentle: Side taps at the chair.** Two sets of ten each side. *Score:* A point for each set of ten clean side taps; your rival counts.
    1. Stand holding the chair back with both hands.
    2. Step one foot out to the side, then bring it back.
    3. Ten times each side.
    4. If standing is tiring, do the same side taps seated.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/crab-walk-gentle.gif)
 
 **Say aloud:** “Small steps, toes forward.” “Step, then bring the feet together. Never cross them.”
 
@@ -1956,14 +2097,17 @@ Sideways and backward steps, the directions in which most falls happen. 4 teams.
    1. Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.
    2. Breathe slowly, about four counts in and six out. Never hold the breath.
    3. Standing: calf stretch at the wall, then a hamstring stretch with the heel on a low step.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-active.gif)
 - **Steady: Breath, then chair stretches.** Three minutes of breathing, each stretch held for 20 seconds.
    1. Seated alternate-nostril breathing as for Active, four in and six out.
    2. Standing holding the chair: calf stretch, one foot back, heel down.
    3. Seated: neck and shoulder stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-steady.gif)
 - **Gentle: Breath, then seated stretches.** Two to three minutes of breathing, each stretch held for 20 seconds.
    1. Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.
    2. Seated: neck turns, shoulder stretch across the chest.
    3. Seated: point and flex each foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-gentle.gif)
 
 **Safety:** No breath holds. Stop if you feel light-headed and breathe normally.
 
@@ -2023,14 +2167,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Sit in the circle and pass the parcel to the music.
    2. When the music stops, the holder stands and leads five big arm circles.
    3. Everyone copies standing.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pass-the-parcel-active.gif)
 - **Steady: Lead from your chair.** Ten minutes.
    1. Pass the parcel to the music.
    2. When you hold it at the stop, lead five arm circles standing at your chair or seated.
    3. Copy the leader standing at your chair or seated.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pass-the-parcel-steady.gif)
 - **Gentle: Seated shoulder rolls.** Ten minutes.
    1. Pass the parcel seated.
    2. When you hold it at the stop, lead five slow shoulder rolls or wrist circles.
    3. Everyone copies seated.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/pass-the-parcel-gentle.gif)
 
 ### Daily Five: A little harder
 
@@ -2059,18 +2206,21 @@ Chest, arm and upper-back strength for pushing doors and getting up from bed. 4 
    3. Push back until your arms are straight.
    4. Ten push-ups, then tag the next player.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Step your feet back another half step.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/wall-push-relay-active.gif)
 - **Steady: Close-in wall push-ups.** Two sets of eight. *Score:* A clean set is eight push-ups without sagging at the hips.
    1. Stand a forearm’s length from the wall, feet hip-width apart.
    2. Hands flat on the wall at shoulder height.
    3. Bend your elbows slowly and push back.
    4. Eight push-ups, then sit and tag the next player.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Step back to arm’s length.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/wall-push-relay-steady.gif)
 - **Gentle: Row the boat.** Two sets of ten. *Score:* A clean set is ten rows with elbows back and shoulder blades squeezed.
    1. Sit tall with legs stretched a little forward and a light band looped round your feet.
    2. Hold an end in each hand, arms straight.
    3. Pull your elbows back and squeeze your shoulder blades together.
    4. Return slowly. With no band, do the same movement with fists closed.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Hold the squeeze for two counts.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/wall-push-relay-gentle.gif)
 
 **Say aloud:** “Body like a plank: no sagging hips.” “Down for two, push for two.”
 
@@ -2084,14 +2234,17 @@ Chest, arm and upper-back strength for pushing doors and getting up from bed. 4 
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
    3. Then standing at the chair: ankle circles and a calf stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-active.gif)
 - **Steady: Breath, then supported stretches.** Ten breaths, each stretch held for 20 seconds.
    1. Ten rose-and-candle breaths, seated.
    2. Standing holding the chair: a calf stretch for each leg.
    3. Seated: wrist and finger stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-steady.gif)
 - **Gentle: Breath, then seated stretches.** Ten breaths, then stretches.
    1. Ten rose-and-candle breaths.
    2. Seated: ankle circles and point-and-flex.
    3. Seated: wrist circles and finger spreads.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-gentle.gif)
 
 **Safety:** Members with COPD or asthma: this is your breath; use it whenever you feel short of breath.
 
@@ -2150,13 +2303,16 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Pick a slip and act it out for your team, standing, with big arm and leg movements.
    2. Your team has one minute to guess.
    3. Everyone copies the action ten times once it is guessed.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/action-charades-active.gif)
 - **Steady: Standing at the chair.** One turn each, about ten minutes.
    1. Act standing by your chair, using one or both arms.
    2. Sit to act whenever you like.
    3. Copy the action ten times once it is guessed.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/action-charades-steady.gif)
 - **Gentle: Seated acting.** One turn each, about ten minutes.
    1. Act seated, using arms, shoulders, face and feet.
    2. Copy the action ten times once it is guessed.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/action-charades-gentle.gif)
 
 ### Daily Five: A little harder
 
@@ -2185,17 +2341,20 @@ Step to the colour the leader calls: fast, safe stepping is what saves you from 
    3. For yellow, step back carefully with a look over your shoulder first.
    4. Later rounds: the leader calls the colour and shows a different one. Follow the voice.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Two colours in a row, such as ‘red, then blue’.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/colour-call-active.gif)
 - **Steady: Three colours, at the chair.** Four rounds of ten calls. *Score:* One point a correct step or clap, up to ten a round.
    1. Stand beside your chair, one hand on its back.
    2. Use only red, green and blue. Yellow means ‘clap twice’.
    3. Step onto the colour and come back to the middle.
    4. Sit for a round whenever you like.
    *Harder (week 4, for anyone who finished the full dose easily last time):* Let go of the chair for the side steps.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/colour-call-steady.gif)
 - **Gentle: Seated colour taps.** Four rounds of ten calls. *Score:* One point a correct tap, up to ten a round.
    1. Sit tall with your plates within easy reach of your feet.
    2. Tap the called colour with your nearest foot, then bring the foot back.
    3. Yellow means ‘tap both heels’.
    4. Keep your hands on your thighs or the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/colour-call-gentle.gif)
 
 **Say aloud:** “Back to the middle every time.” “Listen first, then step.”
 
@@ -2209,14 +2368,17 @@ Step to the colour the leader calls: fast, safe stepping is what saves you from 
    1. Sit tall, eyes closed. Breathe in through the nose.
    2. Hum softly like a bee as you breathe out, as long as is comfortable.
    3. Then standing: a gentle back extension with hands on hips, and a hamstring stretch at the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-active.gif)
 - **Steady: Bhramari, then chair stretches.** Five rounds, then each stretch held for 20 seconds.
    1. Sit tall and hum on the out-breath, five rounds.
    2. Seated: lean forward gently over your knees to stretch the back.
    3. Seated: straighten one leg, heel on the floor, and lean forward a little for the hamstring.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-steady.gif)
 - **Gentle: Bhramari, seated.** Five rounds.
    1. Sit back in the chair, eyes closed if comfortable.
    2. Hum softly on the out-breath, five rounds.
    3. Seated: slow shoulder rolls and a gentle twist, holding the chair back.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-gentle.gif)
 
 **Safety:** Fingers may rest lightly on the ears, never pressing. Skip it with an ear infection.
 
@@ -2279,14 +2441,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Stand with the bucket on a chair in front of you.
    2. The leader plays a short rhythm; everyone plays it back.
    3. Add a step to the side on every fourth beat.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bucket-band-active.gif)
 - **Steady: Standing at the bucket.** About ten rhythms, ten minutes.
    1. Stand with the bucket on a chair in front of you, feet still.
    2. Play back each rhythm, using both arms.
    3. Sit and drum whenever you like.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bucket-band-steady.gif)
 - **Gentle: Seated drummer.** About ten rhythms, ten minutes.
    1. Sit with the bucket between your feet or on a stool in front of you.
    2. Play back each rhythm.
    3. Add a foot tap on the last beat.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/bucket-band-gentle.gif)
 
 ### Daily Five: A little harder
 
@@ -2314,16 +2479,19 @@ Tambola, with a move for every number called: listening, memory and gentle movem
    2. Arm moves: overhead reach, punches or arm circles.
    3. Leg moves: marching, heel raises or side steps.
    4. Clap moves: clap a rhythm while marching.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/housie-moves-active.gif)
 - **Steady: Standing at the chair.** Ten counts a number, about 30 numbers. *Score:* Same as Active: your seated or standing version counts the same.
    1. Stand behind your chair, one hand on it.
    2. Arm moves with your free arm, then swap.
    3. Leg moves: march, heel raises or a small side step.
    4. Sit for any number you like and do it seated.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/housie-moves-steady.gif)
 - **Gentle: Seated moves.** Ten counts a number, about 30 numbers. *Score:* Same as Active: your seated version counts the same.
    1. Sit tall, away from the chair back.
    2. Arm moves: reach, punch or circle.
    3. Leg moves: seated march, heel and toe taps, or knee lifts.
    4. Clap moves: clap and tap your knees.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/housie-moves-gentle.gif)
 
 **Say aloud:** “Move first, then mark the ticket.” “Use the old housie rhymes: ‘two little ducks, twenty-two’.”
 
@@ -2337,12 +2505,15 @@ Tambola, with a move for every number called: listening, memory and gentle movem
    1. The leader names a stretch and picks a slip.
    2. Hold the stretch while one person answers the prompt in about 30 seconds.
    3. Standing stretches: calf and side bend holding the chair. Seated: hamstrings, chest, neck.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/story-stretch-active.gif)
 - **Steady: Mostly seated.** Six stretches, each held for 30 seconds.
    1. Same stories, with all stretches seated except the calf stretch at the chair.
    2. Breathe slowly while you listen.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/story-stretch-steady.gif)
 - **Gentle: All seated.** Six stretches, each held for 30 seconds.
    1. All stretches seated: shoulders, chest, gentle twist, hamstrings with the heel on the floor, ankles.
    2. Listen, breathe and ease into each stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/story-stretch-gentle.gif)
 
 **Safety:** Stretch to mild tension, never pain.
 
@@ -2403,14 +2574,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. In pairs, standing an arm’s length apart.
    2. Keep one balloon in the air together for a count of thirty.
    3. If it drops, an assistant hands you a new one.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-active.gif)
 - **Steady: Pairs at the chairs.** Ten minutes.
    1. Stand in front of your chair, facing your partner’s chair.
    2. Tap the balloon to each other; reach only as far as you can without stepping.
    3. Sit and play whenever you like.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-steady.gif)
 - **Gentle: Seated pairs.** Ten minutes.
    1. Sit facing your partner, knees not quite touching.
    2. Keep one balloon in the air for a count of thirty.
    3. Use either hand, or a foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/keep-it-up-gentle.gif)
 
 ### Daily Five: A little harder
 
@@ -2438,16 +2612,19 @@ Everything from three weeks, put together. 4 teams.
    2. Station two: heel-to-toe stand, hand hovering over the chair.
    3. Station three: wall push-ups at arm’s length.
    4. Station four: side steps along the chair row. One minute at each.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/four-station-final-active.gif)
 - **Steady: Supported stations.** Two rounds of all four.
    1. Station one: sit-to-stand, hands on thighs.
    2. Station two: heel-to-toe stand, fingertips on the chair.
    3. Station three: close-in wall push-ups.
    4. Station four: side steps holding the chairs. One minute at each.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/four-station-final-steady.gif)
 - **Gentle: Seated and supported stations.** Two rounds of all four.
    1. Station one: seated marching.
    2. Station two: seated heel and toe lifts.
    3. Station three: seated band row.
    4. Station four: stand holding the chair, feet together, for as long as is comfortable.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/four-station-final-gentle.gif)
 
 **Say aloud:** “Take the rest minute. It is part of the exercise.”
 
@@ -2461,14 +2638,17 @@ Everything from three weeks, put together. 4 teams.
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
    3. Finish standing with deep belly breaths and a chest stretch, hands clasped behind you.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-active.gif)
 - **Steady: Laughing at the chairs.** Three minutes of laughter, two of breathing.
    1. Stand at your chair and laugh with the people either side.
    2. Gentle laughs only: ‘ho ho, ha ha ha’ with claps.
    3. Sit for deep belly breaths and a shoulder stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-steady.gif)
 - **Gentle: Seated laughter.** Two minutes of laughter, two of breathing.
    1. Seated, clap and chant ‘ho ho, ha ha ha’.
    2. Smile and laugh with your neighbour.
    3. Rest your hands on your belly and breathe slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-gentle.gif)
 
 **Safety:** Keep it gentle if you have a hernia, recent abdominal surgery, a leaky bladder or uncontrolled BP.
 
@@ -2527,14 +2707,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Slow neck turns, left and right (no full head rolls).
    2. Shoulder rolls, wrist circles and hip circles.
    3. Knee bends and ankle circles, one foot at a time.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/joint-roll-active.gif)
 - **Steady: Standing for some, seated for some.** Five of each.
    1. Seated: neck turns, shoulder rolls, wrist circles.
    2. Standing, both hands on the chair: small hip circles and gentle knee bends.
    3. Seated: ankle circles.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/joint-roll-steady.gif)
 - **Gentle: Seated.** Five of each.
    1. Neck turns, shoulder rolls, wrist circles.
    2. Knee lifts in turn.
    3. Ankle circles and toe scrunches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/joint-roll-gentle.gif)
 
 ### Daily Five: Build
 
@@ -2562,16 +2745,19 @@ The month’s three leg moves, back to back. 4 teams.
    2. Ten heel raises, fingertips on the chair.
    3. Ten small knee bends holding the chair.
    4. Rest for a minute. That is one rung.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/leg-day-ladder-active.gif)
 - **Steady: Supported ladder.** Two or three rungs.
    1. Five sit-to-stands, hands on thighs.
    2. Ten heel raises, both hands on the chair.
    3. Six very small knee bends, both hands on the chair.
    4. Rest seated for a minute. That is one rung.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/leg-day-ladder-steady.gif)
 - **Gentle: Seated ladder.** Two rungs.
    1. Five assisted stands or half-rises.
    2. Fifteen seated heel lifts.
    3. Eight knee straightens on each leg.
    4. Rest for a minute. That is one rung.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/leg-day-ladder-gentle.gif)
 
 **Say aloud:** “Legs shaking is a signal to rest, not to push on.”
 
@@ -2585,14 +2771,17 @@ The month’s three leg moves, back to back. 4 teams.
    1. Standing: calf stretch at the wall, hip-flexor stretch in a split stance holding the chair, side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists.
    3. Breathe slowly; ease further on the out-breath.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-active.gif)
 - **Steady: Mostly seated, two standing.** Eight stretches, each held for 20 seconds.
    1. Standing holding the chair: calf stretch and side bend.
    2. Seated: hamstrings, chest, upper back, neck, wrists, ankles.
    3. Breathe slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-steady.gif)
 - **Gentle: All seated.** Eight stretches, each held for 20 seconds.
    1. Seated: neck, shoulders, chest, upper back.
    2. Seated: a gentle twist holding the chair back.
    3. Seated: hamstrings with the heel on the floor, then ankles and wrists.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/long-stretch-gentle.gif)
 
 **Safety:** Hip replacement: avoid crossing your legs or bending far forward from the hip.
 
@@ -2653,14 +2842,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. March on the spot, knees high, arms swinging.
    2. When the music stops, freeze like a statue for three counts.
    3. Start again on the next beat.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-active.gif)
 - **Steady: March at the chair.** Two songs, sitting for a verse if you need to.
    1. Stand behind your chair, one hand on it.
    2. March on the spot, knees to a comfortable height.
    3. Freeze when the music stops, both hands on the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-steady.gif)
 - **Gentle: Seated march.** Two songs.
    1. Sit tall, away from the chair back.
    2. Lift knees in turn and swing your arms.
    3. Freeze when the music stops.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/musical-march-gentle.gif)
 
 ### Daily Five: Build
 
@@ -2688,16 +2880,19 @@ Walking, stopping and turning on command: the everyday skill of changing directi
    2. March forward eight steps on the leader’s count, arms swinging.
    3. On ‘halt’, stop in two steps. On ‘about turn’, turn on the spot in four small steps.
    4. March back, salute the flag and stand at ease.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/republic-day-parade-active.gif)
 - **Steady: March-past beside the chairs.** Three rehearsals, then one judged march-past.
    1. March on the outside of the line, beside the row of chairs.
    2. March forward four steps on the count, a hand ready to touch the chairs.
    3. On ‘halt’, stop in three steps. On ‘about turn’, turn in six small steps.
    4. March back and salute the flag.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/republic-day-parade-steady.gif)
 - **Gentle: Seated march-past.** Three rehearsals, then one judged march-past.
    1. Sit tall in your team’s row.
    2. March your feet on the leader’s count, arms swinging.
    3. On ‘halt’, bring both feet together. On ‘eyes right’, turn your head and chest slowly to the right.
    4. Salute the flag.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/republic-day-parade-gentle.gif)
 
 **Say aloud:** “Turn in small steps, like the hands of a clock.”
 
@@ -2711,14 +2906,17 @@ Walking, stopping and turning on command: the everyday skill of changing directi
    1. Sit tall, eyes closed. Breathe in through the nose.
    2. Hum softly like a bee as you breathe out, as long as is comfortable.
    3. Then standing: a gentle back extension with hands on hips, and a hamstring stretch at the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-active.gif)
 - **Steady: Bhramari, then chair stretches.** Five rounds, then each stretch held for 20 seconds.
    1. Sit tall and hum on the out-breath, five rounds.
    2. Seated: lean forward gently over your knees to stretch the back.
    3. Seated: straighten one leg, heel on the floor, and lean forward a little for the hamstring.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-steady.gif)
 - **Gentle: Bhramari, seated.** Five rounds.
    1. Sit back in the chair, eyes closed if comfortable.
    2. Hum softly on the out-breath, five rounds.
    3. Seated: slow shoulder rolls and a gentle twist, holding the chair back.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/humming-bee-gentle.gif)
 
 **Safety:** Fingers may rest lightly on the ears, never pressing. Skip it with an ear infection.
 
@@ -2776,14 +2974,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Standing, feet wide: wave a scarf in big circles.
    2. Then figures of eight, then overhead rainbows.
    3. Change hands every eight counts.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-active.gif)
 - **Steady: Standing, one hand free.** Ten minutes.
    1. Stand at your chair, one hand on it.
    2. Wave the scarf in circles and figures of eight with the free hand.
    3. Change hands and sides of the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-steady.gif)
 - **Gentle: Seated waves.** Ten minutes.
    1. Seated: wave the scarf in circles and figures of eight.
    2. Change hands every eight counts.
    3. Finish with both hands overhead, if your shoulders allow.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/dupatta-waves-gentle.gif)
 
 ### Daily Five: Build
 
@@ -2811,16 +3012,19 @@ Grip and carrying strength for the market and the lift lobby. 4 teams.
    2. Walk ten metres, standing tall with shoulders back.
    3. Turn slowly in small steps, walk back, and place the bags on the stool.
    4. Shake out your hands.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/shopping-bag-relay-active.gif)
 - **Steady: Short carry, lighter bags.** Four trips. *Score:* Each trip walked tall scores a point.
    1. Pick up a bag in each hand from the stool, one bottle in each.
    2. Walk five metres beside the row of chairs.
    3. Turn slowly in small steps and walk back.
    4. Place the bags on the stool and sit for a moment.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/shopping-bag-relay-steady.gif)
 - **Gentle: Stool to lap.** Two sets of eight. *Score:* Each clean lift from stool to lap to chest scores a point.
    1. Sit with a stool in front of you and a bag with one bottle on it.
    2. Lift the bag with both hands onto your lap.
    3. Lift it to chest height, then return it to the stool.
    4. Keep your back tall.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/shopping-bag-relay-gentle.gif)
 
 **Say aloud:** “Shoulders back, eyes ahead, as if walking past the neighbours.”
 
@@ -2834,14 +3038,17 @@ Grip and carrying strength for the market and the lift lobby. 4 teams.
    1. Breathe in through the nose for two counts, as if smelling a rose.
    2. Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.
    3. Then standing at the chair: ankle circles and a calf stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-active.gif)
 - **Steady: Breath, then supported stretches.** Ten breaths, each stretch held for 20 seconds.
    1. Ten rose-and-candle breaths, seated.
    2. Standing holding the chair: a calf stretch for each leg.
    3. Seated: wrist and finger stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-steady.gif)
 - **Gentle: Breath, then seated stretches.** Ten breaths, then stretches.
    1. Ten rose-and-candle breaths.
    2. Seated: ankle circles and point-and-flex.
    3. Seated: wrist circles and finger spreads.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/rose-and-candle-gentle.gif)
 
 **Safety:** Members with COPD or asthma: this is your breath; use it whenever you feel short of breath.
 
@@ -2902,14 +3109,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Stand in a circle, a chair behind you.
    2. Say your name and add a move: a reach, a march, a side step.
    3. Everyone repeats every name and move so far, in order.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/name-and-move-active.gif)
 - **Steady: Standing at your chair.** Ten minutes.
    1. Stand in front of your chair, one hand on its back.
    2. Say your name and add an arm or leg move that keeps both feet near the chair.
    3. Repeat the moves so far; sit for any you don’t fancy.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/name-and-move-steady.gif)
 - **Gentle: Seated circle.** Ten minutes.
    1. Sit tall in the circle.
    2. Say your name and add an arm, shoulder or foot move.
    3. Everyone copies every move so far.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/name-and-move-gentle.gif)
 
 ### Team contest: Know your numbers
 
@@ -2927,16 +3137,19 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
    2. Balance: hold each position for up to 10 seconds: feet together, half-step, heel-to-toe, then one leg (up to 30 seconds on one leg).
    3. Get up and go: from sitting, stand, walk at your normal safe pace round the cone 3 metres away, and sit back down. Best of two.
    4. Grip: stand, arm by your side, squeeze the meter as hard as you can for three seconds. Twice with each hand; your best counts.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/know-your-numbers-active.gif)
 - **Steady: All four checks, a hand on the chair between tries.** One timed attempt at each check, after a practice.
    1. Chair stand: arms crossed if you can, otherwise hands on thighs. The card notes which you used, so next time is a fair comparison.
    2. Balance: the assistant stands beside you and helps you into each position, then lets go. Stop at the first one you can’t hold for 10 seconds.
    3. Get up and go: as for Active, with your stick if you normally use one. The card notes it.
    4. Grip: seated or standing, whichever you prefer. The card notes it.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/know-your-numbers-steady.gif)
 - **Gentle: Seated grip, supported checks.** One attempt at each check you are comfortable with. Skipping a check is always fine.
    1. Chair stand: using the armrests, count stands or half-rises in 30 seconds, an assistant beside you.
    2. Balance: feet together, holding the chair, then let go if you feel ready. The assistant keeps a hand close.
    3. Get up and go: only if you normally walk indoors on your own, with your stick or walker and an assistant walking beside you. Otherwise skip it.
    4. Grip: seated, elbow bent at a right angle, squeeze the meter for three seconds.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/know-your-numbers-gentle.gif)
 
 **Say aloud:** “Same chair, same words, same order as last time, so the numbers can be compared.” “Your only rival today is your own last number.” “Breathe out as you squeeze. Never hold your breath.”
 
@@ -2950,14 +3163,17 @@ Four quick checks of leg strength, balance, walking and grip, the same way every
    1. Seated: close the right nostril with the thumb, breathe in through the left; close the left, breathe out through the right. Then the other way.
    2. Breathe slowly, about four counts in and six out. Never hold the breath.
    3. Standing: calf stretch at the wall, then a hamstring stretch with the heel on a low step.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-active.gif)
 - **Steady: Breath, then chair stretches.** Three minutes of breathing, each stretch held for 20 seconds.
    1. Seated alternate-nostril breathing as for Active, four in and six out.
    2. Standing holding the chair: calf stretch, one foot back, heel down.
    3. Seated: neck and shoulder stretches.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-steady.gif)
 - **Gentle: Breath, then seated stretches.** Two to three minutes of breathing, each stretch held for 20 seconds.
    1. Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.
    2. Seated: neck turns, shoulder stretch across the chest.
    3. Seated: point and flex each foot.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/anulom-vilom-gentle.gif)
 
 **Safety:** No breath holds. Stop if you feel light-headed and breathe normally.
 
@@ -3016,15 +3232,18 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. Throw one scarf up across your body and catch it with the other hand.
    2. Then two scarves: throw the first, and as it peaks, throw the second.
    3. Try three when two feels easy.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/scarf-juggling-active.gif)
 - **Steady: One, then two scarves at the chair.** Five minutes, sitting whenever you like.
    1. Stand in front of your chair.
    2. Throw one scarf across and catch it with the other hand.
    3. Try two scarves when one feels easy.
    4. Let a dropped scarf lie; an assistant picks it up.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/scarf-juggling-steady.gif)
 - **Gentle: Seated, one or two scarves.** Five minutes.
    1. Sit tall, away from the chair back.
    2. Throw a scarf up and catch it with the same hand, then the other hand.
    3. Try two scarves when one feels easy.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/scarf-juggling-gentle.gif)
 
 ### Daily Five: Build
 
@@ -3052,16 +3271,19 @@ Slow weight-shifting, shown in trials to reduce falls. 2 teams.
    2. Shift your weight slowly to the right as your hands float across to the right, upper hand at face height.
    3. Shift left as your hands float back, changing which hand is on top.
    4. Breathe out with every shift.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/tai-chi-mirror-active.gif)
 - **Steady: Cloud hands, chair behind.** Two rounds of five minutes, sitting for a minute between.
    1. Stand in front of your chair, feet hip-width apart, knees soft.
    2. Shift your weight a little to the right as your hands float to the right.
    3. Shift back to the left.
    4. Sit down whenever you like and carry on seated.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/tai-chi-mirror-steady.gif)
 - **Gentle: Cloud hands, seated.** Two rounds of five minutes.
    1. Sit tall, away from the chair back, feet flat and apart.
    2. Let your hands float to the right as you turn your chest to the right.
    3. Float back to the left.
    4. Add a gentle foot tap on each side when you feel ready.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/tai-chi-mirror-gentle.gif)
 
 **Say aloud:** “Move like honey: slow and unbroken.” “Your hands follow your waist; your eyes follow your top hand.”
 
@@ -3075,14 +3297,17 @@ Slow weight-shifting, shown in trials to reduce falls. 2 teams.
    1. Sit back, feet flat, hands on your thighs, eyes closed if comfortable.
    2. Follow the leader’s voice from toes to forehead, softening each part.
    3. Finish with three deep breaths and a stretch before standing.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-active.gif)
 - **Steady: Seated relaxation.** Five minutes.
    1. Sit back with your feet flat.
    2. Follow the leader from toes to forehead.
    3. Three deep breaths, then wiggle fingers and toes before standing slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-steady.gif)
 - **Gentle: Seated relaxation.** Five minutes.
    1. Sit back with a cushion behind you if you like.
    2. Follow the leader from toes to forehead.
    3. Three deep breaths, then wait for an assistant before you stand.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/guided-relaxation-gentle.gif)
 
 **Safety:** Stand up slowly afterwards; blood pressure can dip after relaxing.
 
@@ -3142,14 +3367,17 @@ Keep it light: nobody is put on the spot, and anyone may pass.
    1. March on the spot in a circle.
    2. Count round the circle, one number each.
    3. Clap instead of saying any multiple of three. Miss it, and you lead the next round.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-active.gif)
 - **Steady: Marching count at the chair.** Ten minutes.
    1. March on the spot holding your chair.
    2. Count round the circle.
    3. Clap on multiples of three, one hand on the chair.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-steady.gif)
 - **Gentle: Seated count.** Ten minutes.
    1. Tap your feet seated.
    2. Count round the circle.
    3. Clap on multiples of three.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/clap-on-threes-gentle.gif)
 
 ### Daily Five: Build
 
@@ -3177,16 +3405,19 @@ Three favourite games, team scores and medals. Families are invited. 4 teams.
    2. Event two: target toss from the standing line, stepping through.
    3. Event three: pass-it-on relay, standing with overhead passes.
    4. Each team must field every member at least once.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/fun-olympics-active.gif)
 - **Steady: Supported events.** Ten minutes for each event.
    1. Event one: balloon volleyball, back row standing at a chair.
    2. Event two: target toss from the closer line, beside a chair.
    3. Event three: pass-it-on relay, side passes only.
    4. Sit whenever you like; your points still count.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/fun-olympics-steady.gif)
 - **Gentle: Seated events.** Ten minutes for each event.
    1. Event one: balloon volleyball, front row seated.
    2. Event two: target toss from a chair, a metre closer.
    3. Event three: pass-it-on relay, seated.
    4. Seated points count exactly the same as standing points.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/fun-olympics-gentle.gif)
 
 **Say aloud:** “Cheer for the other teams too.”
 
@@ -3200,14 +3431,17 @@ Three favourite games, team scores and medals. Families are invited. 4 teams.
    1. Walk slowly round the room greeting people with a laugh instead of a namaste.
    2. Try the ‘milkshake’ and the ‘lion’ laughs.
    3. Finish standing with deep belly breaths and a chest stretch, hands clasped behind you.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-active.gif)
 - **Steady: Laughing at the chairs.** Three minutes of laughter, two of breathing.
    1. Stand at your chair and laugh with the people either side.
    2. Gentle laughs only: ‘ho ho, ha ha ha’ with claps.
    3. Sit for deep belly breaths and a shoulder stretch.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-steady.gif)
 - **Gentle: Seated laughter.** Two minutes of laughter, two of breathing.
    1. Seated, clap and chant ‘ho ho, ha ha ha’.
    2. Smile and laugh with your neighbour.
    3. Rest your hands on your belly and breathe slowly.
+   [Every step as a moving picture (GIF)](../assets/gif/steps/laughter-yoga-gentle.gif)
 
 **Safety:** Keep it gentle if you have a hernia, recent abdominal surgery, a leaky bladder or uncontrolled BP.
 

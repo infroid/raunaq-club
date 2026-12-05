@@ -37,6 +37,12 @@
         "Add a step to the side and back on counts three and four.",
         "Change partners at the end of each verse by stepping one place along the line."
       ],
+      "show": [
+        "pairs|Face your partner",
+        "dandiya|Tap own, theirs, own",
+        "sideStep|Step side on 3 and 4",
+        "walkBack|Move one place along"
+      ],
       "dose": "Three songs of three to four minutes.",
       "score": "One point for each verse you keep time. The same at every level."
     },
@@ -49,6 +55,12 @@
         "Hold one stick and touch the chair back with that hand if you like.",
         "Sit for a verse whenever you want."
       ],
+      "show": [
+        "pairs|In front of your chair",
+        "kneeBend|Bend knees to the beat",
+        "chairSide|One hand may touch chair",
+        "rest|Sit a verse any time"
+      ],
       "dose": "Three songs of three to four minutes.",
       "score": "One point for each verse you keep time. The same at every level."
     },
@@ -60,6 +72,12 @@
         "Tap your own sticks, then your partner’s, at chest height.",
         "Add a foot tap on counts three and four.",
         "Seated players change partners by the standing players moving, not you."
+      ],
+      "show": [
+        "pairsSeat|Sit facing a partner",
+        "dandiya|Tap sticks at chest",
+        "toeTapSeat|Foot tap on 3 and 4",
+        "pairsSeat|Standing players move"
       ],
       "dose": "Three songs of three to four minutes.",
       "score": "One point for each verse you keep time. The same at every level."

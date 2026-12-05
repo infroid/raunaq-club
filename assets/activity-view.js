@@ -39,6 +39,15 @@ const AV = (() => {
       `<button type="button" data-level="${l.id}" class="lvl lvl--${l.id}" aria-pressed="${l.id === level}"><strong>${esc(l.name)}</strong><span>${esc(l.plain)}</span></button>`).join("")}</div>`;
   }
 
+  /* Every step with its own moving picture, plus the whole level as one GIF to share. */
+  function stepList(steps, show, gif, gifLabel = "Save all the steps as one GIF for WhatsApp") {
+    return `<ol class="anim-steps">${steps.map((t, i) => `<li>
+        <figure class="anim-fig">${show && show[i] ? FIG(show[i]) : ""}</figure>
+        <div><span class="step-n">Step ${i + 1}</span> ${esc(t)}</div>
+      </li>`).join("")}</ol>
+      ${gif ? `<p class="gif-link"><a href="assets/gif/steps/${gif}.gif" download>▶ ${esc(gifLabel)}</a></p>` : ""}`;
+  }
+
   /* All three versions side by side, one line each; tapping one switches to it. */
   function glance(a) {
     return `<div class="glance" role="group" aria-label="All three levels at a glance">${LIBRARY.levels.map((l) => {
@@ -56,7 +65,7 @@ const AV = (() => {
     const v = a.levels[level];
     const l = LV[level];
     const type = LIBRARY.types[a.type];
-    const fig = v.art ? `<figure>${FIG(v.art)}<figcaption>${esc(l.name)}: ${esc(lower(v.title))}<br><a class="gif-link" href="assets/gif/${v.art}.gif" download>Save as a GIF to share on WhatsApp</a></figcaption></figure>` : "";
+    const fig = ""; // each step now has its own moving picture (stepList)
     const sources = (a.sources || []).map((s) => `<li><a href="${esc(LIBRARY.sources[s].url)}" rel="noopener">${esc(LIBRARY.sources[s].label)}</a></li>`).join("");
     return `
       <article class="game act act--${a.type}" data-activity="${a.id}">
@@ -80,8 +89,8 @@ const AV = (() => {
           ${fig}
           <div>
             <p class="lvl-tag lvl--${level}"><strong>${esc(l.name)}</strong> ${esc(v.title)}</p>
-            <h4>The move</h4>
-            <ol class="how">${v.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>
+            <h4>Step by step</h4>
+            ${stepList(v.steps, v.show, `${a.id}-${level}`)}
             <dl class="facts">
               <div><dt>How much</dt><dd>${esc(v.dose)}</dd></div>
               ${v.score ? `<div><dt>Your points</dt><dd>${esc(v.score)}</dd></div>` : ""}
@@ -109,7 +118,7 @@ const AV = (() => {
   }
 
   return {
-    esc, chips, levelSwitch, glance, detail, brief,
+    esc, chips, levelSwitch, glance, detail, brief, stepList,
     get level() { return level; },
     setLevel,
     onLevel: (fn) => listeners.push(fn),

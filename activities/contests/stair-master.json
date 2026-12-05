@@ -36,6 +36,12 @@
         "Step down with the right, then the left.",
         "After ten, lead with the left foot."
       ],
+      "show": [
+        "stepUp|Hand on the rail",
+        "stepUp|Up right, then left",
+        "stepUp|Down right, then left",
+        "swap|After 10, lead left"
+      ],
       "dose": "Two sets of ten on each leg.",
       "score": "Ten step-ups add ten metres.",
       "harder": "Hold a 500 ml bottle in your free hand."
@@ -49,6 +55,12 @@
         "Step down with the weaker leg first: ‘down with the bad’.",
         "Rest seated after each set."
       ],
+      "show": [
+        "assist|Rail, or a helper",
+        "stairs|Up with the strong leg",
+        "stairs|Down with the weak leg",
+        "rest|Rest seated each set"
+      ],
       "dose": "Two sets of six on each leg.",
       "score": "Six step-ups add ten metres.",
       "harder": "Lead with the weaker leg on the way up."
@@ -61,6 +73,12 @@
         "Lift one knee as high as is comfortable, lower, then the other.",
         "March for thirty seconds, rest for thirty.",
         "If you are steady standing, hold the rail and tap one foot onto the step instead."
+      ],
+      "show": [
+        "sitTall|Hold the seat sides",
+        "seatedMarch|One knee, then other",
+        "seatedMarch|30 s on, 30 s rest",
+        "stepUp|Steady? Tap the step"
       ],
       "dose": "Three rounds of thirty seconds.",
       "score": "Thirty seconds of unbroken marching adds ten metres."

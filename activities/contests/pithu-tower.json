@@ -35,6 +35,12 @@
         "Stand at the table, feet apart, to stack.",
         "Walk back to the line along the side, not across."
       ],
+      "show": [
+        "pithu|Throw from the far line",
+        "cupStack|Walk up, rebuild",
+        "feetWide|Feet apart to stack",
+        "walkBack|Back along the side"
+      ],
       "dose": "Turns for ten minutes.",
       "harder": "Use your other hand to throw.",
       "score": "Each player knocks and rebuilds the same share of cups, so every level adds equally to the tower count."
@@ -48,6 +54,12 @@
         "Pass cups to Gentle players at the table.",
         "Sit whenever you need to."
       ],
+      "show": [
+        "tossStand|Middle line, chair beside",
+        "cupStack|Rebuild, hand on table",
+        "assistGive|Pass cups to Gentle",
+        "rest|Sit when you need to"
+      ],
       "dose": "Turns for ten minutes.",
       "score": "Your nearer line keeps your share of the count equal to Active."
     },
@@ -59,6 +71,12 @@
         "Then sit at the table and build the bottom row of the tower.",
         "Team-mates pass you the cups.",
         "Count the cups aloud as you build."
+      ],
+      "show": [
+        "tossSeat|Near line, seated",
+        "cupStack|Build the bottom row",
+        "assistGive|Team-mates pass cups",
+        "count|Count the cups aloud"
       ],
       "dose": "Turns for ten minutes.",
       "score": "Your nearer line and seated building keep your share of the count equal to Active."

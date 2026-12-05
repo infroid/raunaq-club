@@ -35,6 +35,12 @@
         "Bend at the knees, not the back.",
         "Stay behind the line until the ball stops."
       ],
+      "show": [
+        "stance|Behind the line",
+        "boccia|Swing low, let it roll",
+        "boccia|Bend knees, not back",
+        "stance|Stay till it stops"
+      ],
       "dose": "Six ends, one or two balls each an end.",
       "harder": "Throw from the back line, two metres further.",
       "score": "Each ball counts the same, whatever the level. Lines are set so every level has the same chance."
@@ -48,6 +54,12 @@
         "Use either hand.",
         "Sit between turns."
       ],
+      "show": [
+        "chairSide|Chair at your side",
+        "boccia|Roll, don’t lean",
+        "swap|Either hand",
+        "rest|Sit between turns"
+      ],
       "dose": "Six ends, one or two balls each an end.",
       "harder": "Roll without touching the chair.",
       "score": "Your line is one metre closer than Active, so each ball counts the same."
@@ -60,6 +72,12 @@
         "Swing the ball beside the chair and let it go forward.",
         "Sit back tall after each ball.",
         "An assistant hands you each ball."
+      ],
+      "show": [
+        "sitTall|At the line, feet apart",
+        "tossSeat|Swing beside the chair",
+        "sitTall|Sit back tall",
+        "assistGive|Assistant hands balls"
       ],
       "dose": "Six ends, one or two balls each an end.",
       "score": "Your line is one and a half metres closer than Active, so each ball counts the same."

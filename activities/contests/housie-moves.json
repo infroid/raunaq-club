@@ -37,6 +37,12 @@
         "Leg moves: marching, heel raises or side steps.",
         "Clap moves: clap a rhythm while marching."
       ],
+      "show": [
+        "chairFront|Chair behind you",
+        "armCircles|Arm moves",
+        "marchStand|Leg moves",
+        "clapStand|Clap and march"
+      ],
       "dose": "Ten counts a number, about 30 numbers.",
       "score": "A number counts for the team when every player has done its move at their own level."
     },
@@ -49,6 +55,12 @@
         "Leg moves: march, heel raises or a small side step.",
         "Sit for any number you like and do it seated."
       ],
+      "show": [
+        "chairSide|Hand on the chair",
+        "armCircles|Free arm, then swap",
+        "heelRaise|March, heels, side step",
+        "sitTall|Sit for any number"
+      ],
       "dose": "Ten counts a number, about 30 numbers.",
       "score": "Same as Active: your seated or standing version counts the same."
     },
@@ -60,6 +72,12 @@
         "Arm moves: reach, punch or circle.",
         "Leg moves: seated march, heel and toe taps, or knee lifts.",
         "Clap moves: clap and tap your knees."
+      ],
+      "show": [
+        "sitTall",
+        "punch|Reach, punch or circle",
+        "seatedMarch|March, taps, knee lifts",
+        "clapKnees|Clap, tap your knees"
       ],
       "dose": "Ten counts a number, about 30 numbers.",
       "score": "Same as Active: your seated version counts the same."

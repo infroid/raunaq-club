@@ -34,6 +34,12 @@
         "Push back until your arms are straight.",
         "Ten push-ups, then tag the next player."
       ],
+      "show": [
+        "wallPush|Arm’s length from wall",
+        "wallPush|Nose to the wall",
+        "wallPush|Push back straight",
+        "tag|10, then tag"
+      ],
       "dose": "Two sets of ten.",
       "score": "A clean set is ten push-ups with a straight body.",
       "harder": "Step your feet back another half step."
@@ -47,6 +53,12 @@
         "Bend your elbows slowly and push back.",
         "Eight push-ups, then sit and tag the next player."
       ],
+      "show": [
+        "wallPush|Forearm’s length away",
+        "wallPush|Hands at shoulder height",
+        "wallPush|Bend, push back slowly",
+        "tag|8, sit, tag next"
+      ],
       "dose": "Two sets of eight.",
       "score": "A clean set is eight push-ups without sagging at the hips.",
       "harder": "Step back to arm’s length."
@@ -59,6 +71,12 @@
         "Hold an end in each hand, arms straight.",
         "Pull your elbows back and squeeze your shoulder blades together.",
         "Return slowly. With no band, do the same movement with fists closed."
+      ],
+      "show": [
+        "bandRowSeat|Band round your feet",
+        "bandRowSeat|An end in each hand",
+        "bandRowSeat|Elbows back, squeeze",
+        "bandRowSeat|Slowly back"
       ],
       "dose": "Two sets of ten.",
       "score": "A clean set is ten rows with elbows back and shoulder blades squeezed.",

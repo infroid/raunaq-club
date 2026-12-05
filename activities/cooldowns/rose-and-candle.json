@@ -24,6 +24,11 @@
         "Breathe out through pursed lips for four counts, as if blowing a candle so it flickers but doesn’t go out.",
         "Then standing at the chair: ankle circles and a calf stretch."
       ],
+      "show": [
+        "roseCandle|In: smell the rose",
+        "roseCandle|Out: blow the candle",
+        "stretchCalf|Ankles, calf at chair"
+      ],
       "dose": "Ten breaths, then each stretch held for 20 seconds."
     },
     "steady": {
@@ -34,6 +39,11 @@
         "Standing holding the chair: a calf stretch for each leg.",
         "Seated: wrist and finger stretches."
       ],
+      "show": [
+        "roseCandle|10 breaths, seated",
+        "stretchCalf|Calf, each leg",
+        "wrists|Wrists and fingers"
+      ],
       "dose": "Ten breaths, each stretch held for 20 seconds."
     },
     "gentle": {
@@ -43,6 +53,11 @@
         "Ten rose-and-candle breaths.",
         "Seated: ankle circles and point-and-flex.",
         "Seated: wrist circles and finger spreads."
+      ],
+      "show": [
+        "roseCandle|10 breaths",
+        "ankles|Ankle circles, point",
+        "wrists|Wrists, finger spreads"
       ],
       "dose": "Ten breaths, then stretches."
     }

@@ -36,6 +36,12 @@
         "Stall three: statue challenge, one-leg stand against your own best time.",
         "Visit every stall, then collect your level card for January."
       ],
+      "show": [
+        "balloonStand|Stall 1: balloon pairs",
+        "tossStand|Stall 2: target toss",
+        "statue|Stall 3: statue",
+        "card|Collect your level card"
+      ],
       "dose": "Six minutes at each stall."
     },
     "steady": {
@@ -47,6 +53,12 @@
         "Stall three: heel-to-toe stand at the chair, against your own best time.",
         "Visit every stall, then collect your level card."
       ],
+      "show": [
+        "balloonStand|Stall 1: at a chair",
+        "tossStand|Stall 2: closer line",
+        "tandemHold|Stall 3: heel to toe",
+        "card|Collect your level card"
+      ],
       "dose": "Six minutes at each stall."
     },
     "gentle": {
@@ -57,6 +69,12 @@
         "Stall two: seated target toss.",
         "Stall three: feet-together stand at the chair, against your own best time.",
         "Visit every stall, then collect your level card."
+      ],
+      "show": [
+        "balloonSeat|Stall 1: seated pairs",
+        "tossSeat|Stall 2: seated toss",
+        "twoHandHold|Stall 3: feet together",
+        "card|Collect your level card"
       ],
       "dose": "Six minutes at each stall."
     }

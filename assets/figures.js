@@ -30,14 +30,15 @@ const FIG = (() => {
   const armsUpF = (x, y) => ({ a1: [[x - 16, y + 8], [x - 8, y - 10]], a2: [[x + 16, y + 8], [x + 8, y - 10]] });
 
   /* A pose becomes a fixed list of shapes, so two poses of the same view can be animated. */
-  function shapes(p) {
+  function shapes(p, col) {
+    if (typeof col !== "string") col = INK; // also called from map(), which passes an index
     const side = p.view !== "front";
     const far = side ? 0.4 : 1;
     const sh = [p.neck[0], p.neck[1] + 3];
     const ho = p.head || (side ? [3, -11] : [0, -11]);
     const out = [];
-    const poly = (from, seg, op) => out.push({ t: "polyline", a: { points: `${R(from[0])},${R(from[1])} ${R(seg[0][0])},${R(seg[0][1])} ${R(seg[1][0])},${R(seg[1][1])}` }, s: `fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="${op}"` });
-    const ln = (a, b, op = 1) => out.push({ t: "line", a: { x1: R(a[0]), y1: R(a[1]), x2: R(b[0]), y2: R(b[1]) }, s: `stroke="${INK}" stroke-width="5" stroke-linecap="round" opacity="${op}"` });
+    const poly = (from, seg, op) => out.push({ t: "polyline", a: { points: `${R(from[0])},${R(from[1])} ${R(seg[0][0])},${R(seg[0][1])} ${R(seg[1][0])},${R(seg[1][1])}` }, s: `fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="${op}"` });
+    const ln = (a, b, op = 1) => out.push({ t: "line", a: { x1: R(a[0]), y1: R(a[1]), x2: R(b[0]), y2: R(b[1]) }, s: `stroke="${col}" stroke-width="5" stroke-linecap="round" opacity="${op}"` });
     poly(p.hip, p.l2, far);
     poly(sh, p.a2, far);
     if (side) ln(p.l2[1], p.foot2 || [p.l2[1][0] + 8, p.l2[1][1] + 1], far);
@@ -47,7 +48,7 @@ const FIG = (() => {
     poly(sh, p.a1, 1);
     if (side) ln(p.l1[1], p.foot1 || [p.l1[1][0] + 8, p.l1[1][1] + 1]);
     else ln(p.l1[1], [p.l1[1][0] - 5, p.l1[1][1] + 1]);
-    out.push({ t: "circle", a: { cx: R(p.neck[0] + ho[0]), cy: R(p.neck[1] + ho[1]) }, s: `r="8.5" fill="${INK}"` });
+    out.push({ t: "circle", a: { cx: R(p.neck[0] + ho[0]), cy: R(p.neck[1] + ho[1]) }, s: `r="8.5" fill="${col}"` });
     return out;
   }
 
@@ -116,6 +117,21 @@ const FIG = (() => {
   };
   const hand = (poses, arm = "a1") => poses.map((p) => p[arm][1]);
   const flip = (svg) => `<g transform="translate(200,0) scale(-1,1)">${svg}</g>`;
+  // Another person in the picture: any poses, colour, place and size.
+  const figAt = (poses, dur, o = {}) => {
+    const g = draw(poses.map((q) => shapes(q, o.col || INK)), dur);
+    return `<g transform="translate(${o.x || 0} ${o.y || 0}) scale(${o.s || 1})">${o.flip ? flip(g) : g}</g>`;
+  };
+  // A smaller person standing on the same floor, centred on X (poses drawn at x = 100).
+  const mini = (poses, X, dur, o = {}) => { const s = o.s || 0.55; return figAt(poses, dur, { ...o, s, x: X - 100 * s, y: 118 * (1 - s) }); };
+  // Words that take turns: each shows for its share of the loop.
+  const seq = (x, y, items, dur, c = HOT, size = 14) => items.map((t, i) => {
+    const n = items.length, a = R(i / n), b = R((i + 1) / n);
+    const vals = i === 0 ? "1;0;0" : "0;1;0;0", kt = i === 0 ? `0;${b};1` : `0;${a};${b};1`;
+    return `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" fill="${c}" font-family="sans-serif" opacity="${i === 0 ? 1 : 0}">${t}<animate attributeName="opacity" values="${vals}" keyTimes="${kt}" calcMode="discrete" dur="${dur}s" repeatCount="indefinite"/></text>`;
+  }).join("");
+  const bubble = (x, y, t, c = SKY) => `<g><rect x="${x}" y="${y}" width="${t.length * 7.4 + 14}" height="22" rx="9" fill="#fff" stroke="${c}" stroke-width="2"/><text x="${x + 7}" y="${y + 16}" font-size="13" font-weight="700" fill="${c}" font-family="sans-serif">${t}</text></g>`;
+  const tag = (x, y, t, c = SKY) => `<text x="${x}" y="${y}" font-size="10" font-weight="700" fill="${c}" font-family="sans-serif" text-anchor="middle">${t}</text>`;
   const breath = (x, y, dur = 5) => `<circle cx="${x}" cy="${y}" r="6" fill="none" stroke="${SKY}" stroke-width="3">${animTag("r", [6, 16, 6], dur)}${animTag("opacity", [0.3, 1, 0.3], dur)}</circle>`;
 
   /* ---------- The pictures ---------- */
@@ -371,22 +387,193 @@ const FIG = (() => {
     getUpGo: P("Get up and go: stand, walk round the cone, sit down", [
       sitHands, standHands, shift(standHands, 50), shift(standHands, 50), standHands,
     ], chair(70) + cone(170), "", 5),
+
+    /* ---------- Step scenes: one for every kind of step ---------- */
+    // Getting into position
+    sitTall: P("Sit tall at the front of the chair, feet flat", [sitS(84, { hip: [90, 88], neck: [88, 58] }), sitS(84, { hip: [90, 88], neck: [90, 54] })], chair(70), arrow([128, 60], [128, 34], SKY), 2.4),
+    sitBack: P("Sit back in the chair, feet flat, hands on the thighs", [sitHands, sitS(82, { neck: [80, 57], a1: [[88, 74], [98, 86]], a2: [[86, 75], [96, 87]] })], chair(70), "", 4),
+    chairSide: P("Stand beside the chair, fingertips on its back", [standS(98, { a1: [[102, 62], [104, 78]] }), standS(98, { a1: [[108, 58], [123, 61]] }), standS(98, { a1: [[108, 58], [123, 61]] })], chair(124), "", 3),
+    chairBehind: P("Stand behind the chair, both hands on its back", [
+      standF(100, { a1: [[88, 62], [86, 76]], a2: [[112, 62], [114, 76]] }), standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]] }), standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]] }),
+    ], rail(80, 120, 68), "", 3),
+    chairFront: P("Stand in front of the chair, feet wide", [
+      standF(100, { l1: [[97, 98], [96, 118]], l2: [[103, 98], [104, 118]] }), standF(100, { l1: [[93, 98], [86, 118]], l2: [[107, 98], [114, 118]] }), standF(100, { l1: [[93, 98], [86, 118]], l2: [[107, 98], [114, 118]] }),
+    ], chairF(100), arrow([70, 112], [56, 112], SKY) + arrow([130, 112], [144, 112], SKY), 3),
+    feetWide: P("Feet hip-width apart, knees soft", [
+      standF(100, { l1: [[97, 98], [96, 118]], l2: [[103, 98], [104, 118]] }), standF(100, { hip: [100, 78], neck: [100, 46], l1: [[93, 99], [90, 118]], l2: [[107, 99], [110, 118]] }),
+    ], "", arrow([80, 112], [70, 112], SKY) + arrow([120, 112], [130, 112], SKY), 2.6),
+    feetTogether: P("Feet together, stand tall", [
+      standF(100), standF(100, { l1: [[98, 98], [98, 118]], l2: [[102, 98], [102, 118]] }),
+    ], "", arrow([74, 112], [88, 112], SKY) + arrow([126, 112], [112, 112], SKY), 2.6),
+    stance: P("One foot a small step ahead of the other", [
+      standS(96, { l1: [[100, 98], [104, 118]], l2: [[94, 98], [88, 118]] }), standS(96, { l1: [[103, 98], [112, 118]], l2: [[92, 98], [82, 118]] }),
+    ], tape(124, 160), "", 2.6),
+    eyesAhead: P("Stand tall, eyes on a spot on the wall", [standS(90), standS(90, { neck: [90, 42], hip: [90, 75] })], wall(176) + `<circle cx="176" cy="34" r="6" fill="${HOT}"/>`,
+      `<line x1="98" y1="33" x2="168" y2="34" stroke="${HOT}" stroke-width="2" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="18;0" dur="1s" repeatCount="indefinite"/></line>`, 3),
+    lookBack: P("Look over your shoulder before stepping back", [
+      standS(110, { head: [3, -11] }), standS(110, { head: [-4, -11] }), standS(102, { head: [-4, -11], l2: [[98, 98], [88, 118]] }), standS(110, { head: [3, -11] }),
+    ], plate(70, SUN), "", 4),
+
+    // People who help
+    assist: P("An assistant stands beside you, a hand close", [
+      standF(80, { a1: [[70, 62], [68, 68]], a2: [[90, 62], [92, 68]] }), standF(80, { a1: [[70, 62], [68, 68]], a2: [[90, 62], [92, 68]] }),
+    ], rail(60, 100, 68), figAt([standF(140, { a1: [[128, 56], [112, 62]] }), standF(140, { a1: [[128, 58], [108, 66]] })], 2.4, { col: SKY }) + tag(140, 22, "Assistant"), 2.4),
+    assistSeat: P("Seated, an assistant standing beside you", [sitHands, sitHands], chair(70),
+      figAt([standS(56, { a1: [[64, 60], [76, 66]] }), standS(56, { a1: [[64, 60], [80, 62]] })], 2.4, { col: SKY, flip: true }) + tag(144, 22, "Assistant"), 2.4),
+    assistWalk: P("Walking with a stick, an assistant beside you", walk(96, { a1: [[102, 60], [108, 76]] }), "",
+      figAt(walk(96, { a2: [[92, 58], [86, 64]] }), 1.6, { col: SKY, x: -40 }) + tag(58, 22, "Assistant") + `<line x1="108" y1="76" x2="116" y2="120" stroke="${PROP}" stroke-width="3"/>` + arrow([140, 100], [170, 100], SKY), 1.6),
+    assistGive: P("An assistant hands you the ball", [sitS(60, { a1: [[66, 70], [80, 72]] }), sitS(60, { a1: [[66, 70], [80, 72]] })], chair(50),
+      figAt([standS(56, { a1: [[64, 60], [72, 72]] }), standS(56, { a1: [[66, 60], [98, 70]] })], 2.4, { col: SKY, flip: true }) + mover([[128, 66], [92, 66]], 2.4, "ball", HOT, 6) + tag(144, 22, "Assistant"), 2.4),
+
+    // Counting, timing, resting
+    count: P("Count every one out loud", [sitF(70, { a2: [[82, 60], [86, 46]] }), sitF(70, { a2: [[82, 62], [88, 52]] })], chairF(70), seq(120, 60, ["1", "2", "3", "4", "5"], 5, HOT, 28), 5),
+    partnerCount: P("A partner counts each full stand", [sitPose(52), { ...leanPose, ...shift(leanPose, -30) }, shift(standUp, -30), shift(leanPose, -30)].map((q, i) => (i === 0 ? q : q)), chair(40),
+      figAt([standF(160, { a1: [[148, 52], [146, 36]] }), standF(160, { a1: [[148, 52], [146, 36]] })], 4, { col: SKY }) + tag(160, 22, "Partner") + seq(120, 30, ["1", "2", "3", "4"], 4, HOT, 18), 4),
+    umpire: P("A rival umpire holds the stopwatch", [
+      standF(70, { a1: [[56, 52], [44, 40]], a2: [[84, 52], [96, 40]], l2: [[80, 92], [76, 104]] }), standF(70, { a1: [[56, 52], [44, 40]], a2: [[84, 52], [96, 40]], l2: [[80, 92], [76, 104]] }),
+    ], "", figAt([standF(150, { a1: [[138, 58], [128, 58]] }), standF(150, { a1: [[138, 58], [128, 58]] })], 3, { col: SKY }) + `<circle cx="124" cy="58" r="7" fill="#fff" stroke="${SKY}" stroke-width="2.5"/><line x1="124" y1="58" x2="124" y2="53" stroke="${HOT}" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0 124 58" to="360 124 58" dur="3s" repeatCount="indefinite"/></line>` + tag(150, 22, "Umpire"), 3),
+    rest: P("Sit and rest", [sitF(100, { a1: [[88, 72], [92, 86]], a2: [[112, 72], [108, 86]] }), sitF(100, { neck: [100, 56], a1: [[88, 73], [92, 87]], a2: [[112, 73], [108, 87]] })], chairF(100), breath(150, 50, 4) + word(140, 28, "Rest", SKY, 16), 4),
+    hold: P("Hold still and count", [standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]] }), standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], neck: [100, 43] })], rail(80, 120, 68), seq(140, 40, ["1", "2", "3", "4", "5"], 5, HOT, 22), 5),
+    swap: P("Change legs or sides, and do it again", [
+      standF(100, { a1: [[88, 62], [86, 70]], l2: [[110, 92], [106, 104]] }), standF(100, { a1: [[88, 62], [86, 70]] }), standF(100, { a1: [[88, 62], [86, 70]], l1: [[90, 92], [94, 104]] }), standF(100, { a1: [[88, 62], [86, 70]] }),
+    ], "", `<path d="M64 22q36-18 72 0" fill="none" stroke="${SKY}" stroke-width="3"/>` + arrow([128, 17], [136, 22], SKY) + `<path d="M136 34q-36 18-72 0" fill="none" stroke="${SKY}" stroke-width="3" opacity=".5"/>`, 4),
+    card: P("Your card notes the result", [standS(80, { a1: [[90, 60], [104, 64]] }), standS(80, { a1: [[90, 60], [104, 66]] })], "",
+      `<rect x="104" y="40" width="58" height="44" rx="5" fill="#fff" stroke="${SKY}" stroke-width="2.5"/>` + line([112, 54], [154, 54], PROP, 2) + line([112, 66], [154, 66], PROP, 2) + seq(140, 62, ["", "✓", "✓ ✓"], 3, LEAF, 13), 3),
+    board: P("Points go up on the board", [standS(70, { a1: [[82, 50], [96, 44]] }), standS(70, { a1: [[82, 52], [98, 54]] })], `<rect x="96" y="16" width="86" height="64" rx="4" fill="#fff" stroke="${PROP}" stroke-width="3"/>` + line([140, 80], [140, 120], PROP, 3),
+      word(104, 36, "Genda", SUN, 11) + word(104, 56, "Mor", SKY, 11) + seq(150, 36, ["I", "II", "III", "IIII"], 3, INK, 13) + seq(150, 56, ["I", "I", "II", "III"], 3, INK, 13) + word(104, 74, "Gulab", HOT, 11), 3),
+
+    // Leader and group
+    leader: P("The leader shows the move; everyone watches", [standF(150, { a1: [[136, 50], [126, 36]] }), standF(150, { a1: [[138, 58], [128, 70]] })], "",
+      mini([sitF(100), sitF(100)], 40, 2.4, { s: 0.5 }) + mini([sitF(100), sitF(100)], 80, 2.4, { s: 0.5 }) + tag(150, 22, "Leader") + bubble(20, 8, "Watch me!"), 2.4),
+    leaderCall: P("The leader calls; everyone answers", [standF(150, { a1: [[138, 50], [130, 34]] }), standF(150, { a1: [[138, 52], [132, 40]] })], "",
+      mini([standF(100, armsUpF(100, 30)), standF(100)], 30, 1.6) + mini([standF(100), standF(100, armsUpF(100, 30))], 72, 1.6) + seq(90, 24, ["Ready?", "Yes!"], 1.6, HOT, 14) + tag(150, 22, "Leader"), 1.6),
+    copy: P("Everyone copies the move ten times", [standF(100, armsUpF(100, 30)), standF(100)], "",
+      mini([standF(100, armsUpF(100, 30)), standF(100)], 40, 2.4) + mini([standF(100, armsUpF(100, 30)), standF(100)], 160, 2.4) + seq(150, 28, ["× 1", "× 2", "… × 10"], 7.2, HOT, 14), 2.4),
+    guess: P("Your team guesses together", [standF(60, armsUpF(60, 30)), standF(60, { a1: [[48, 56], [56, 64]], a2: [[72, 56], [64, 64]] })], "",
+      mini([sitF(100), sitF(100)], 120, 2.4) + mini([sitF(100), sitF(100)], 165, 2.4) + seq(118, 34, ["?", "??", "Dough!"], 4.8, HOT, 18), 2.4),
+    slip: P("Pick a slip from the bowl", [standS(80, { a1: [[90, 74], [106, 92]] }), standS(80, { a1: [[90, 60], [100, 48]] })], `<path d="M100 98h40q-3 18-20 18t-20-18z" fill="${SUN}"/>`,
+      mover([[108, 92], [101, 44]], 2.4, "box", "#fff", 5), 2.4),
+    circle: P("In a circle, one person at a time", [], "",
+      mini([sitF(100), sitF(100)], 28, 4, { s: 0.5 }) + mini([sitF(100), sitF(100)], 72, 4, { s: 0.5 }) + mini([sitF(100), sitF(100)], 128, 4, { s: 0.5 }) + mini([sitF(100), sitF(100)], 172, 4, { s: 0.5 }) +
+      `<circle r="5" fill="${HOT}"><animateMotion path="M28 64L72 64L128 64L172 64" dur="4s" repeatCount="indefinite" calcMode="discrete" keyPoints="0;0.333;0.667;1" keyTimes="0;0.25;0.5;0.75"/></circle>`, 4),
+    pairs: P("Two partners face each other, an arm’s length apart", [standS(70, { a1: [[80, 56], [96, 56]] }), standS(70)], "",
+      figAt([standS(70, { a1: [[80, 56], [96, 56]] }), standS(70)], 2.4, { flip: true }) + `<line x1="78" y1="106" x2="122" y2="106" stroke="${SKY}" stroke-width="2" stroke-dasharray="4 3"/>`, 2.4),
+    pairsSeat: P("Two partners sit facing each other", [sitS(56), sitS(56, { a1: [[62, 70], [76, 76]] })], chair(46),
+      figAt([sitS(56), sitS(56, { a1: [[62, 70], [76, 76]] })], 2.4, { flip: true }) + flip(chair(46)), 2.4),
+    line: P("Teams line up, an arm’s length apart", [standS(140), standS(146)], "",
+      mini([standS(100), standS(100)], 50, 2.4, { s: 0.7 }) + mini([standS(100), standS(100)], 80, 2.4, { s: 0.7 }) + mini([standS(100), standS(100)], 110, 2.4, { s: 0.7 }), 2.4),
+    tag: P("Tag the next player", [standS(70, { a1: [[78, 50], [90, 38]] }), standS(80, { a1: [[90, 46], [100, 30]] })], "",
+      figAt([standS(70, { a1: [[78, 50], [90, 38]] }), standS(80, { a1: [[90, 46], [100, 30]] })], 2, { flip: true, col: SKY }) + pulse(88, 20, "Tag!", 2), 2),
+    station: P("Walk to the next station on the whistle", walk(90), chair(20) + wall(186),
+      arrow([116, 100], [160, 100], SKY) + pulse(124, 84, "Next!", 1.6), 1.6),
+    music: P("When the music stops, freeze!", [...marchS(96), standF(96, { a1: [[82, 52], [70, 40]], a2: [[110, 52], [122, 40]] }), standF(96, { a1: [[82, 52], [70, 40]], a2: [[110, 52], [122, 40]] })], "",
+      seq(140, 34, ["♪ ♪", "♪ ♪", "Freeze!", "Freeze!"], 4, HOT, 18), 4),
+    sing: P("Sing together while you move", marchS(96), "", note(140, 34) + note(40, 44, 0.6) + note(160, 60, 1.1) + bubble(118, 6, "La la la"), 1.4),
+    ribbon: P("Pick a ribbon: its colour is your team", [standS(80, { a1: [[90, 74], [104, 96]] }), standS(80, { a1: [[90, 54], [98, 36]] })], `<path d="M96 100h34l-4 20h-26z" fill="${PROP}"/>`,
+      `<g><rect x="96" y="32" width="5" height="22" fill="${SUN}"><animate attributeName="y" values="96;30;96" dur="2.4s" repeatCount="indefinite"/></rect></g>`, 2.4),
+    team: P("Find your team-mates", [standF(100), standF(100, armsUpF(100, 30))], "",
+      mini(walk(100), 40, 1.4) + mini(walk(100), 160, 1.4, { flip: true }) + `<rect x="97" y="50" width="6" height="10" fill="${SUN}"/>` + `<rect x="37" y="85" width="4" height="6" fill="${SUN}"/>` + `<rect x="157" y="85" width="4" height="6" fill="${SUN}"/>`, 2.4),
+    cheer: P("Shout your team cheer!", [standF(100, armsUpF(100, 30)), standF(100, { a1: [[86, 52], [84, 40]], a2: [[114, 52], [116, 40]] })], "",
+      mini([standF(100, armsUpF(100, 30)), standF(100)], 40, 1.2) + mini([standF(100), standF(100, armsUpF(100, 30))], 160, 1.2) + pulse(70, 22, "Genda! Genda!", 1.2), 1.2),
+    handsUp: P("Hands up to answer", [sitF(100), sitF(100, { a2: [[114, 48], [118, 26]] })], chairF(100), mini([sitF(100), sitF(100)], 40, 2.4) + mini([sitF(100), sitF(100)], 160, 2.4) + pulse(128, 20, "Me!", 2.4), 2.4),
+    huddle: P("Teams put their heads together", [standS(80, { neck: [86, 48] }), standS(80, { neck: [88, 50] })], "",
+      figAt([standS(80, { neck: [86, 48] }), standS(80, { neck: [88, 50] })], 2.4, { flip: true }) + seq(100, 20, ["…", "Got it!"], 2.4, HOT, 14), 2.4),
+    write: P("Write the answers down", [sitS(70, { a1: [[78, 74], [96, 84]] }), sitS(70, { a1: [[78, 74], [102, 84]] })], chair(60) + table(90, 150, 88),
+      `<rect x="96" y="82" width="30" height="4" fill="#fff" stroke="${SKY}" stroke-width="1.5"/>`, 1.2),
+    tray: P("Look at the tray, then it is covered", [standS(70, { neck: [74, 46] }), standS(70, { neck: [74, 46] })], table(96, 170),
+      seq(104, 80, ["🍎 🔑 ✏️ 📿", "▬▬▬▬▬"], 4, INK, 16), 4),
+    photo: P("Everyone together for a photo", [standF(100, armsUpF(100, 30)), standF(100)], "",
+      mini([standF(100), standF(100, armsUpF(100, 30))], 50, 3) + mini([standF(100), standF(100, armsUpF(100, 30))], 150, 3) + `<circle cx="100" cy="14" r="60" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;0;.8;0" keyTimes="0;.7;.75;1" dur="3s" repeatCount="indefinite"/></circle>` + word(66, 20, "3, 2, 1… Raunak!", HOT, 12), 3),
+    medal: P("Medals for the winning team", [standF(100, armsUpF(100, 30)), standF(100)], "",
+      `<circle cx="100" cy="64" r="7" fill="${SUN}"/><path d="M94 46l6 12 6-12" fill="none" stroke="${HOT}" stroke-width="3"/>` + pulse(30, 40, "👏", 1.2) + pulse(150, 40, "👏", 1.2), 2),
+    film: P("Name the film or the song", [sitF(100), sitF(100, { a2: [[114, 48], [118, 26]] })], chairF(100), note(30, 40) + note(160, 46, 0.6) + seq(124, 24, ["", "Sholay!"], 2.4, HOT, 14), 2.4),
+    ticket: P("Mark your number on the ticket", [sitS(70, { a1: [[78, 74], [96, 82]] }), sitS(70, { a1: [[78, 74], [100, 80]] })], chair(60) + table(90, 160, 88),
+      `<rect x="96" y="62" width="60" height="20" fill="#fff" stroke="${SUN}" stroke-width="2"/>` + seq(104, 77, ["22", "22 ✓"], 2.4, HOT, 12) + bubble(100, 18, "Number 22!", SKY), 2.4),
+
+    // Walking and turning
+    turn: P("Turn slowly in small steps", [standS(100), standF(100), standS(100, { head: [-3, -11], a1: [[97, 60], [95, 76]], a2: [[102, 60], [101, 76]], l1: [[99, 98], [100, 118]], l2: [[101, 98], [105, 118]], foot1: [92, 119], foot2: [97, 119] }), standF(100)], "",
+      `<path d="M70 124a30 6 0 1 0 60 0" fill="none" stroke="${SKY}" stroke-width="2.5" stroke-dasharray="4 3"/>`, 4),
+    walkBack: P("Walk back beside the line", walk(100, {}).map((q) => ({ ...q })), tape(20, 180), arrow([60, 96], [24, 96], SKY), 1.4),
+    pickBags: P("Pick up the bags, back straight, knees bent", [
+      standS(96, { a1: [[99, 60], [100, 78]] }), { view: "side", hip: [90, 88], neck: [100, 56], head: [4, -11], a1: [[104, 76], [106, 96]], a2: [[102, 78], [104, 98]], l1: [[106, 100], [100, 118]], l2: [[104, 101], [96, 118]] }, standS(96, { a1: [[99, 60], [100, 78]] }),
+    ], `<rect x="98" y="100" width="22" height="20" fill="none" stroke="${PROP}" stroke-width="3"/>`, "", 3),
+    putDown: P("Put the bottles down on a chair, not the floor", [standS(80, { a1: [[86, 60], [92, 76]] }), { view: "side", hip: [80, 80], neck: [92, 52], head: [4, -11], a1: [[100, 70], [110, 88]], a2: [[98, 72], [108, 90]], l1: [[90, 98], [86, 118]], l2: [[88, 99], [82, 118]] }],
+      chair(142, -1), mover([[92, 76], [124, 86]], 2.4, "bottle"), 2.4),
+    shake: P("Shake out your hands", [standF(100, { a1: [[88, 62], [82, 76]], a2: [[112, 62], [118, 76]] }), standF(100, { a1: [[88, 62], [86, 78]], a2: [[112, 62], [114, 78]] })], "", "", 0.4),
+    walkStick: P("Get up and go with your stick", walk(96, { a1: [[102, 60], [108, 76]] }), cone(170), `<line x1="108" y1="76" x2="116" y2="120" stroke="${PROP}" stroke-width="3"/>` + arrow([130, 100], [156, 100], SKY), 1.6),
+
+    // Legs, balance and feet (extra)
+    sideLeg: P("Lift one leg out to the side, holding the chair", [
+      standF(100, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]] }), standF(98, { a1: [[90, 62], [88, 68]], a2: [[110, 62], [112, 68]], l2: [[112, 96], [124, 114]] }),
+    ], rail(80, 120, 68), "", 2.4),
+    toeLift: P("Rock back onto the heels and lift the toes", [
+      standS(98, { a1: [[108, 54], [123, 60]], a2: [[106, 56], [123, 63]] }), standS(97, { a1: [[107, 54], [123, 60]], a2: [[105, 56], [123, 63]], foot1: [104, 112], foot2: [100, 112] }),
+    ], chair(124), arrow([84, 118], [84, 102], SKY), 2.4),
+    toeTapSeat: P("Seated toe taps to the beat", [sitS(82), sitS(82, { foot1: [113, 112], foot2: [109, 113] })], chair(72), note(150, 40), 0.8),
+    rock: P("Feet apart, rock slowly from side to side", [
+      standF(92, { a1: [[84, 62], [88, 68]], a2: [[104, 62], [108, 68]], neck: [94, 44], l1: [[88, 98], [86, 118]], l2: [[100, 98], [114, 118]] }),
+      standF(108, { a1: [[92, 62], [92, 68]], a2: [[116, 62], [112, 68]], neck: [106, 44], l1: [[100, 98], [86, 118]], l2: [[112, 98], [114, 118]] }),
+    ], rail(80, 120, 68), "", 3),
+    kneeBend: P("Small knee bends to the beat", [standF(100), standF(100, { hip: [100, 84], neck: [100, 52], l1: [[92, 100], [94, 118]], l2: [[108, 100], [106, 118]] })], "", note(140, 34), 1),
+    halt: P("On ‘Halt!’, feet together and stand tall", [...marchS(96), standS(96), standS(96)], "", seq(130, 30, ["Left!", "Right!", "Halt!", "Halt!"], 3, HOT, 15), 3),
+    salute: P("Salute the flag", [standS(90, { a1: [[100, 50], [96, 34]] }), standS(90, { a1: [[100, 50], [96, 34]] })], "",
+      line([158, 30], [158, 120]) + `<path d="M158 32h26v6h-26z" fill="#ff9933"/><path d="M158 38h26v6h-26z" fill="#fff" stroke="#ddd" stroke-width=".5"/><path d="M158 44h26v6h-26z" fill="#138808"/>`, 2.4),
+    grid: P("Look at the pattern card, then step it", [standS(60, { a1: [[70, 56], [84, 52]] }), standS(60, { a1: [[70, 56], [84, 52]], neck: [62, 46] })], `<g stroke="${HOT}" stroke-width="2.5" fill="none">${[100, 126, 152].map((x) => `<rect x="${x}" y="119" width="26" height="7"/>`).join("")}</g>`,
+      `<rect x="80" y="30" width="34" height="26" rx="3" fill="#fff" stroke="${SKY}" stroke-width="2"/>` + arrow([86, 48], [100, 48], HOT) + arrow([104, 50], [104, 38], HOT), 2.4),
+    letters: P("Write letters in the air with your foot", [sitS(78, { l1: [[102, 88], [126, 84]], foot1: [130, 77] }), sitS(78, { l1: [[102, 88], [128, 92]], foot1: [134, 87] }), sitS(78, { l1: [[102, 88], [122, 90]], foot1: [127, 82] })], chair(68),
+      seq(150, 50, ["A", "B", "C", "D"], 4, HOT, 22), 1.3),
+    bucketStand: P("Standing, drum on the bucket on the chair", [standF(100, { a1: [[88, 60], [92, 74]], a2: [[112, 64], [106, 84]] }), standF(100, { a2: [[112, 60], [108, 74]], a1: [[88, 64], [94, 84]] })], chairF(100) + `<path d="M88 74h24l3 20h-30z" fill="${SKY}"/>`, note(146, 40), 1),
+
+    // Arms (extra)
+    punch: P("Seated punches, slow and long", [sitS(78, { a1: [[90, 66], [86, 74]] }), sitS(78, { a1: [[94, 62], [116, 60]] })], chair(68), "", 1.6),
+    raiseFwd: P("Raise both arms forward to shoulder height", [sitS(78, { a1: [[82, 72], [92, 84]], a2: [[80, 73], [90, 85]] }), sitS(78, { a1: [[92, 62], [110, 60]], a2: [[90, 63], [108, 61]] })], chair(68), "", 2.4),
+    palms: P("Press the palms together at the chest", [sitF(100, { a1: [[86, 70], [98, 64]], a2: [[114, 70], [102, 64]] }), sitF(100, { a1: [[84, 68], [99, 64]], a2: [[116, 68], [101, 64]] })], chairF(100),
+      arrow([70, 64], [86, 64], HOT) + arrow([130, 64], [114, 64], HOT), 2),
+    kneePress: P("Band round the knees, press them apart", [sitF(100, { l1: [[94, 91], [96, 118]], l2: [[106, 91], [104, 118]] }), sitF(100, { l1: [[88, 91], [90, 118]], l2: [[112, 91], [110, 118]] })], chairF(100),
+      `<rect x="88" y="90" width="24" height="5" rx="2" fill="${HOT}"><animate attributeName="x" values="94;86;94" dur="2.4s" repeatCount="indefinite"/><animate attributeName="width" values="12;28;12" dur="2.4s" repeatCount="indefinite"/></rect>`, 2.4),
+    bandCurl: P("Stand on the band and curl both hands up", [standS(96, { a1: [[99, 60], [101, 77]] }), standS(96, { a1: [[99, 62], [110, 48]] })], "",
+      held([[101, 77], [110, 48]], [[100, 118], [100, 118]], 2.4, HOT, 3), 2.4),
+    bandPartner: P("A partner holds the band; you pull it to your ribs", [standS(60, { a1: [[72, 58], [86, 60]] }), standS(60, { a1: [[54, 60], [70, 66]] })], "",
+      figAt([standS(60, { a1: [[72, 60], [90, 62]] }), standS(60, { a1: [[72, 60], [90, 62]] })], 2.4, { flip: true, col: SKY }) + held([[86, 60], [70, 66]], [[110, 62], [110, 62]], 2.4), 2.4),
+    clapKnees: P("Clap, then tap your knees", [sitF(100, { a1: [[90, 60], [98, 50]], a2: [[110, 60], [102, 50]] }), sitF(100, { a1: [[88, 72], [92, 88]], a2: [[112, 72], [108, 88]] })], chairF(100), pulse(130, 30, "Clap!", 1), 1),
+    shimmy: P("Shoulder shimmy to the music", [sitF(98, { neck: [96, 54] }), sitF(102, { neck: [104, 54] })], chairF(100), note(150, 36), 0.6),
+
+    // Stretches and breathing (extra)
+    neck: P("Slow neck turns, left and right", [sitF(100, { head: [-5, -11] }), sitF(100, { head: [5, -11] })], chairF(100), arrow([80, 30], [70, 30], SKY) + arrow([120, 30], [130, 30], SKY), 3),
+    shoulders: P("Slow shoulder rolls", [sitF(100), sitF(100, { neck: [100, 50], a1: [[87, 64], [90, 82]], a2: [[113, 64], [110, 82]] })], chairF(100), `<circle cx="80" cy="56" r="8" fill="none" stroke="${SKY}" stroke-width="2" stroke-dasharray="4 3"/><circle cx="120" cy="56" r="8" fill="none" stroke="${SKY}" stroke-width="2" stroke-dasharray="4 3"/>`, 2),
+    wrists: P("Wrist circles and finger spreads", [sitF(100, { a1: [[88, 72], [94, 62]], a2: [[112, 72], [106, 62]] }), sitF(100, { a1: [[88, 72], [92, 60]], a2: [[112, 72], [108, 60]] })], chairF(100),
+      `<circle cx="93" cy="60" r="5" fill="none" stroke="${HOT}" stroke-width="2"/><circle cx="107" cy="60" r="5" fill="none" stroke="${HOT}" stroke-width="2"/>`, 1.2),
+    ankles: P("Point and flex the foot", [sitS(78, { l1: [[102, 88], [124, 96]], foot1: [132, 100] }), sitS(78, { l1: [[102, 88], [124, 96]], foot1: [128, 88] })], chair(68), "", 1.6),
+    twist: P("Gentle twist, holding the chair back", [sitF(100), sitF(100, { neck: [97, 54], head: [-4, -11], a1: [[86, 66], [78, 76]], a2: [[110, 66], [90, 74]] })], chairF(100), "", 4),
+    hamstring: P("Heel on the floor, lean forward a little", [sitS(76, { l1: [[100, 88], [126, 112]], foot1: [128, 104] }), sitS(76, { neck: [86, 58], head: [5, -10], a1: [[94, 72], [108, 90]], l1: [[100, 88], [126, 112]], foot1: [128, 104] })], chair(66), "", 4),
+    leanForward: P("Lean forward gently over your knees", [sitS(80), sitS(80, { neck: [96, 64], head: [5, -9], a1: [[100, 80], [104, 100]], a2: [[98, 81], [102, 101]] })], chair(70), "", 4),
+    chest: P("Hands clasped behind, open the chest", [standS(96, { a1: [[94, 62], [86, 78]], a2: [[92, 62], [86, 78]] }), standS(96, { neck: [98, 44], a1: [[92, 62], [80, 80]], a2: [[90, 62], [80, 80]] })], "", "", 4),
+    backBend: P("Hands on hips, lean back gently", [standS(96, { a1: [[106, 66], [100, 76]], a2: [[86, 66], [92, 76]] }), standS(96, { neck: [92, 45], head: [1, -11], a1: [[102, 66], [99, 76]], a2: [[84, 66], [92, 76]] })], "", "", 4),
+    hipStretch: P("Split stance at the chair, hip stretch", [standS(96, { a1: [[106, 58], [124, 62]], l1: [[104, 98], [110, 118]], l2: [[90, 98], [78, 118]] }), standS(98, { hip: [98, 80], a1: [[108, 58], [124, 62]], l1: [[108, 98], [110, 118]], l2: [[90, 100], [78, 118]] })], chair(126), "", 4),
+    belly: P("Hands on the belly, slow breaths", [sitF(100, { a1: [[88, 74], [98, 80]], a2: [[112, 74], [102, 80]] }), sitF(100, { neck: [100, 52], a1: [[86, 74], [97, 80]], a2: [[114, 74], [103, 80]] })], chairF(100), breath(150, 50, 4), 4),
+    laughWalk: P("Walk round and greet people with a laugh", walk(80), "", figAt([standF(160, { a1: [[148, 48], [140, 34]] }), standF(160, { a1: [[148, 48], [144, 32]] })], 1.4, { col: SKY }) + pulse(100, 22, "Ha ha!", 1.4), 1.4),
+    stepStretch: P("Heel on a low step, lean forward", [standS(80, { l1: [[94, 96], [110, 104]], foot1: [114, 98] }), standS(82, { neck: [90, 48], l1: [[96, 96], [110, 104]], foot1: [114, 98] })], step(100, 40), "", 4),
   };
 
-  function render(key, still) {
+  // A key can carry a caption: "swap|Change legs" shows the swap picture with "Change legs" above it.
+  function render(spec, still) {
+    const [key, say] = String(spec).split("|");
     const f = ART[key];
     if (!f) return "";
-    const body = still ? draw([shapes(f.poses[0])], f.dur) : draw(f.poses.map(shapes), f.dur);
+    const body = !f.poses.length ? "" : still ? draw([shapes(f.poses[0])], f.dur) : draw(f.poses.map(shapes), f.dur);
     let props = f.before + body + f.after;
-    if (still) props = props.replace(/<animate[^>]*\/>/g, "").replace(/<animateMotion[^>]*\/>/g, "");
-    return `<svg viewBox="0 0 200 132" role="img" aria-label="${f.label}" class="fig">` +
+    if (still) props = props.replace(/<animate[^>]*\/>/g, "").replace(/<animateMotion[^>]*\/>/g, "").replace(/<animateTransform[^>]*\/>/g, "");
+    const top = say ? 26 : 0;
+    const cap = say ? `<rect x="4" y="-24" width="192" height="22" rx="11" fill="${SUN}"/><text x="100" y="-8.5" font-size="13" font-weight="700" fill="${INK}" font-family="sans-serif" text-anchor="middle">${say.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</text>` : "";
+    return `<svg viewBox="0 ${-top} 200 ${132 + top}" role="img" aria-label="${f.label}${say ? ": " + say.replace(/"/g, "&quot;") : ""}" class="fig">` + cap +
       `<line x1="14" y1="121" x2="186" y2="121" stroke="${PROP}" stroke-width="2"/>` + props + `</svg>`;
   }
   // People who ask their phone for less motion get the still picture everywhere.
   const calm = () => typeof window !== "undefined" && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const api = (key) => render(key, calm());
   api.still = (key) => render(key, true);
-  api.label = (key) => (ART[key] ? ART[key].label : "");
+  api.label = (spec) => { const [key, say] = String(spec).split("|"); return ART[key] ? ART[key].label + (say ? ": " + say : "") : ""; };
+  api.has = (spec) => !!ART[String(spec).split("|")[0]];
   api.keys = () => Object.keys(ART);
   return api;
 })();

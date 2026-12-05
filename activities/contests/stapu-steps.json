@@ -38,6 +38,12 @@
         "Keep your eyes ahead, not on your feet.",
         "Walk back beside the grid to your team."
       ],
+      "show": [
+        "grid|Read the pattern card",
+        "stapu|Forward, side, diagonal",
+        "eyesAhead|Eyes ahead",
+        "walkBack|Back beside the grid"
+      ],
       "dose": "Six patterns, two lengths each.",
       "score": "A pattern with no mistakes scores three. One mistake scores two. Finishing scores one.",
       "harder": "Patterns with backward steps, or the leader calls the pattern aloud instead of showing it."
@@ -51,6 +57,12 @@
         "Only forward and sideways steps.",
         "Pause on any square for as long as you like."
       ],
+      "show": [
+        "stapu|First 5 rows only",
+        "stapu|Hand free for chairs",
+        "stapu|Forward and side only",
+        "hold|Pause any time"
+      ],
       "dose": "Six patterns, one length each.",
       "score": "Same as Active: three for no mistakes, two for one mistake, one for finishing.",
       "harder": "Step without touching the chairs."
@@ -63,6 +75,12 @@
         "Move one foot to each square in the pattern, then back to the start.",
         "Say the square aloud as you touch it: front, side, back.",
         "Change feet each pattern."
+      ],
+      "show": [
+        "grid|4 squares by your chair",
+        "clockSeat|Tap the pattern",
+        "count|Say: front, side, back",
+        "swap|Change feet"
       ],
       "dose": "Six patterns, each foot in turn.",
       "score": "Same as Active: three for no mistakes, two for one mistake, one for finishing."

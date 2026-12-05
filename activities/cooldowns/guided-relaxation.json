@@ -25,6 +25,11 @@
         "Follow the leader’s voice from toes to forehead, softening each part.",
         "Finish with three deep breaths and a stretch before standing."
       ],
+      "show": [
+        "sitBack|Feet flat, eyes closed",
+        "relax|Toes to forehead",
+        "breatheSeat|3 deep breaths"
+      ],
       "dose": "Five minutes."
     },
     "steady": {
@@ -35,6 +40,11 @@
         "Follow the leader from toes to forehead.",
         "Three deep breaths, then wiggle fingers and toes before standing slowly."
       ],
+      "show": [
+        "sitBack|Feet flat",
+        "relax|Toes to forehead",
+        "wrists|Breathe, wiggle fingers"
+      ],
       "dose": "Five minutes."
     },
     "gentle": {
@@ -44,6 +54,11 @@
         "Sit back with a cushion behind you if you like.",
         "Follow the leader from toes to forehead.",
         "Three deep breaths, then wait for an assistant before you stand."
+      ],
+      "show": [
+        "sitBack|Cushion if you like",
+        "relax|Toes to forehead",
+        "assistSeat|Wait for an assistant"
       ],
       "dose": "Five minutes."
     }

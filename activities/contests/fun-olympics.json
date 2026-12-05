@@ -36,6 +36,12 @@
         "Event three: pass-it-on relay, standing with overhead passes.",
         "Each team must field every member at least once."
       ],
+      "show": [
+        "balloonStand|Event 1: volleyball",
+        "tossStand|Event 2: target toss",
+        "relayStand|Event 3: relay",
+        "line|Everyone plays once"
+      ],
       "dose": "Ten minutes for each event."
     },
     "steady": {
@@ -47,6 +53,12 @@
         "Event three: pass-it-on relay, side passes only.",
         "Sit whenever you like; your points still count."
       ],
+      "show": [
+        "balloonStand|Event 1: at a chair",
+        "tossStand|Event 2: closer line",
+        "relayStand|Event 3: side passes",
+        "rest|Sit; points still count"
+      ],
       "dose": "Ten minutes for each event."
     },
     "gentle": {
@@ -57,6 +69,12 @@
         "Event two: target toss from a chair, a metre closer.",
         "Event three: pass-it-on relay, seated.",
         "Seated points count exactly the same as standing points."
+      ],
+      "show": [
+        "balloonSeat|Event 1: front row",
+        "tossSeat|Event 2: from a chair",
+        "relaySeat|Event 3: seated relay",
+        "board|Same points as standing"
       ],
       "dose": "Ten minutes for each event."
     }

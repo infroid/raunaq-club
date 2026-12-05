@@ -1,0 +1,29 @@
+{
+  "$comment": "The fixed parts of every morning that are not activities: the team draw at the start and the score-and-rest break. Each step has a moving picture in \"show\" (a key from assets/figures.js, optionally with a caption). {teams} becomes the day's number of teams.",
+  "start": {
+    "name": "Namaste and team draw",
+    "how": [
+      "Pick a ribbon from your level’s bag. Its colour is your team today: {teams} teams.",
+      "Find your team-mates and choose a captain and an umpire.",
+      "Shout your team cheer, loud!"
+    ],
+    "show": [
+      "ribbon|Pick a ribbon",
+      "team|Find your team",
+      "cheer|Shout your cheer!"
+    ]
+  },
+  "break": {
+    "name": "Gupshup and rest",
+    "how": [
+      "Scores go up on the board. Cheer the leaders!",
+      "Water and a sit-down.",
+      "Today’s question for your table:"
+    ],
+    "show": [
+      "board|Scores on the board",
+      "rest|Water and a sit-down",
+      "circle|Today’s table question"
+    ]
+  }
+}

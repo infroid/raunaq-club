@@ -26,6 +26,11 @@
         "Then figures of eight, then overhead rainbows.",
         "Change hands every eight counts."
       ],
+      "show": [
+        "scarfWave|Big circles",
+        "scarfWave|Figure of eight, rainbow",
+        "swap|Change hands every 8"
+      ],
       "dose": "Ten minutes, to music."
     },
     "steady": {
@@ -36,6 +41,11 @@
         "Wave the scarf in circles and figures of eight with the free hand.",
         "Change hands and sides of the chair."
       ],
+      "show": [
+        "chairSide|One hand on the chair",
+        "scarfWave|Circles, figure of eight",
+        "swap|Change hands and sides"
+      ],
       "dose": "Ten minutes."
     },
     "gentle": {
@@ -45,6 +55,11 @@
         "Seated: wave the scarf in circles and figures of eight.",
         "Change hands every eight counts.",
         "Finish with both hands overhead, if your shoulders allow."
+      ],
+      "show": [
+        "danceSeat|Seated circles",
+        "swap|Change hands every 8",
+        "taiChiSeat|Both hands overhead"
       ],
       "dose": "Ten minutes."
     }

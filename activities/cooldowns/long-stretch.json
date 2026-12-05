@@ -28,6 +28,11 @@
         "Seated: hamstrings, chest, upper back, neck, wrists.",
         "Breathe slowly; ease further on the out-breath."
       ],
+      "show": [
+        "hipStretch|Calf, hip, side bend",
+        "hamstring|Seated stretches",
+        "breatheSeat|Ease on the out-breath"
+      ],
       "dose": "Eight stretches, each held for 20 to 30 seconds."
     },
     "steady": {
@@ -38,6 +43,11 @@
         "Seated: hamstrings, chest, upper back, neck, wrists, ankles.",
         "Breathe slowly."
       ],
+      "show": [
+        "stretchCalf|Calf, side bend at chair",
+        "hamstring|Seated stretches",
+        "breatheSeat|Breathe slowly"
+      ],
       "dose": "Eight stretches, each held for 20 seconds."
     },
     "gentle": {
@@ -47,6 +57,11 @@
         "Seated: neck, shoulders, chest, upper back.",
         "Seated: a gentle twist holding the chair back.",
         "Seated: hamstrings with the heel on the floor, then ankles and wrists."
+      ],
+      "show": [
+        "stretchSide|Neck, shoulders, chest",
+        "twist|Twist, hold chair back",
+        "hamstring|Hamstrings, ankles"
       ],
       "dose": "Eight stretches, each held for 20 seconds."
     }

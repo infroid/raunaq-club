@@ -33,6 +33,12 @@
         "Return your weight to the back foot before the next throw.",
         "Swap your front foot after every three throws."
       ],
+      "show": [
+        "stance|One foot a step ahead",
+        "tossStand|Throw, weight forward",
+        "stance|Weight back",
+        "swap|Swap feet every 3"
+      ],
       "dose": "Three turns of six throws each."
     },
     "steady": {
@@ -44,6 +50,12 @@
         "Throw underarm without leaning past your front foot.",
         "Use each hand in turn."
       ],
+      "show": [
+        "chairSide|Closer line, chair by you",
+        "stance|Small step forward",
+        "tossStand|Throw, don’t lean",
+        "swap|Each hand in turn"
+      ],
       "dose": "Three turns of six throws each."
     },
     "gentle": {
@@ -54,6 +66,12 @@
         "Lean forward a little and throw underarm.",
         "Use each hand in turn.",
         "Sit back tall between throws."
+      ],
+      "show": [
+        "sitTall|Front of the chair",
+        "tossSeat|Lean a little, throw",
+        "swap|Each hand in turn",
+        "sitTall|Sit back tall"
       ],
       "dose": "Three turns of six throws each."
     }

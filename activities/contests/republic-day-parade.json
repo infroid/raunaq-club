@@ -36,6 +36,12 @@
         "On ‘halt’, stop in two steps. On ‘about turn’, turn on the spot in four small steps.",
         "March back, salute the flag and stand at ease."
       ],
+      "show": [
+        "line|Line up, arm’s length",
+        "parade|March 8 steps",
+        "turn|Halt; about turn",
+        "salute|March back, salute"
+      ],
       "dose": "Three rehearsals, then one judged march-past for each team."
     },
     "steady": {
@@ -47,6 +53,12 @@
         "On ‘halt’, stop in three steps. On ‘about turn’, turn in six small steps.",
         "March back and salute the flag."
       ],
+      "show": [
+        "parade|March beside the chairs",
+        "parade|March 4 steps",
+        "turn|Halt; turn in 6 steps",
+        "salute|March back, salute"
+      ],
       "dose": "Three rehearsals, then one judged march-past."
     },
     "gentle": {
@@ -57,6 +69,12 @@
         "March your feet on the leader’s count, arms swinging.",
         "On ‘halt’, bring both feet together. On ‘eyes right’, turn your head and chest slowly to the right.",
         "Salute the flag."
+      ],
+      "show": [
+        "sitTall|Sit in your team’s row",
+        "seatedMarch|March your feet",
+        "twist|Halt; eyes right",
+        "salute|Salute the flag"
       ],
       "dose": "Three rehearsals, then one judged march-past."
     }

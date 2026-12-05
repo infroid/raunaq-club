@@ -35,6 +35,12 @@
         "After ten curls, press both bottles overhead ten times, arms finishing beside your ears.",
         "Breathe out as you lift, in as you lower."
       ],
+      "show": [
+        "feetWide|1-litre bottle each hand",
+        "bottleStand|Curl up, lower slowly",
+        "pressStand|Then press overhead × 10",
+        "breatheSeat|Out as you lift"
+      ],
       "dose": "Two sets of ten curls and ten presses, one song each.",
       "harder": "Lower over four beats instead of two."
     },
@@ -47,6 +53,12 @@
         "Sit down for the presses: lift both bottles from your shoulders to overhead, or as high as your shoulders allow.",
         "Breathe out as you lift, in as you lower."
       ],
+      "show": [
+        "chairFront|500 ml bottle each hand",
+        "bottleStand|Curl × 10, slowly",
+        "pressSeat|Sit for the presses",
+        "breatheSeat|Out as you lift"
+      ],
       "dose": "Two sets of ten curls and eight presses.",
       "harder": "Do the presses standing, back near a wall."
     },
@@ -58,6 +70,12 @@
         "Curl one arm at a time to your shoulder and lower slowly.",
         "Then raise both arms forward to shoulder height, thumbs up, and lower.",
         "Rest your hands on your lap between sets."
+      ],
+      "show": [
+        "sitTall|500 ml bottles, or none",
+        "bottleSeat|One arm at a time",
+        "raiseFwd|Arms forward, thumbs up",
+        "rest|Hands on your lap"
       ],
       "dose": "Two sets of eight curls on each arm and eight raises.",
       "harder": "Curl both arms together."

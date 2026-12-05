@@ -36,6 +36,12 @@
         "Shift left as your hands float back, changing which hand is on top.",
         "Breathe out with every shift."
       ],
+      "show": [
+        "feetWide|Feet wide, knees soft",
+        "taiChiStand|Shift right, hands float",
+        "taiChiStand|Shift left, swap hands",
+        "breatheSeat|Breathe out each shift"
+      ],
       "dose": "Two rounds of five minutes.",
       "harder": "Add a slow side step with each shift."
     },
@@ -48,6 +54,12 @@
         "Shift back to the left.",
         "Sit down whenever you like and carry on seated."
       ],
+      "show": [
+        "chairFront|In front of your chair",
+        "taiChiStand|A little to the right",
+        "taiChiStand|Back to the left",
+        "taiChiSeat|Sit any time"
+      ],
       "dose": "Two rounds of five minutes, sitting for a minute between.",
       "harder": "Widen your stance."
     },
@@ -59,6 +71,12 @@
         "Let your hands float to the right as you turn your chest to the right.",
         "Float back to the left.",
         "Add a gentle foot tap on each side when you feel ready."
+      ],
+      "show": [
+        "sitTall|Feet flat and apart",
+        "taiChiSeat|Hands float right",
+        "taiChiSeat|Float back left",
+        "toeTapSeat|Add a foot tap"
       ],
       "dose": "Two rounds of five minutes."
     }

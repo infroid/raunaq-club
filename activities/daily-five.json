@@ -10,6 +10,7 @@
       "name": "Sit to stand",
       "why": "Getting up from a sofa, a low chair, a car seat or the toilet.",
       "art": "sitToStand",
+      "show": { "active": "sitToStand|Arms crossed", "steady": "sitToStandHands|Hands on thighs", "gentle": "sitToStandHands|Armrests, or half-rise" },
       "levels": {
         "active": "Arms crossed on your chest. Stand up fully, sit down slowly.",
         "steady": "Hands on your thighs. Stand up fully, sit down slowly.",
@@ -21,6 +22,7 @@
       "name": "Heel raises",
       "why": "Strong calves for stairs, kerbs and a steadier walk.",
       "art": "heelRaise",
+      "show": { "active": "heelRaise|Fingertips on the chair", "steady": "heelRaise|Both hands on the chair", "gentle": "seatedHeel|Seated: heels, then toes" },
       "levels": {
         "active": "Fingertips on the chair back. Rise onto your toes, hold for one count, lower slowly.",
         "steady": "Both hands on the chair back. Rise onto your toes, lower slowly.",
@@ -32,6 +34,7 @@
       "name": "Balance hold",
       "why": "Standing steady on a moving bus, in a queue or while dressing.",
       "art": "tandemHold",
+      "show": { "active": "tandemHold|Heel to toe, then 1 leg", "steady": "tandemHold|Half-step, fingertips", "gentle": "assist|Feet together, helper" },
       "levels": {
         "active": "Heel-to-toe stand, then try one leg. Hand hovering over the chair.",
         "steady": "Half-step stand (heel beside the other big toe), fingertips on the chair.",
@@ -43,6 +46,7 @@
       "name": "Wall press",
       "why": "Arm and chest strength for pushing up from bed and opening heavy doors.",
       "art": "wallPush",
+      "show": { "active": "wallPush|A long step from wall", "steady": "wallPush|A short step from wall", "gentle": "palms|Palms press: 5 counts" },
       "levels": {
         "active": "Feet a long step from the wall. Lower your chest towards the wall, push back.",
         "steady": "Feet a short step from the wall. Lower, push back.",
@@ -54,6 +58,7 @@
       "name": "Side steps",
       "why": "Stepping sideways round people and obstacles, where many stumbles happen.",
       "art": "sideStepChair",
+      "show": { "active": "sideStep|10 steps, toes forward", "steady": "sideStepChair|Hand on the chairs", "gentle": "clockSeat|Slide a foot out, back" },
       "levels": {
         "active": "Ten side steps along the row of chairs and back, hands free, toes pointing forward.",
         "steady": "Side steps along the row of chairs, one hand trailing on the chair backs.",

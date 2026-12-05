@@ -69,8 +69,7 @@
   /* ---------- The day, as a lively programme of six parts ---------- */
   const lv = () => AV.level;
   const LVN = () => AV.levels.find((l) => l.id === lv()).name;
-  const fig = (key) => (key ? `<figure class="pfig">${FIG(key)}</figure>` : "");
-  const steps = (list) => `<ol class="big-steps">${list.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`;
+  const steps = (list, show, gif) => AV.stepList(list, show, gif);
   const energy = (e) => `<ul class="energy">
       <li><span aria-hidden="true">🎵</span><span><strong>Music</strong> ${esc(e.music)}</span></li>
       <li><span aria-hidden="true">📣</span><span><strong>Leader calls</strong> ${esc(e.call)}</span></li>
@@ -91,7 +90,7 @@
     const v = a.levels[lv()];
     return `<p class="prog-name">${esc(a.name)}</p>
       <p class="prog-hook">${esc(a.hook)}</p>
-      <div class="prog-body">${fig(v.art)}<div>${lvTag(v)}${steps(v.steps)}<p class="dose">⏱ ${esc(v.dose)}</p></div></div>
+      ${lvTag(v)}${steps(v.steps, v.show, `${a.id}-${lv()}`)}<p class="dose">⏱ ${esc(v.dose)}</p>
       ${extra}${energy(a.energy)}
       <p class="small"><a href="activities.html#${a.id}">All three levels and safety notes</a></p>`;
   }
@@ -102,7 +101,8 @@
     return `<p class="prog-name">This week: ${esc(st.name)}</p>
       <p class="prog-hook">Five moves, five minutes, every morning. This is where the strength comes from.</p>
       <p class="dose-banner"><span class="lvl-tag lvl--${lv()}"><strong>${esc(LVN())}</strong></span> ${esc(st.dose[lv()])}</p>
-      <ol class="five">${D.moves.map((m, i) => `<li><span class="five-n">${i + 1}</span>${FIG(m.art)}<strong>${esc(m.name)}</strong><span>${esc(m.levels[lv()])}</span><em>${esc(m.why)}</em></li>`).join("")}</ol>`;
+      <ol class="five">${D.moves.map((m, i) => `<li><span class="five-n">${i + 1}</span>${FIG(m.show[lv()])}<strong>${esc(m.name)}</strong><span>${esc(m.levels[lv()])}</span><em>${esc(m.why)}</em></li>`).join("")}</ol>
+      <p class="gif-link"><a href="assets/gif/steps/daily-five-${lv()}.gif" download>▶ Save the Daily Five as one GIF for WhatsApp</a></p>`;
   }
 
   function contestBlock(g) {
@@ -110,11 +110,9 @@
     return `<div class="contest-card">
       <p class="prog-name">${esc(g.name)}</p>
       <p class="prog-hook">${esc(g.hook)}</p>
-      <div class="prog-body">${fig(v.art)}<div>
-        <p class="setup"><strong>Set-up:</strong> ${esc(g.setup)}</p>
-        <p class="win-line"><strong>🏆 How your team wins:</strong> ${esc(g.contest.play)}</p>
-      </div></div>
-      <div class="your-turn">${lvTag(v)}${steps(v.steps)}<p class="dose">⏱ ${esc(v.dose)}${v.score ? ` <strong>Points:</strong> ${esc(v.score)}` : ""}</p></div>
+      <p class="setup"><strong>Set-up:</strong> ${esc(g.setup)}</p>
+      <p class="win-line"><strong>🏆 How your team wins:</strong> ${esc(g.contest.play)}</p>
+      <div class="your-turn">${lvTag(v)}${steps(v.steps, v.show, `${g.id}-${lv()}`)}<p class="dose">⏱ ${esc(v.dose)}${v.score ? ` <strong>Points:</strong> ${esc(v.score)}` : ""}</p></div>
       ${energy(g.energy)}
       <details class="more"><summary>Umpires and safety</summary><p><strong>Who keeps it fair:</strong> ${esc(g.contest.fair)}</p><p><strong>Take care:</strong> ${esc(g.safety)} Calling a rest never costs a point.</p><p><strong>Kit:</strong> ${esc(g.kit.join("; "))}</p></details>
       <p class="small"><a href="activities.html#${g.id}">Full card with all three levels</a></p>
@@ -129,9 +127,11 @@
       <p class="prog-name">${esc(G.title)}</p>
       <ul class="points">${G.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
       <p class="action"><strong>Your one thing to do today:</strong> ${esc(G.action)}</p>
-      <div class="brain"><p class="prog-name">🧠 ${esc(day.brain)}</p>${steps(bg.how)}<p><strong>Win:</strong> ${esc(bg.win)}</p>
+      <div class="brain"><p class="prog-name">🧠 ${esc(day.brain)}</p>${steps(bg.how, bg.show, `brain-${key.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`)}<p><strong>Win:</strong> ${esc(bg.win)}</p>
       ${bg.examples.length ? `<details class="more"><summary>Examples for the leader</summary><ul>${bg.examples.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>` : ""}</div>`;
   }
+
+  const M = LIBRARY.morning;
 
   function renderDay() {
     const day = byDate[current];
@@ -157,13 +157,13 @@
       <ol class="prog">
         ${part(0, "🙏", "Namaste and team draw", 10, `
           <p class="prog-hook">${esc(day.open)}.</p>
-          ${steps([`Pick a ribbon from your level’s bag. Its colour is your team today: ${teams} teams.`, "Find your team-mates and choose a captain and an umpire.", "Shout your team cheer, loud!"])}
+          ${steps(M.start.how.map((t) => t.replace("{teams}", teams)), M.start.show, "morning-start")}
           <ul class="cheers">${cheers}</ul>`)}
         ${part(1, "🎵", "Warm-up game", 10, activityBlock(ACT[day.warm]))}
         ${checkDay ? "" : part(1, "💪", "Daily Five", 5, dailyFive(wk.stage), "prog--five").replace(clock(PLAN.slots[1]), clock(PLAN.slots[2] - LIBRARY.dailyFive.minutes))}
         ${part(2, "🏆", "Team contest", 20, contestBlock(g), "prog--contest")}
         ${part(3, "💬", "Gupshup and rest", 15, `
-          ${steps(["Scores go up on the board. Cheer the leaders!", "Water and a sit-down.", "Today’s question for your table:"])}
+          ${steps(M.break.how, M.break.show, "morning-break")}
           <p class="chat">“${esc(chat)}”</p>`)}
         ${part(4, "🌿", "Breathe and stretch", 15, activityBlock(ACT[day.cool]))}
         ${part(5, "💡", "Gyan and brain game", 15, gyanBlock(day), "prog--gyan")}

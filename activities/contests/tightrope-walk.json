@@ -35,6 +35,12 @@
         "Walk ten steps looking ahead, free hand hovering over the chairs.",
         "Turn slowly in small steps and walk back."
       ],
+      "show": [
+        "chairSide|Bean bag on your palm",
+        "tandemHold|Heel touching toe",
+        "tandemWalk|10 steps, look ahead",
+        "turn|Turn, walk back"
+      ],
       "dose": "Three lengths, with a rest between.",
       "score": "A clean length scores three, one touch of the chairs scores two, a dropped bag scores one.",
       "harder": "Pause for two counts on every third step."
@@ -48,6 +54,12 @@
         "Walk ten steps, sliding your hand along the chairs. Look ahead.",
         "Turn slowly in small steps and walk back."
       ],
+      "show": [
+        "chairSide|Hand on the chairs",
+        "tandemHold|Close to heel to toe",
+        "tandemWalk|10 steps, slide hand",
+        "turn|Turn, walk back"
+      ],
       "dose": "Three lengths, with a seated rest between.",
       "score": "A length without a grab scores three, one grab scores two, two or more score one.",
       "harder": "Carry the bean bag on your free hand."
@@ -60,6 +72,12 @@
         "Place one foot in front of the other, heel near toe, and hold.",
         "Change the front foot.",
         "Then stand feet apart and rock your weight slowly from side to side, ten times."
+      ],
+      "show": [
+        "assist|Both hands, helper by you",
+        "tandemHold|Heel near toe, hold",
+        "swap|Change the front foot",
+        "rock|Rock side to side × 10"
       ],
       "dose": "Three holds each side, and two sets of rocking.",
       "score": "Each 10-second hold scores three; a hold that needs a re-grip scores two.",

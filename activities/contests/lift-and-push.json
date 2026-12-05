@@ -34,6 +34,12 @@
         "Eight wall push-ups at arm’s length.",
         "Rest for a minute and repeat."
       ],
+      "show": [
+        "pressStand|10 curl and press",
+        "putDown|Bottles on a chair",
+        "wallPush|8 wall push-ups",
+        "rest|Rest 1 min, repeat"
+      ],
       "dose": "Three rounds."
     },
     "steady": {
@@ -45,6 +51,12 @@
         "Six close-in wall push-ups.",
         "Rest for a minute and repeat."
       ],
+      "show": [
+        "bottleStand|8 standing curls",
+        "pressSeat|Sit: 8 presses",
+        "wallPush|6 close-in push-ups",
+        "rest|Rest 1 min, repeat"
+      ],
       "dose": "Two rounds."
     },
     "gentle": {
@@ -55,6 +67,12 @@
         "Eight lifts to forehead height, or overhead if your shoulders allow.",
         "Press your palms together in front of your chest for five counts, five times.",
         "Rest for a minute and repeat."
+      ],
+      "show": [
+        "bottleSeat|8 seated curls",
+        "pressSeat|8 lifts up",
+        "palms|Palms press: 5 counts",
+        "rest|Rest 1 min, repeat"
       ],
       "dose": "Two rounds."
     }

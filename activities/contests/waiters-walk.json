@@ -34,6 +34,12 @@
         "On the second lap, name a fruit with every step.",
         "Hand the tray to the next player."
       ],
+      "show": [
+        "trayWalk|Tray and ball",
+        "trayWalk|Figure of eight",
+        "trayWalk|Name a fruit each step",
+        "tag|Hand over the tray"
+      ],
       "dose": "Four laps each.",
       "score": "A clean lap scores two. A lap where the ball rolls off scores one.",
       "harder": "Count backwards in threes from 100 instead of naming."
@@ -47,6 +53,12 @@
         "Turn slowly at the cone in small steps.",
         "Walk back and tag the next player."
       ],
+      "show": [
+        "trayWalk|Walk 5 m by chairs",
+        "trayWalk|Name one every 2 steps",
+        "turn|Turn at the cone",
+        "tag|Walk back and tag"
+      ],
       "dose": "Four lengths each.",
       "score": "A length without stopping or repeating scores two; one stop scores one.",
       "harder": "Carry the tray with no ball."
@@ -59,6 +71,12 @@
         "Write the letters A to J in the air with your foot.",
         "Say a name from the list beginning with each letter as you draw it.",
         "Change legs."
+      ],
+      "show": [
+        "kneeExt|Straighten one knee",
+        "letters|Write A to J",
+        "letters|Say a name for each",
+        "swap|Change legs"
       ],
       "dose": "Two rounds on each leg.",
       "score": "Every five letters drawn and named scores two."

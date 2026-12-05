@@ -35,6 +35,12 @@
         "Sit back down with control. Your bottom touches the seat; don’t drop.",
         "Repeat for 30 seconds. Your partner counts each full stand."
       ],
+      "show": [
+        "sitTall|Arms crossed, feet flat",
+        "sitToStand|Nose over toes, stand",
+        "slowSit|Sit back with control",
+        "partnerCount|30 s: partner counts"
+      ],
       "dose": "Two rounds of 30 seconds, with two minutes’ rest between. Your best round is your number.",
       "score": "Target: 12 full stands in 30 seconds.",
       "harder": "Hold a 1-litre bottle against your chest, or take three counts to sit down."
@@ -48,6 +54,12 @@
         "Push through your heels and stand up fully, sliding your hands up your thighs.",
         "Sit down slowly, reaching back with your hands for the seat if you need to."
       ],
+      "show": [
+        "sitTall|Shuffle forward",
+        "sitToStandHands|Hands on thighs, lean",
+        "sitToStandHands|Push through heels",
+        "slowSit|Sit down slowly"
+      ],
       "dose": "Two rounds of 30 seconds, with two minutes’ rest between.",
       "score": "Target: 8 full stands in 30 seconds.",
       "harder": "Try the last five stands with arms crossed."
@@ -60,6 +72,12 @@
         "Hands on the armrests or the seat. Lean forward, nose over toes.",
         "Push up to standing, or lift your bottom two inches and hold for two counts.",
         "Sit back slowly. Rest whenever you like."
+      ],
+      "show": [
+        "assistSeat|Armrests, helper by you",
+        "sitToStandHands|Lean, nose over toes",
+        "sitToStandHands|Stand, or lift 2 inches",
+        "rest|Sit back slowly"
       ],
       "dose": "Two sets of five, with a minute’s rest between.",
       "score": "Target: five assisted stands or half-rises in a set.",

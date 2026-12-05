@@ -25,6 +25,11 @@
         "Try the ‘milkshake’ and the ‘lion’ laughs.",
         "Finish standing with deep belly breaths and a chest stretch, hands clasped behind you."
       ],
+      "show": [
+        "laughWalk|Greet with a laugh",
+        "laugh|Milkshake, lion laughs",
+        "chest|Belly breaths, chest"
+      ],
       "dose": "Three minutes of laughter, two of breathing."
     },
     "steady": {
@@ -35,6 +40,11 @@
         "Gentle laughs only: ‘ho ho, ha ha ha’ with claps.",
         "Sit for deep belly breaths and a shoulder stretch."
       ],
+      "show": [
+        "laugh|Laugh with neighbours",
+        "clapStand|Ho ho, ha ha ha!",
+        "belly|Sit: belly breaths"
+      ],
       "dose": "Three minutes of laughter, two of breathing."
     },
     "gentle": {
@@ -44,6 +54,11 @@
         "Seated, clap and chant ‘ho ho, ha ha ha’.",
         "Smile and laugh with your neighbour.",
         "Rest your hands on your belly and breathe slowly."
+      ],
+      "show": [
+        "clapKnees|Ho ho, ha ha ha!",
+        "laugh|Laugh with your neighbour",
+        "belly|Hands on belly, breathe"
       ],
       "dose": "Two minutes of laughter, two of breathing."
     }

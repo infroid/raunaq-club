@@ -24,6 +24,11 @@
         "Hum softly like a bee as you breathe out, as long as is comfortable.",
         "Then standing: a gentle back extension with hands on hips, and a hamstring stretch at the chair."
       ],
+      "show": [
+        "hum|Eyes closed, breathe in",
+        "hum|Hum as you breathe out",
+        "backBend|Then back and hamstring"
+      ],
       "dose": "Five to seven rounds, then each stretch held for 20 seconds."
     },
     "steady": {
@@ -34,6 +39,11 @@
         "Seated: lean forward gently over your knees to stretch the back.",
         "Seated: straighten one leg, heel on the floor, and lean forward a little for the hamstring."
       ],
+      "show": [
+        "hum|Hum: 5 rounds",
+        "leanForward|Lean over your knees",
+        "hamstring|Heel down, lean a little"
+      ],
       "dose": "Five rounds, then each stretch held for 20 seconds."
     },
     "gentle": {
@@ -43,6 +53,11 @@
         "Sit back in the chair, eyes closed if comfortable.",
         "Hum softly on the out-breath, five rounds.",
         "Seated: slow shoulder rolls and a gentle twist, holding the chair back."
+      ],
+      "show": [
+        "sitBack|Sit back, eyes closed",
+        "hum|Hum: 5 rounds",
+        "twist|Shoulder rolls, twist"
       ],
       "dose": "Five rounds."
     }

@@ -35,6 +35,12 @@
         "Take it down into one stack.",
         "Step aside for the next player."
       ],
+      "show": [
+        "feetWide|At the table",
+        "cupStack|Build 3, 2, 1",
+        "cupStack|Take it down",
+        "tag|Step aside: next player"
+      ],
       "dose": "Three rounds.",
       "harder": "Ten cups: four, three, two, one.",
       "score": "Your turn counts when the pyramid stands. Each level’s task takes about the same time."
@@ -48,6 +54,12 @@
         "Take it down into one stack.",
         "Do it twice, to match the time of a six-cup build."
       ],
+      "show": [
+        "cupStack|Hip touching the table",
+        "cupStack|Build 2 and 1",
+        "cupStack|Take it down",
+        "cupStack|Do it twice"
+      ],
       "dose": "Three rounds.",
       "score": "Two three-cup pyramids match one six-cup pyramid."
     },
@@ -59,6 +71,12 @@
         "Build a pyramid of two and one.",
         "Take it down into one stack.",
         "Do it twice."
+      ],
+      "show": [
+        "write|Sit close to the table",
+        "cupStack|Build 2 and 1",
+        "cupStack|Take it down",
+        "cupStack|Do it twice"
       ],
       "dose": "Three rounds.",
       "score": "Two three-cup pyramids match one six-cup pyramid."

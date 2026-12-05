@@ -35,6 +35,12 @@
         "Take one step to reach, then come back to centre.",
         "Leave anything in front of the seated row to the seated players."
       ],
+      "show": [
+        "feetWide|Back row, feet wide",
+        "balloonStand|Open hand, up and over",
+        "sideStep|One step, then back",
+        "balloonSeat|Front balls: seated row"
+      ],
       "dose": "Three games of four minutes."
     },
     "steady": {
@@ -46,6 +52,12 @@
         "Sit down any time and keep playing from the chair.",
         "Call ‘mine’ before you reach, so neighbours don’t collide."
       ],
+      "show": [
+        "chairFront|Back row, at a chair",
+        "balloonStand|Reach, don’t step",
+        "balloonSeat|Sit any time",
+        "balloonStand|Call ‘Mine!’"
+      ],
       "dose": "Three games of four minutes."
     },
     "gentle": {
@@ -56,6 +68,12 @@
         "Tap the balloon over with either hand.",
         "Feet may be used too: a foot tap earns a bonus point.",
         "Assistants return any balloon that drifts away."
+      ],
+      "show": [
+        "sitTall|Front row, by the net",
+        "balloonSeat|Tap it over",
+        "balloonSeat|Foot tap: bonus point",
+        "assistGive|Assistants fetch balloons"
       ],
       "dose": "Three games of four minutes."
     }

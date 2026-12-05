@@ -37,6 +37,12 @@
         "For yellow, step back carefully with a look over your shoulder first.",
         "Later rounds: the leader calls the colour and shows a different one. Follow the voice."
       ],
+      "show": [
+        "colourStep|Stand in the middle",
+        "colourStep|Step on the colour",
+        "lookBack|Yellow: look, step back",
+        "leaderCall|Follow the voice!"
+      ],
       "dose": "Four rounds of ten calls.",
       "score": "One point a correct step, up to ten a round.",
       "harder": "Two colours in a row, such as ‘red, then blue’."
@@ -50,6 +56,12 @@
         "Step onto the colour and come back to the middle.",
         "Sit for a round whenever you like."
       ],
+      "show": [
+        "chairSide|Hand on the chair",
+        "clapStand|Yellow means clap twice",
+        "colourStep|Step on, step back",
+        "rest|Sit a round any time"
+      ],
       "dose": "Four rounds of ten calls.",
       "score": "One point a correct step or clap, up to ten a round.",
       "harder": "Let go of the chair for the side steps."
@@ -62,6 +74,12 @@
         "Tap the called colour with your nearest foot, then bring the foot back.",
         "Yellow means ‘tap both heels’.",
         "Keep your hands on your thighs or the chair."
+      ],
+      "show": [
+        "sitTall|Plates near your feet",
+        "clockSeat|Tap the colour",
+        "seatedHeel|Yellow: tap both heels",
+        "sitBack|Hands on your thighs"
       ],
       "dose": "Four rounds of ten calls.",
       "score": "One point a correct tap, up to ten a round."

@@ -35,6 +35,12 @@
         "Reach each arm up in turn for eight counts.",
         "Quarter turn and repeat, facing a new wall."
       ],
+      "show": [
+        "danceStand|Step-touch: 8 counts",
+        "sideStep|Side-together-side, clap",
+        "danceStand|Arms up in turn",
+        "turn|Quarter turn, repeat"
+      ],
       "dose": "Three songs, with water between each."
     },
     "steady": {
@@ -46,6 +52,12 @@
         "Reach each arm up in turn for eight counts.",
         "Instead of the quarter turn, march on the spot for four counts."
       ],
+      "show": [
+        "danceStand|Step-touch at your chair",
+        "clapStand|Small side steps, clap",
+        "danceStand|Arms up in turn",
+        "marchStand|March 4 counts"
+      ],
       "dose": "Three songs, sitting out any verse you like."
     },
     "gentle": {
@@ -56,6 +68,12 @@
         "Knee lifts in turn for eight counts.",
         "Reach each arm up in turn for eight counts.",
         "Clap, shoulder shimmy, and start again."
+      ],
+      "show": [
+        "toeTapSeat|Toe taps: 8 counts",
+        "seatedMarch|Knee lifts: 8 counts",
+        "danceSeat|Arms up in turn",
+        "shimmy|Clap and shimmy"
       ],
       "dose": "Three songs, with water between each."
     }

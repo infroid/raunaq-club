@@ -29,6 +29,11 @@
         "Then two scarves: throw the first, and as it peaks, throw the second.",
         "Try three when two feels easy."
       ],
+      "show": [
+        "scarfJuggle|One scarf, across",
+        "scarfJuggle|Two scarves",
+        "scarfJuggle|Three, if two is easy"
+      ],
       "dose": "Five minutes, building up."
     },
     "steady": {
@@ -40,6 +45,12 @@
         "Try two scarves when one feels easy.",
         "Let a dropped scarf lie; an assistant picks it up."
       ],
+      "show": [
+        "chairFront|In front of your chair",
+        "scarfJuggle|One scarf, across",
+        "scarfJuggle|Two when one is easy",
+        "assistGive|Dropped? Leave it"
+      ],
       "dose": "Five minutes, sitting whenever you like."
     },
     "gentle": {
@@ -49,6 +60,11 @@
         "Sit tall, away from the chair back.",
         "Throw a scarf up and catch it with the same hand, then the other hand.",
         "Try two scarves when one feels easy."
+      ],
+      "show": [
+        "sitTall",
+        "scarfJuggle|Throw and catch",
+        "scarfJuggle|Two when one is easy"
       ],
       "dose": "Five minutes."
     }

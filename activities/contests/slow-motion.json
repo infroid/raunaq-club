@@ -34,6 +34,12 @@
         "Sit down slowly over four counts, touching the seat lightly.",
         "Stand again without resting."
       ],
+      "show": [
+        "slowSit|Bottle held to chest",
+        "sitToStand|Stand at normal speed",
+        "slowSit|Sit down over 4 counts",
+        "sitToStand|Stand again, no rest"
+      ],
       "dose": "Two sets of eight.",
       "score": "Last to touch the seat wins the point.",
       "harder": "Six counts down."
@@ -47,6 +53,12 @@
         "Sit down over four counts.",
         "Stand up using your hands on your thighs."
       ],
+      "show": [
+        "chairFront|Backs of legs on chair",
+        "sitToStandHands|Reach back if needed",
+        "slowSit|Sit down over 4 counts",
+        "sitToStandHands|Stand, hands on thighs"
+      ],
       "dose": "Two sets of six.",
       "score": "Last to touch the seat wins the point.",
       "harder": "Keep your hands off the chair on the way down."
@@ -59,6 +71,12 @@
         "Straighten one knee until the leg is level, or as far as it goes.",
         "Hold for five counts with your toes pulled towards you.",
         "Lower slowly over three counts."
+      ],
+      "show": [
+        "sitTall|Hold the seat sides",
+        "kneeExt|Straighten one knee",
+        "hold|Hold 5, toes up",
+        "kneeExt|Lower over 3 counts"
       ],
       "dose": "Two sets of eight on each leg.",
       "score": "Longest steady knee hold wins the point, up to ten seconds."

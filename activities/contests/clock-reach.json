@@ -35,6 +35,12 @@
         "Tap at 3 o’clock, then at 6 o’clock.",
         "Change legs and tap at 12, 9 and 6."
       ],
+      "show": [
+        "clockStand|Middle of the clock",
+        "clockStand|Tap 12 o’clock",
+        "clockStand|Tap 3, then 6",
+        "swap|Change legs: 12, 9, 6"
+      ],
       "dose": "Five rounds on each leg.",
       "harder": "Fingertips only on the chair."
     },
@@ -47,6 +53,12 @@
         "Tap at 3 o’clock and back. Skip 6 o’clock; that is a backward reach.",
         "Change feet and tap 12 and 9."
       ],
+      "show": [
+        "chairBehind|Both hands on the chair",
+        "clockStand|Tap 12 o’clock",
+        "clockStand|Tap 3; skip 6",
+        "swap|Change feet: 12 and 9"
+      ],
       "dose": "Five rounds with each foot.",
       "harder": "Add 6 o’clock with an assistant behind you."
     },
@@ -58,6 +70,12 @@
         "Reach your right foot to tap 12 o’clock, then back.",
         "Tap 3 o’clock, then as far round as is comfortable.",
         "Change feet and tap 12 and 9."
+      ],
+      "show": [
+        "clockSeat|Clock under your feet",
+        "clockSeat|Tap 12 o’clock",
+        "clockSeat|Tap 3, then further",
+        "swap|Change feet: 12 and 9"
       ],
       "dose": "Five rounds with each foot."
     }

@@ -35,6 +35,12 @@
         "When steady, lift your fingertips so they hover just above the chair.",
         "Aim for 30 seconds. Change legs."
       ],
+      "show": [
+        "chairSide|Fingertips on the chair",
+        "oneLeg|Lift a foot, freeze",
+        "statue|Hands hover above",
+        "swap|30 s, change legs"
+      ],
       "dose": "Three holds on each leg. We record your best time.",
       "score": "A point for every three seconds, up to ten points (30 seconds).",
       "harder": "Turn your head slowly left and right while you hold."
@@ -48,6 +54,12 @@
         "Stand tall, eyes on a spot on the wall, and hold.",
         "Change the front foot."
       ],
+      "show": [
+        "chairBehind|One hand on the chair",
+        "tandemHold|Heel touching toe",
+        "eyesAhead|Eyes on a spot, hold",
+        "swap|Change the front foot"
+      ],
       "dose": "Three holds with each foot in front.",
       "score": "A point for every two seconds, up to ten points (20 seconds).",
       "harder": "Lift the fingertips to hover above the chair."
@@ -60,6 +72,12 @@
         "Bring your feet together and stand tall.",
         "Next, slide one foot half a step forward, so its heel is beside the other foot’s big toe, and hold.",
         "Change the front foot."
+      ],
+      "show": [
+        "assist|Both hands, helper by you",
+        "feetTogether|Feet together, tall",
+        "tandemHold|Half a step forward",
+        "swap|Change the front foot"
       ],
       "dose": "Three holds in each position.",
       "score": "A point for every second, up to ten points (10 seconds).",

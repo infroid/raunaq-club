@@ -26,6 +26,11 @@
         "Hold the stretch while one person answers the prompt in about 30 seconds.",
         "Standing stretches: calf and side bend holding the chair. Seated: hamstrings, chest, neck."
       ],
+      "show": [
+        "slip|Leader picks a slip",
+        "storyStretch|Hold while one talks",
+        "stretchSide|Standing, then seated"
+      ],
       "dose": "Six stretches, each held for 30 seconds."
     },
     "steady": {
@@ -35,6 +40,10 @@
         "Same stories, with all stretches seated except the calf stretch at the chair.",
         "Breathe slowly while you listen."
       ],
+      "show": [
+        "storyStretch|Seated, calf at chair",
+        "breatheSeat|Breathe and listen"
+      ],
       "dose": "Six stretches, each held for 30 seconds."
     },
     "gentle": {
@@ -43,6 +52,10 @@
       "steps": [
         "All stretches seated: shoulders, chest, gentle twist, hamstrings with the heel on the floor, ankles.",
         "Listen, breathe and ease into each stretch."
+      ],
+      "show": [
+        "stretchSide|All seated",
+        "storyStretch|Listen and ease in"
       ],
       "dose": "Six stretches, each held for 30 seconds."
     }

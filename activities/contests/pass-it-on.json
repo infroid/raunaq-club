@@ -33,6 +33,12 @@
         "On the next race, turn at the waist and pass it to the side.",
         "Keep your feet still; turn from your middle."
       ],
+      "show": [
+        "chairFront|Feet wide",
+        "relayStand|Overhead to the back",
+        "twist|Next race: to the side",
+        "feetWide|Feet still, turn waist"
+      ],
       "dose": "Three races."
     },
     "steady": {
@@ -44,6 +50,12 @@
         "Skip the overhead pass: hand it to the side instead.",
         "Sit down whenever you like and keep passing."
       ],
+      "show": [
+        "chairFront|Feet wide",
+        "relayStand|Pass at chest height",
+        "twist|Side pass, no overhead",
+        "relaySeat|Sit any time"
+      ],
       "dose": "Three races."
     },
     "gentle": {
@@ -54,6 +66,12 @@
         "Take the ball at chest height and lift it overhead if your shoulders allow, or pass it to the side.",
         "Turn at the waist slowly, both feet flat.",
         "An assistant carries the ball back to the front."
+      ],
+      "show": [
+        "sitTall",
+        "relaySeat|Overhead, or to the side",
+        "twist|Turn slowly at the waist",
+        "assistGive|Assistant brings it back"
       ],
       "dose": "Three races."
     }

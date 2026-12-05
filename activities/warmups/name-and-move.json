@@ -26,6 +26,11 @@
         "Say your name and add a move: a reach, a march, a side step.",
         "Everyone repeats every name and move so far, in order."
       ],
+      "show": [
+        "circle|Stand in a circle",
+        "wave|Your name and a move",
+        "copy|Everyone repeats them all"
+      ],
       "dose": "Ten minutes, about two rounds of the circle."
     },
     "steady": {
@@ -36,6 +41,11 @@
         "Say your name and add an arm or leg move that keeps both feet near the chair.",
         "Repeat the moves so far; sit for any you don’t fancy."
       ],
+      "show": [
+        "chairSide|Hand on the chair back",
+        "wave|Name and a small move",
+        "copy|Repeat; sit if you like"
+      ],
       "dose": "Ten minutes."
     },
     "gentle": {
@@ -45,6 +55,11 @@
         "Sit tall in the circle.",
         "Say your name and add an arm, shoulder or foot move.",
         "Everyone copies every move so far."
+      ],
+      "show": [
+        "sitTall|Sit tall in the circle",
+        "danceSeat|Name and a seated move",
+        "copy|Everyone copies"
       ],
       "dose": "Ten minutes."
     }

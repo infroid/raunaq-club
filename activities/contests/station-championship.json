@@ -37,6 +37,12 @@
         "Station three: wall push-ups at arm’s length, for one minute.",
         "Walk to the next station on the whistle. One minute’s rest between."
       ],
+      "show": [
+        "sitToStand|Station 1: 1 minute",
+        "heelRaise|Station 2: 1 minute",
+        "wallPush|Station 3: 1 minute",
+        "station|Whistle: next station"
+      ],
       "dose": "Two rounds of all three stations."
     },
     "steady": {
@@ -48,6 +54,12 @@
         "Station three: wall push-ups standing a little closer to the wall, for one minute.",
         "Sit for the minute’s rest between stations."
       ],
+      "show": [
+        "sitToStandHands|Station 1: 1 minute",
+        "heelRaise|Station 2: 1 minute",
+        "wallPush|Station 3: closer",
+        "rest|Sit for the rest"
+      ],
       "dose": "Two rounds of all three stations."
     },
     "gentle": {
@@ -58,6 +70,12 @@
         "Station two: straighten one knee, hold for three counts, lower. Alternate legs for one minute.",
         "Station three: seated punches forward, slow and long, for one minute.",
         "Stay in your chair. The assistants change the music for each station."
+      ],
+      "show": [
+        "seatedMarch|Station 1: march",
+        "kneeExt|Station 2: knee hold",
+        "punch|Station 3: punches",
+        "sing|Stay seated; music"
       ],
       "dose": "Two rounds, with a minute’s rest after each station."
     }

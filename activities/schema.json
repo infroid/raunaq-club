@@ -22,6 +22,7 @@
       "required": [
         "title",
         "steps",
+        "show",
         "dose"
       ],
       "additionalProperties": false,
@@ -42,6 +43,14 @@
           "minItems": 2,
           "maxItems": 6,
           "description": "What to do, in order. One sentence or two each."
+        },
+        "show": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z]+(\\|.{1,25})?$"
+          },
+          "description": "One moving picture per step, in the same order: a key from assets/figures.js, optionally with a caption of up to 25 characters after a bar, e.g. \"swap|Change legs\". scripts/make-gifs.js turns each level into a step-by-step GIF."
         },
         "dose": {
           "type": "string",

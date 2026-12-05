@@ -27,6 +27,11 @@
         "Your team has one minute to guess.",
         "Everyone copies the action ten times once it is guessed."
       ],
+      "show": [
+        "slip|Pick a slip, act it out",
+        "guess|One minute to guess",
+        "copy|Everyone copies × 10"
+      ],
       "dose": "One turn each, about ten minutes."
     },
     "steady": {
@@ -37,6 +42,11 @@
         "Sit to act whenever you like.",
         "Copy the action ten times once it is guessed."
       ],
+      "show": [
+        "charades|Act at your chair",
+        "sitTall|Sit any time",
+        "copy|Copy it × 10"
+      ],
       "dose": "One turn each, about ten minutes."
     },
     "gentle": {
@@ -45,6 +55,10 @@
       "steps": [
         "Act seated, using arms, shoulders, face and feet.",
         "Copy the action ten times once it is guessed."
+      ],
+      "show": [
+        "charades|Act it seated",
+        "copy|Copy it × 10"
       ],
       "dose": "One turn each, about ten minutes."
     }

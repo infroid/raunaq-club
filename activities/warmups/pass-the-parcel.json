@@ -27,6 +27,11 @@
         "When the music stops, the holder stands and leads five big arm circles.",
         "Everyone copies standing."
       ],
+      "show": [
+        "parcel|Pass it to the music",
+        "armCircles|Music stops: lead 5",
+        "copy|Everyone copies, standing"
+      ],
       "dose": "Ten minutes."
     },
     "steady": {
@@ -37,6 +42,11 @@
         "When you hold it at the stop, lead five arm circles standing at your chair or seated.",
         "Copy the leader standing at your chair or seated."
       ],
+      "show": [
+        "parcel|Pass it to the music",
+        "armCircles|Lead 5 arm circles",
+        "copy|Copy, standing or seated"
+      ],
       "dose": "Ten minutes."
     },
     "gentle": {
@@ -46,6 +56,11 @@
         "Pass the parcel seated.",
         "When you hold it at the stop, lead five slow shoulder rolls or wrist circles.",
         "Everyone copies seated."
+      ],
+      "show": [
+        "parcel|Pass it seated",
+        "shoulders|Lead 5 shoulder rolls",
+        "copy|Everyone copies, seated"
       ],
       "dose": "Ten minutes."
     }

@@ -27,6 +27,11 @@
         "One leads slow reaches, side bends and knee bends; the other mirrors.",
         "Swap leader after two minutes."
       ],
+      "show": [
+        "pairs|Face to face",
+        "mirror|Slow reaches and bends",
+        "swap|Swap leader: 2 minutes"
+      ],
       "dose": "Ten minutes."
     },
     "steady": {
@@ -37,6 +42,11 @@
         "Lead slow one-arm reaches and gentle side bends.",
         "Swap after two minutes."
       ],
+      "show": [
+        "pairs|A hand on a chair each",
+        "mirror|Slow one-arm reaches",
+        "swap|Swap after 2 minutes"
+      ],
       "dose": "Ten minutes."
     },
     "gentle": {
@@ -46,6 +56,11 @@
         "Sit facing your partner.",
         "Lead slow arm and shoulder moves; your partner mirrors.",
         "Swap after two minutes."
+      ],
+      "show": [
+        "pairsSeat|Sit facing your partner",
+        "taiChiSeat|Slow arm moves, mirrored",
+        "swap|Swap after 2 minutes"
       ],
       "dose": "Ten minutes."
     }

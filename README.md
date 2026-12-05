@@ -79,6 +79,8 @@ playbook/            how to run the club: programme design, session runbook, the
 
 Other plan edits: retime batches in `batches` at the top of `assets/plan.js`; plan the next month by adding lines to `days` and updating `phases` and `weeks`. `assets/figures.js` draws the exercise pictures as moving SVG figures (they loop like GIFs, stay sharp and weigh almost nothing); a version points to one with `art`. Matching GIF files for WhatsApp live in `assets/gif/`; after adding or changing a picture, regenerate them with `node scripts/make-gifs.js` (needs Playwright and Python with Pillow).
 
+**Every step has its own moving picture.** Each level lists `show`, one picture key per step, in the same order as `steps`, with an optional short caption after a bar: `"swap|Change legs"`. The same goes for each Daily Five move (`show` per level), each brain game and the team draw and score break in `activities/morning.json`. Pick from the step scenes in `assets/figures.js` (chair positions, assistant, umpire, leader, team, counting, rest, stretches) or add one. `node scripts/make-gifs.js steps` then makes one step-by-step GIF per level in `assets/gif/steps/` (`<activity>-<level>.gif`, `daily-five-<level>.gif`, `brain-<game>.gif`, `morning-start.gif`, `morning-break.gif`); `node scripts/make-gifs.js steps chair-rise` remakes just one activity. The build fails if a step has no picture, a caption is over 25 characters, or a GIF is missing.
+
 ## Changing the numbers
 
 Every cost, the list price, the batch size, the royalty rate and the collection rate live at the top of `assets/site.js` (`SITE` and `COST_LINES`). The franchise calculator and all tables on the business-model page are computed from them.

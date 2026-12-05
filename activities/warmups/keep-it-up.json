@@ -25,6 +25,11 @@
         "Keep one balloon in the air together for a count of thirty.",
         "If it drops, an assistant hands you a new one."
       ],
+      "show": [
+        "pairs|In pairs, arm’s length",
+        "balloonStand|Keep it up: count 30!",
+        "assistGive|Dropped? Get a new one"
+      ],
       "dose": "Ten minutes, changing partners twice."
     },
     "steady": {
@@ -35,6 +40,11 @@
         "Tap the balloon to each other; reach only as far as you can without stepping.",
         "Sit and play whenever you like."
       ],
+      "show": [
+        "pairs|Stand in front of chairs",
+        "balloonStand|Reach, don’t step",
+        "balloonSeat|Sit any time"
+      ],
       "dose": "Ten minutes."
     },
     "gentle": {
@@ -44,6 +54,11 @@
         "Sit facing your partner, knees not quite touching.",
         "Keep one balloon in the air for a count of thirty.",
         "Use either hand, or a foot."
+      ],
+      "show": [
+        "pairsSeat|Sit facing your partner",
+        "balloonSeat|Count to thirty",
+        "balloonSeat|Either hand, or a foot"
       ],
       "dose": "Ten minutes."
     }

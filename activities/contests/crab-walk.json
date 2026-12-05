@@ -35,6 +35,12 @@
         "Then walk backwards ten small steps beside the chair row, fingertips trailing on the chair backs.",
         "Keep your toes pointing forward throughout."
       ],
+      "show": [
+        "chairBehind|Face chairs, ball in hand",
+        "sideStepChair|10 steps right, 10 left",
+        "backStep|10 small steps back",
+        "sideStep|Toes point forward"
+      ],
       "dose": "Three rounds.",
       "score": "A point for each ball carried the length of the chair row.",
       "harder": "Bend your knees a little lower as you step."
@@ -48,6 +54,12 @@
         "At the end, an assistant takes the ball to the bucket for you.",
         "Walk backwards four small steps holding the chairs."
       ],
+      "show": [
+        "chairBehind|Hands on the chair backs",
+        "sideStepChair|Slide along the row",
+        "assistGive|Assistant takes the ball",
+        "backStep|4 small steps back"
+      ],
       "dose": "Three rounds.",
       "score": "A point for each length of the chair row.",
       "harder": "Use one hand on the chairs."
@@ -60,6 +72,12 @@
         "Step one foot out to the side, then bring it back.",
         "Ten times each side.",
         "If standing is tiring, do the same side taps seated."
+      ],
+      "show": [
+        "chairBehind|Hold the chair back",
+        "sideLeg|Step out, step back",
+        "count|10 each side",
+        "toeTapSeat|Tired? Do it seated"
       ],
       "dose": "Two sets of ten each side.",
       "score": "A point for each set of ten clean side taps; your rival counts."

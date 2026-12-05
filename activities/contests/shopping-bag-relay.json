@@ -35,6 +35,12 @@
         "Turn slowly in small steps, walk back, and place the bags on the stool.",
         "Shake out your hands."
       ],
+      "show": [
+        "pickBags|A bag in each hand",
+        "carryStand|Walk 10 m tall",
+        "turn|Turn, walk back, put down",
+        "shake|Shake out your hands"
+      ],
       "dose": "Four trips.",
       "score": "Each trip walked tall scores a point."
     },
@@ -47,6 +53,12 @@
         "Turn slowly in small steps and walk back.",
         "Place the bags on the stool and sit for a moment."
       ],
+      "show": [
+        "pickBags|One bottle in each bag",
+        "carryStand|Walk 5 m by chairs",
+        "turn|Turn slowly, walk back",
+        "rest|Put down, sit a moment"
+      ],
       "dose": "Four trips.",
       "score": "Each trip walked tall scores a point."
     },
@@ -58,6 +70,12 @@
         "Lift the bag with both hands onto your lap.",
         "Lift it to chest height, then return it to the stool.",
         "Keep your back tall."
+      ],
+      "show": [
+        "liftSeat|Bag on a stool",
+        "liftSeat|Lift it onto your lap",
+        "liftSeat|To chest, then back",
+        "sitTall|Keep your back tall"
       ],
       "dose": "Two sets of eight.",
       "score": "Each clean lift from stool to lap to chest scores a point."

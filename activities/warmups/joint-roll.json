@@ -25,6 +25,11 @@
         "Shoulder rolls, wrist circles and hip circles.",
         "Knee bends and ankle circles, one foot at a time."
       ],
+      "show": [
+        "neck|Slow neck turns",
+        "shoulders|Shoulders, wrists, hips",
+        "ankles|Knee bends, ankle circles"
+      ],
       "dose": "Five of each, about ten minutes."
     },
     "steady": {
@@ -35,6 +40,11 @@
         "Standing, both hands on the chair: small hip circles and gentle knee bends.",
         "Seated: ankle circles."
       ],
+      "show": [
+        "neck|Neck, shoulders, wrists",
+        "chairBehind|Small hip circles",
+        "ankles|Seated ankle circles"
+      ],
       "dose": "Five of each."
     },
     "gentle": {
@@ -44,6 +54,11 @@
         "Neck turns, shoulder rolls, wrist circles.",
         "Knee lifts in turn.",
         "Ankle circles and toe scrunches."
+      ],
+      "show": [
+        "neck|Neck, shoulders, wrists",
+        "seatedMarch|Knee lifts in turn",
+        "ankles|Ankles, toe scrunch"
       ],
       "dose": "Five of each."
     }

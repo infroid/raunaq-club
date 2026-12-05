@@ -41,6 +41,12 @@
         "Get up and go: from sitting, stand, walk at your normal safe pace round the cone 3 metres away, and sit back down. Best of two.",
         "Grip: stand, arm by your side, squeeze the meter as hard as you can for three seconds. Twice with each hand; your best counts."
       ],
+      "show": [
+        "sitToStand|Chair stand: 30 s",
+        "statue|Balance: 4 positions",
+        "getUpGo|Get up and go",
+        "gripMeter|Grip: 3 s squeeze"
+      ],
       "dose": "One timed attempt at each check, after a practice. Rest as long as you like between stations."
     },
     "steady": {
@@ -52,6 +58,12 @@
         "Get up and go: as for Active, with your stick if you normally use one. The card notes it.",
         "Grip: seated or standing, whichever you prefer. The card notes it."
       ],
+      "show": [
+        "card|Card notes arms or hands",
+        "assist|Balance, helper beside",
+        "walkStick|Get up and go",
+        "gripMeter|Grip: sit or stand"
+      ],
       "dose": "One timed attempt at each check, after a practice."
     },
     "gentle": {
@@ -62,6 +74,12 @@
         "Balance: feet together, holding the chair, then let go if you feel ready. The assistant keeps a hand close.",
         "Get up and go: only if you normally walk indoors on your own, with your stick or walker and an assistant walking beside you. Otherwise skip it.",
         "Grip: seated, elbow bent at a right angle, squeeze the meter for three seconds."
+      ],
+      "show": [
+        "assistSeat|Armrests, helper beside",
+        "twoHandHold|Feet together at chair",
+        "assistWalk|Only if you walk alone",
+        "gripMeter|Grip: seated, 3 s"
       ],
       "dose": "One attempt at each check you are comfortable with. Skipping a check is always fine."
     }

@@ -29,6 +29,11 @@
         "When the music stops, freeze like a statue for three counts.",
         "Start again on the next beat."
       ],
+      "show": [
+        "marchStand|Knees high, arms swing",
+        "music|Music stops: freeze!",
+        "marchStand|Go on the next beat"
+      ],
       "dose": "Two songs, building from slow to brisk."
     },
     "steady": {
@@ -39,6 +44,11 @@
         "March on the spot, knees to a comfortable height.",
         "Freeze when the music stops, both hands on the chair."
       ],
+      "show": [
+        "chairSide|One hand on the chair",
+        "marchStand|Comfortable knee height",
+        "music|Freeze, hands on chair"
+      ],
       "dose": "Two songs, sitting for a verse if you need to."
     },
     "gentle": {
@@ -48,6 +58,11 @@
         "Sit tall, away from the chair back.",
         "Lift knees in turn and swing your arms.",
         "Freeze when the music stops."
+      ],
+      "show": [
+        "sitTall",
+        "seatedMarch|Knees up, arms swing",
+        "music|Music stops: freeze!"
       ],
       "dose": "Two songs."
     }

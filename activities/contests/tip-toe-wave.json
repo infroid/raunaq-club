@@ -34,6 +34,12 @@
         "Then rock back onto your heels and lift your toes, keeping your hips still.",
         "Stand tall throughout; don’t lean on the chair."
       ],
+      "show": [
+        "chairBehind|Fingertips on the chair",
+        "heelRaise|Up 2, down 2",
+        "toeLift|Heels: toes up",
+        "eyesAhead|Tall; don’t lean"
+      ],
       "dose": "Two sets of ten heel raises and ten toe raises.",
       "harder": "Single-leg heel raises, holding the chair with one hand."
     },
@@ -46,6 +52,12 @@
         "Lift your toes, keeping your heels down, for two counts.",
         "Rest seated between sets."
       ],
+      "show": [
+        "chairBehind|Both hands on the chair",
+        "heelRaise|Up 2, down 2",
+        "toeLift|Toes up for 2",
+        "rest|Rest between sets"
+      ],
       "dose": "Two sets of ten heel raises and ten toe raises.",
       "harder": "Lighten your grip to fingertips."
     },
@@ -57,6 +69,12 @@
         "Lift both heels as high as you can, hold for two counts, lower.",
         "Then lift your toes, keeping your heels down.",
         "For more work, press your hands down on your knees as you lift."
+      ],
+      "show": [
+        "sitTall|Feet flat, hip-width",
+        "seatedHeel|Heels up, hold 2",
+        "toeTapSeat|Then lift your toes",
+        "seatedHeel|Press hands on knees"
       ],
       "dose": "Two sets of fifteen heel lifts and fifteen toe lifts.",
       "harder": "Stand holding the chair with both hands for the last five."

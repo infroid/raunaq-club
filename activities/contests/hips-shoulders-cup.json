@@ -34,6 +34,12 @@
         "Station three: pull a medium band apart at chest height.",
         "One minute at each, moving on the whistle."
       ],
+      "show": [
+        "miniSquat|Station 1: knee bends",
+        "sideLeg|Station 2: side leg lift",
+        "bandPullStand|Station 3: band apart",
+        "station|1 minute each"
+      ],
       "dose": "Two rounds."
     },
     "steady": {
@@ -45,6 +51,12 @@
         "Station three: seated band pull-apart with a light band.",
         "One minute at each, sitting to rest as you need."
       ],
+      "show": [
+        "miniSquat|Station 1: very small",
+        "sideLeg|Station 2: small lift",
+        "bandPullSeat|Station 3: seated band",
+        "rest|Sit to rest"
+      ],
       "dose": "Two rounds."
     },
     "gentle": {
@@ -55,6 +67,12 @@
         "Station two: band round your knees, press them apart and hold for three counts.",
         "Station three: pull a light band apart at chest height.",
         "One minute at each, staying in your chair."
+      ],
+      "show": [
+        "kneeExt|Station 1: hold 5",
+        "kneePress|Station 2: knees apart",
+        "bandPullSeat|Station 3: band apart",
+        "sitTall|Stay in your chair"
       ],
       "dose": "Two rounds."
     }

@@ -24,6 +24,11 @@
         "Breathe slowly, about four counts in and six out. Never hold the breath.",
         "Standing: calf stretch at the wall, then a hamstring stretch with the heel on a low step."
       ],
+      "show": [
+        "noseBreath|In left, out right",
+        "breatheSeat|In 4, out 6",
+        "stretchCalf|Calf and hamstring"
+      ],
       "dose": "Three minutes of breathing, then each stretch held for 20 seconds, twice."
     },
     "steady": {
@@ -34,6 +39,11 @@
         "Standing holding the chair: calf stretch, one foot back, heel down.",
         "Seated: neck and shoulder stretches."
       ],
+      "show": [
+        "noseBreath|In 4, out 6",
+        "stretchCalf|Calf stretch at chair",
+        "neck|Neck and shoulders"
+      ],
       "dose": "Three minutes of breathing, each stretch held for 20 seconds."
     },
     "gentle": {
@@ -43,6 +53,11 @@
         "Alternate-nostril breathing, or simply breathe in and out through the nose slowly if the hand position is tiring.",
         "Seated: neck turns, shoulder stretch across the chest.",
         "Seated: point and flex each foot."
+      ],
+      "show": [
+        "noseBreath|Or slow nose breaths",
+        "neck|Neck, shoulder stretch",
+        "ankles|Point and flex"
       ],
       "dose": "Two to three minutes of breathing, each stretch held for 20 seconds."
     }
